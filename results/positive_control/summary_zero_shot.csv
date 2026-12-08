@@ -1,0 +1,5 @@
+tier,capture,n_cases,mean_auc,median_auc,min_auc,max_auc,n_inverted,n_below_0_9,cases
+R,all,96,0.5046194409048725,0.5177743692429488,0.0524077499804244,0.9102817663064756,44,95,member detector (tree ensemble or perceptron) x newcomer x split 1-4; members = the other three captures of tier R
+Rs,all,192,0.9813065560030237,0.9876689840322896,0.9345040900488171,1.0,0,0,member detector (tree ensemble or perceptron) x newcomer x split 1-4; members = the other three parts of the newcomer's capture
+Rs,TON,96,0.9629491553290391,0.964946793625046,0.9345040900488171,0.9776774764429168,0,0,member detector (tree ensemble or perceptron) x newcomer x split 1-4; members = the other three parts of the newcomer's capture
+Rs,UNSW,96,0.9996639566770082,0.9999678695452128,0.9976604916216625,1.0,0,0,member detector (tree ensemble or perceptron) x newcomer x split 1-4; members = the other three parts of the newcomer's capture

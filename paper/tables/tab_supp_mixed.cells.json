@@ -1,0 +1,1298 @@
+[
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.052",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.045",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.083",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.075",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.027",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.003",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.028",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.020",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.027",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.002",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.042",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.093",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.010",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.042",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.117",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.033",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.021",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.016",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.024",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.016",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.003",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.001",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.003",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.077",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.047",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.116",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.086",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.016",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.029",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.016",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.028",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.022",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.006",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.025",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.009",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.006",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.001",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.006",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.014",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.003",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.046",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.115",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.022",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.046",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.157",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.064",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.029",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.021",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.044",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.036",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.020",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.028",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.012",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.008",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.001",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.010",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.002",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.061",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.139",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.018",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.061",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.188",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.067",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.096",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.033",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.137",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.074",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.029",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.007",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.040",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.018",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.012",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.018",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.012",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.023",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.060",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.156",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.036",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.060",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.216",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.096",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.114",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.051",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.165",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.102",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.024",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.003",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.010",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.025",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.005",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.010",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.034",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.015",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ }
+]

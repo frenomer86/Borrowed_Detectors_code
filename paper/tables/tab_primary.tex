@@ -1,0 +1,19 @@
+% source: cells (tab_primary.cells.json)
+\begin{table*}[t]
+\centering
+\small
+\caption{Pre-specified primary comparisons (one-sided, H$_1$: joint head minus newcomer-only head $>0$ AUC). The difference is paired within configurations and averaged to the four newcomer cluster means of the tier over splits 1--4; the interval is the two-sided 95\% $t$ interval on those means (3 degrees of freedom), whose upper end is not calibrated for the crossed design; the calibrated bounds are given in Section~\ref{sec:res-q3}. $p$ is the one-sided $t$ test, adjusted by Holm's procedure over the six comparisons. The best published integration method (SNI-CIDS + local channels) is the one with the highest mean AUC at $b=20$ on the development split (split 0) under the original tuning grids; Table~\ref{tab:fallback} repeats the comparisons with a shared fallback for one-class probes.}
+\label{tab:primary}
+\begin{tabular}{llccccccc}
+\toprule
+& Joint head & Tier & $b$ & Clusters & Difference & 95\% interval & $p$ & Holm $p$ \\
+\midrule
+P1 & Certified joint head & R & 10 & 4 & -0.042 & [-0.117, +0.033] & 0.912 & 1.000 \\
+P2 & Certified joint head & R & 50 & 4 & -0.004 & [-0.024, +0.016] & 0.719 & 1.000 \\
+P3 & Certified joint head & H & 10 & 4 & -0.060 & [-0.216, +0.096] & 0.847 & 1.000 \\
+P4 & Certified joint head & H & 50 & 4 & -0.011 & [-0.032, +0.011] & 0.893 & 1.000 \\
+P5 & SNI-CIDS + local channels & R & 20 & 4 & +0.011 & [-0.046, +0.067] & 0.297 & 1.000 \\
+P6 & SNI-CIDS + local channels & H & 20 & 4 & -0.035 & [-0.139, +0.068] & 0.823 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

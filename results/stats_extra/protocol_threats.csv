@@ -1,0 +1,121 @@
+protocol,tier,condition,b,other,pct_fires,n_missing,pct_members_passing,capture,mean,lo95,hi95,n_clusters,p_two,n_cfg,n_part_split_units,n_units_positive,n_units_negative,range_lo,range_hi,unit_min,unit_max,interval
+P-member,R,clean,20,Newcomer-only head,6.25,0,2.083333333333333,all,0.011025279872778397,-0.02406208132306404,0.046112641068620834,4.0,0.3910022189557705,16,16,1,0,,,,,
+P-switchN,R,clean,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,clean,50,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,clean,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,clean,200,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,clean,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1 inverted member,20,Newcomer-only head,6.25,0,2.083333333333333,all,0.011025279872778397,-0.02406208132306404,0.046112641068620834,4.0,0.3910022189557705,16,16,1,0,,,,,
+P-switchN,R,T1 inverted member,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1 inverted member,50,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,T1 inverted member,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1 inverted member,200,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,T1 inverted member,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1s selective inversion,20,Newcomer-only head,6.25,0,2.083333333333333,all,0.011025279872778397,-0.02406208132306404,0.046112641068620834,4.0,0.3910022189557705,16,16,1,0,,,,,
+P-switchN,R,T1s selective inversion,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1s selective inversion,50,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,T1s selective inversion,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1s selective inversion,200,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,T1s selective inversion,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1c two colluding members,20,Newcomer-only head,6.25,1,2.083333333333333,all,0.0,0.0,0.0,4.0,1.0,15,15,0,0,,,,,
+P-switchN,R,T1c two colluding members,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1c two colluding members,50,Newcomer-only head,6.25,1,2.083333333333333,all,0.0,0.0,0.0,4.0,1.0,15,15,0,0,,,,,
+P-switchN,R,T1c two colluding members,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,R,T1c two colluding members,200,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,R,T1c two colluding members,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,clean,20,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,H,clean,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,clean,50,Newcomer-only head,6.25,0,2.083333333333333,all,0.000687207485141457,-0.0014997934369102815,0.0028742084071931955,4.0,0.3910022189557703,16,16,1,0,,,,,
+P-switchN,H,clean,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,clean,200,Newcomer-only head,18.75,0,6.25,all,-0.014999180148666386,-0.06273326559507447,0.032734905297741694,4.0,0.3910022189557703,16,16,0,3,,,,,
+P-switchN,H,clean,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1 inverted member,20,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,H,T1 inverted member,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1 inverted member,50,Newcomer-only head,6.25,0,2.083333333333333,all,0.000687207485141457,-0.0014997934369102815,0.0028742084071931955,4.0,0.3910022189557703,16,16,1,0,,,,,
+P-switchN,H,T1 inverted member,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1 inverted member,200,Newcomer-only head,6.25,0,2.083333333333333,all,-0.005028978202076144,-0.021033431300625672,0.010975474896473384,4.0,0.3910022189557705,16,16,0,1,,,,,
+P-switchN,H,T1 inverted member,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1s selective inversion,20,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,H,T1s selective inversion,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1s selective inversion,50,Newcomer-only head,6.25,0,2.083333333333333,all,0.000687207485141457,-0.0014997934369102815,0.0028742084071931955,4.0,0.3910022189557703,16,16,1,0,,,,,
+P-switchN,H,T1s selective inversion,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1s selective inversion,200,Newcomer-only head,6.25,0,2.083333333333333,all,-0.005028978202076144,-0.021033431300625672,0.010975474896473384,4.0,0.3910022189557705,16,16,0,1,,,,,
+P-switchN,H,T1s selective inversion,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1c two colluding members,20,Newcomer-only head,0.0,0,0.0,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-switchN,H,T1c two colluding members,20,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1c two colluding members,50,Newcomer-only head,6.25,0,2.083333333333333,all,0.000687207485141457,-0.0014997934369102815,0.0028742084071931955,4.0,0.3910022189557703,16,16,1,0,,,,,
+P-switchN,H,T1c two colluding members,50,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,H,T1c two colluding members,200,Newcomer-only head,6.25,0,2.083333333333333,all,-0.005028978202076144,-0.021033431300625672,0.010975474896473384,4.0,0.3910022189557705,16,16,0,1,,,,,
+P-switchN,H,T1c two colluding members,200,Newcomer-only head,0.0,0,,all,0.0,0.0,0.0,4.0,1.0,16,16,0,0,,,,,
+P-member,Rs,clean,20,Newcomer-only head,93.75,0,92.70833333333333,TON,0.2250595555397748,0.18843928207806224,0.26167982900148734,,,32,16,15,0,,,0.20609557198313058,0.2564582545916983,"t on 4 part means, df = 3"
+P-member,Rs,clean,20,Newcomer-only head,93.75,0,92.70833333333333,UNSW,0.013580418672678056,-0.0036214913094113656,0.030782328654767478,,,32,16,15,0,,,0.0024169813309205257,0.022990677027238865,"t on 4 part means, df = 3"
+P-member,Rs,clean,20,Newcomer-only head,93.75,0,92.70833333333333,both,0.11931998710622643,,,,,32,32,30,0,0.013580418672678056,0.2250595555397748,0.0024169813309205257,0.2564582545916983,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,clean,20,Newcomer-only head,96.875,0,,TON,0.2378834435365829,0.2009431828824354,0.2748237041907304,,,32,16,16,0,,,0.20972905558158864,0.257391123970363,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,20,Newcomer-only head,96.875,0,,UNSW,0.013580418672678049,-0.0036214913094113656,0.030782328654767464,,,32,16,15,0,,,0.002416981330920498,0.022990677027238865,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,20,Newcomer-only head,96.875,0,,both,0.12573193110463046,,,,,32,32,31,0,0.013580418672678049,0.2378834435365829,0.002416981330920498,0.257391123970363,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,clean,50,Newcomer-only head,100.0,0,100.0,TON,0.13588351501724646,0.12078808363944393,0.150978946395049,,,32,16,16,0,,,0.12566405770031294,0.14513506341456123,"t on 4 part means, df = 3"
+P-member,Rs,clean,50,Newcomer-only head,100.0,0,100.0,UNSW,0.002659180699107297,-0.0006950143709896356,0.0060133757692042294,,,32,16,16,0,,,0.0002775300162709271,0.0054094576636275205,"t on 4 part means, df = 3"
+P-member,Rs,clean,50,Newcomer-only head,100.0,0,100.0,both,0.06927134785817687,,,,,32,32,32,0,0.002659180699107297,0.13588351501724646,0.0002775300162709271,0.14513506341456123,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,clean,50,Newcomer-only head,100.0,0,,TON,0.13588351501724644,0.1207880836394439,0.15097894639504897,,,32,16,16,0,,,0.12566405770031291,0.1451350634145612,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,50,Newcomer-only head,100.0,0,,UNSW,0.002659180699107297,-0.0006950143709896391,0.006013375769204233,,,32,16,16,0,,,0.00027753001627095486,0.005409457663627548,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,50,Newcomer-only head,100.0,0,,both,0.06927134785817687,,,,,32,32,32,0,0.002659180699107297,0.13588351501724644,0.00027753001627095486,0.1451350634145612,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,clean,200,Newcomer-only head,100.0,0,100.0,TON,0.060539800480181864,0.04796146524676837,0.07311813571359535,,,32,16,16,0,,,0.05241845247633778,0.07125933044576371,"t on 4 part means, df = 3"
+P-member,Rs,clean,200,Newcomer-only head,100.0,0,100.0,UNSW,0.0010726880852562556,0.00034793646973888264,0.0017974397007736286,,,32,16,15,1,,,0.0004922385673415686,0.0015661925925164466,"t on 4 part means, df = 3"
+P-member,Rs,clean,200,Newcomer-only head,100.0,0,100.0,both,0.03080624428271906,,,,,32,32,31,1,0.0010726880852562556,0.060539800480181864,0.0004922385673415686,0.07125933044576371,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,clean,200,Newcomer-only head,100.0,0,,TON,0.06053980048018186,0.047961465246768344,0.07311813571359536,,,32,16,16,0,,,0.05241845247633775,0.07125933044576371,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,200,Newcomer-only head,100.0,0,,UNSW,0.0010726880852562695,0.0003479364697389094,0.0017974397007736297,,,32,16,15,1,,,0.0004922385673415963,0.0015661925925164466,"t on 4 part means, df = 3"
+P-switchN,Rs,clean,200,Newcomer-only head,100.0,0,,both,0.030806244282719063,,,,,32,32,31,1,0.0010726880852562695,0.06053980048018186,0.0004922385673415963,0.07125933044576371,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1 inverted member,20,Newcomer-only head,93.75,0,61.45833333333333,TON,0.22459793878732354,0.18775095666357305,0.261444920911074,,,32,16,15,0,,,0.20577204022165552,0.25666930942671107,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,20,Newcomer-only head,93.75,0,61.45833333333333,UNSW,0.013599909006552023,-0.003559193445049142,0.03075901145815319,,,32,16,14,1,,,0.0024930919522206663,0.02299329887234952,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,20,Newcomer-only head,93.75,0,61.45833333333333,both,0.11909892389693778,,,,,32,32,29,1,0.013599909006552023,0.22459793878732354,0.0024930919522206663,0.25666930942671107,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1 inverted member,20,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,20,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,20,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1 inverted member,50,Newcomer-only head,100.0,0,66.66666666666666,TON,0.13591808736432107,0.12030879455257813,0.15152738017606399,,,32,16,16,0,,,0.12540546588807247,0.1452805943079901,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,50,Newcomer-only head,100.0,0,66.66666666666666,UNSW,0.002656198992903029,-0.0005731430895604371,0.005885541075366495,,,32,16,15,1,,,0.0003682921249540949,0.005307334226131555,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,50,Newcomer-only head,100.0,0,66.66666666666666,both,0.06928714317861205,,,,,32,32,31,1,0.002656198992903029,0.13591808736432107,0.0003682921249540949,0.1452805943079901,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1 inverted member,50,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,50,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,50,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1 inverted member,200,Newcomer-only head,100.0,0,66.66666666666666,TON,0.059997213188509486,0.04751624378238593,0.07247818259463304,,,32,16,16,0,,,0.05196877836742833,0.07071283040535148,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,200,Newcomer-only head,100.0,0,66.66666666666666,UNSW,0.0010852318148052015,0.00029110433779244694,0.001879359291817956,,,32,16,16,0,,,0.0004889998174989474,0.001614465387788866,"t on 4 part means, df = 3"
+P-member,Rs,T1 inverted member,200,Newcomer-only head,100.0,0,66.66666666666666,both,0.030541222501657344,,,,,32,32,32,0,0.0010852318148052015,0.059997213188509486,0.0004889998174989474,0.07071283040535148,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1 inverted member,200,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,200,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1 inverted member,200,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1s selective inversion,20,Newcomer-only head,93.75,0,61.45833333333333,TON,0.22459793878732354,0.18775095666357305,0.261444920911074,,,32,16,15,0,,,0.20577204022165552,0.25666930942671107,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,20,Newcomer-only head,93.75,0,61.45833333333333,UNSW,0.013599909006552023,-0.003559193445049142,0.03075901145815319,,,32,16,14,1,,,0.0024930919522206663,0.02299329887234952,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,20,Newcomer-only head,93.75,0,61.45833333333333,both,0.11909892389693778,,,,,32,32,29,1,0.013599909006552023,0.22459793878732354,0.0024930919522206663,0.25666930942671107,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1s selective inversion,20,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,20,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,20,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1s selective inversion,50,Newcomer-only head,100.0,0,66.66666666666666,TON,0.13591808736432107,0.12030879455257813,0.15152738017606399,,,32,16,16,0,,,0.12540546588807247,0.1452805943079901,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,50,Newcomer-only head,100.0,0,66.66666666666666,UNSW,0.002656198992903029,-0.0005731430895604371,0.005885541075366495,,,32,16,15,1,,,0.0003682921249540949,0.005307334226131555,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,50,Newcomer-only head,100.0,0,66.66666666666666,both,0.06928714317861205,,,,,32,32,31,1,0.002656198992903029,0.13591808736432107,0.0003682921249540949,0.1452805943079901,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1s selective inversion,50,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,50,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,50,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1s selective inversion,200,Newcomer-only head,100.0,0,66.66666666666666,TON,0.059997213188509486,0.04751624378238593,0.07247818259463304,,,32,16,16,0,,,0.05196877836742833,0.07071283040535148,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,200,Newcomer-only head,100.0,0,66.66666666666666,UNSW,0.0010852318148052015,0.00029110433779244694,0.001879359291817956,,,32,16,16,0,,,0.0004889998174989474,0.001614465387788866,"t on 4 part means, df = 3"
+P-member,Rs,T1s selective inversion,200,Newcomer-only head,100.0,0,66.66666666666666,both,0.030541222501657344,,,,,32,32,32,0,0.0010852318148052015,0.059997213188509486,0.0004889998174989474,0.07071283040535148,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1s selective inversion,200,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,200,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1s selective inversion,200,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1c two colluding members,20,Newcomer-only head,93.75,0,31.25,TON,0.22303873761410625,0.18590678187328866,0.2601706933549238,,,32,16,15,0,,,0.20384977100492005,0.2552573327247355,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,20,Newcomer-only head,93.75,0,31.25,UNSW,0.013168037137664866,-0.004246270617450008,0.03058234489277974,,,32,16,14,1,,,0.0015731327707504683,0.02266268934477006,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,20,Newcomer-only head,93.75,0,31.25,both,0.11810338737588556,,,,,32,32,29,1,0.013168037137664866,0.22303873761410625,0.0015731327707504683,0.2552573327247355,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1c two colluding members,20,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,20,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,20,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1c two colluding members,50,Newcomer-only head,100.0,0,33.33333333333333,TON,0.13517241673320285,0.11974975623846837,0.15059507722793733,,,32,16,16,0,,,0.12449291944316096,0.14471166896136725,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,50,Newcomer-only head,100.0,0,33.33333333333333,UNSW,0.002234756669639834,-0.00150901322402143,0.005978526563301098,,,32,16,13,3,,,-0.0005464233662948181,0.00520536501481858,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,50,Newcomer-only head,100.0,0,33.33333333333333,both,0.06870358670142135,,,,,32,32,29,3,0.002234756669639834,0.13517241673320285,-0.0005464233662948181,0.14471166896136725,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1c two colluding members,50,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,50,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,50,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-member,Rs,T1c two colluding members,200,Newcomer-only head,100.0,0,33.33333333333333,TON,0.058091032960995374,0.04584818672170732,0.07033387920028343,,,32,16,16,0,,,0.050944105391464045,0.06897720514343081,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,200,Newcomer-only head,100.0,0,33.33333333333333,UNSW,0.0006655502404643646,7.84124220506256e-05,0.0012526880588781034,,,32,16,12,4,,,0.00015065327640670367,0.0010226224106067439,"t on 4 part means, df = 3"
+P-member,Rs,T1c two colluding members,200,Newcomer-only head,100.0,0,33.33333333333333,both,0.02937829160072987,,,,,32,32,28,4,0.0006655502404643646,0.058091032960995374,0.00015065327640670367,0.06897720514343081,range of the 2 capture means (no t interval with fewer than 3 clusters)
+P-switchN,Rs,T1c two colluding members,200,Newcomer-only head,0.0,0,,TON,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,200,Newcomer-only head,0.0,0,,UNSW,0.0,0.0,0.0,,,32,16,0,0,,,0.0,0.0,"t on 4 part means, df = 3"
+P-switchN,Rs,T1c two colluding members,200,Newcomer-only head,0.0,0,,both,0.0,,,,,32,32,0,0,0.0,0.0,0.0,0.0,range of the 2 capture means (no t interval with fewer than 3 clusters)

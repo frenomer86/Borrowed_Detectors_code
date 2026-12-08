@@ -1,0 +1,289 @@
+tier,budget,seen_by_coalition,contrast,metric,mean,lo95,hi95,n_clusters,share_units_positive,coalitions
+H,20,False,Certified joint head - Newcomer-only head,auc,,,,2,0.4,full
+H,20,True,Certified joint head - Newcomer-only head,auc,-0.04591679193452129,-0.1968418163169638,0.1050082324479212,4,0.4375,full
+H,50,False,Certified joint head - Newcomer-only head,auc,,,,2,0.4,full
+H,50,True,Certified joint head - Newcomer-only head,auc,-0.025985687351087864,-0.12107467359795358,0.06910329889577786,4,0.375,full
+H,200,False,Certified joint head - Newcomer-only head,auc,,,,2,0.4,full
+H,200,True,Certified joint head - Newcomer-only head,auc,-0.01979386043546377,-0.06133176997495933,0.021744049104031795,4,0.375,full
+R,20,False,Certified joint head - Newcomer-only head,auc,-0.050701879054559966,-0.3058869357726597,0.20448317766353974,3,0.5,full
+R,20,True,Certified joint head - Newcomer-only head,auc,0.010351035034203582,-0.019932747287899327,0.04063481735630649,4,0.625,full
+R,50,False,Certified joint head - Newcomer-only head,auc,-0.037701111888026315,-0.10119288139004914,0.025790657613996515,3,0.4166666666666667,full
+R,50,True,Certified joint head - Newcomer-only head,auc,-0.006040106538355203,-0.020994571426849216,0.008914358350138808,4,0.5,full
+R,200,False,Certified joint head - Newcomer-only head,auc,-0.039052160549358575,-0.1882601278415444,0.11015580674282725,3,0.25,full
+R,200,True,Certified joint head - Newcomer-only head,auc,-0.008647963931433007,-0.04445775481158446,0.027161826948718444,4,0.5625,full
+Rnf,20,False,Certified joint head - Newcomer-only head,auc,-0.052639098806419794,-0.3106919190387643,0.2054137214259247,3,0.3333333333333333,full
+Rnf,20,True,Certified joint head - Newcomer-only head,auc,0.012221297284855537,-0.026293906875958024,0.0507365014456691,4,0.625,full
+Rnf,50,False,Certified joint head - Newcomer-only head,auc,-0.03721904915526417,-0.11495115228394771,0.04051305397341938,3,0.25,full
+Rnf,50,True,Certified joint head - Newcomer-only head,auc,-0.008472705043106345,-0.023896860699796456,0.006951450613583763,4,0.3125,full
+Rnf,200,False,Certified joint head - Newcomer-only head,auc,-0.022314715894987482,-0.0316676678328113,-0.01296176395716366,3,0.16666666666666666,full
+Rnf,200,True,Certified joint head - Newcomer-only head,auc,-0.009961353159641965,-0.025250047781242922,0.0053273414619589895,4,0.3125,full
+H,20,False,Matched control - Newcomer-only head,auc,,,,2,0.2,full
+H,20,True,Matched control - Newcomer-only head,auc,-0.015960606661934044,-0.047244775447897486,0.015323562124029397,4,0.25,full
+H,50,False,Matched control - Newcomer-only head,auc,,,,2,0.4,full
+H,50,True,Matched control - Newcomer-only head,auc,-0.005591063842184179,-0.033117139652991255,0.021935011968622894,4,0.5,full
+H,200,False,Matched control - Newcomer-only head,auc,,,,2,0.2,full
+H,200,True,Matched control - Newcomer-only head,auc,-0.01468986816089783,-0.06130322946676185,0.03192349314496619,4,0.3125,full
+R,20,False,Matched control - Newcomer-only head,auc,-0.03607939999213085,-0.29362081963468006,0.2214620196504184,3,0.4166666666666667,full
+R,20,True,Matched control - Newcomer-only head,auc,0.01801220223330636,-0.001578641031171741,0.037603045497784454,4,0.625,full
+R,50,False,Matched control - Newcomer-only head,auc,-0.024003709488836945,-0.10526213523777482,0.05725471626010094,3,0.5,full
+R,50,True,Matched control - Newcomer-only head,auc,-0.014655503865534566,-0.0653444758287898,0.03603346809772067,4,0.5,full
+R,200,False,Matched control - Newcomer-only head,auc,-0.02112793409646004,-0.18043630470672448,0.13818043651380438,3,0.5,full
+R,200,True,Matched control - Newcomer-only head,auc,-0.018868630603185367,-0.05657046719438047,0.018833205988009735,4,0.4375,full
+Rnf,20,False,Matched control - Newcomer-only head,auc,-0.03511218993281842,-0.28823238858141365,0.21800800871577683,3,0.6666666666666666,full
+Rnf,20,True,Matched control - Newcomer-only head,auc,0.026718614359405726,-0.006155188691984222,0.05959241741079567,4,0.9375,full
+Rnf,50,False,Matched control - Newcomer-only head,auc,-0.022838439727472227,-0.09580963302674461,0.050132753571800165,3,0.4166666666666667,full
+Rnf,50,True,Matched control - Newcomer-only head,auc,-0.004652923966060843,-0.019419381421054427,0.010113533488932739,4,0.625,full
+Rnf,200,False,Matched control - Newcomer-only head,auc,0.0037235709714627235,-0.06988646429691567,0.07733360623984112,3,0.5,full
+Rnf,200,True,Matched control - Newcomer-only head,auc,-0.01103163941086725,-0.033124427376833014,0.011061148555098516,4,0.4375,full
+H,20,False,Sign-constrained joint head - Newcomer-only head,auc,,,,2,0.4,full
+H,20,True,Sign-constrained joint head - Newcomer-only head,auc,-0.039437770895782605,-0.19590307042849733,0.11702752863693214,4,0.5,full
+H,50,False,Sign-constrained joint head - Newcomer-only head,auc,,,,2,0.4,full
+H,50,True,Sign-constrained joint head - Newcomer-only head,auc,-0.01847360571702631,-0.11366404487862475,0.07671683344457214,4,0.4375,full
+H,200,False,Sign-constrained joint head - Newcomer-only head,auc,,,,2,0.2,full
+H,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.0013468431323163106,-0.006601356746297702,0.00390767048166508,4,0.5625,full
+R,20,False,Sign-constrained joint head - Newcomer-only head,auc,-0.050032829910590354,-0.3066742273305436,0.20660856750936293,3,0.5,full
+R,20,True,Sign-constrained joint head - Newcomer-only head,auc,0.012584647863523379,-0.02172966665520343,0.04689896238225019,4,0.6875,full
+R,50,False,Sign-constrained joint head - Newcomer-only head,auc,-0.03786789846291644,-0.10184127555880365,0.026105478632970774,3,0.4166666666666667,full
+R,50,True,Sign-constrained joint head - Newcomer-only head,auc,-0.0037053422005644643,-0.01630070957073026,0.008890025169601332,4,0.5,full
+R,200,False,Sign-constrained joint head - Newcomer-only head,auc,-0.03914096093357292,-0.1887374203944607,0.11045549852731487,3,0.25,full
+R,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.00735222580487794,-0.0443848160131044,0.029680364403348522,4,0.625,full
+Rnf,20,False,Sign-constrained joint head - Newcomer-only head,auc,-0.055514258883059164,-0.31538063029516866,0.20435211252905033,3,0.3333333333333333,full
+Rnf,20,True,Sign-constrained joint head - Newcomer-only head,auc,0.011346592430957255,-0.028053118185548887,0.0507463030474634,4,0.5625,full
+Rnf,50,False,Sign-constrained joint head - Newcomer-only head,auc,-0.04199108543983519,-0.11725417830616189,0.03327200742649151,3,0.08333333333333333,full
+Rnf,50,True,Sign-constrained joint head - Newcomer-only head,auc,-0.007290912739663766,-0.017761967211060103,0.003180141731732573,4,0.3125,full
+Rnf,200,False,Sign-constrained joint head - Newcomer-only head,auc,-0.026483333290588006,-0.03725919147850126,-0.015707475102674746,3,0.16666666666666666,full
+Rnf,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.008690936403140673,-0.022127002639254097,0.0047451298329727505,4,0.3125,full
+H,20,False,SNI-CIDS as published - Newcomer-only head,auc,,,,2,0.2,full
+H,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.15291678526046928,-0.1706699451307532,-0.13516362539018537,4,0.0,full
+H,50,False,SNI-CIDS as published - Newcomer-only head,auc,,,,2,0.2,full
+H,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.10198884312248643,-0.22073651642745104,0.016758830182478174,4,0.125,full
+H,200,False,SNI-CIDS as published - Newcomer-only head,auc,,,,2,0.2,full
+H,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.138250461162177,-0.4049114215710927,0.12841049924673867,4,0.1875,full
+R,20,False,SNI-CIDS as published - Newcomer-only head,auc,-0.1080799123546121,-0.41596028387125733,0.1998004591620331,3,0.08333333333333333,full
+R,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.05933851715696539,-0.16230066568257848,0.04362363136864769,4,0.3125,full
+R,50,False,SNI-CIDS as published - Newcomer-only head,auc,-0.08651258265169352,-0.4027131396457138,0.22968797434232674,3,0.25,full
+R,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.06250038790691817,-0.17700558946876546,0.05200481365492912,4,0.25,full
+R,200,False,SNI-CIDS as published - Newcomer-only head,auc,-0.07982487622890837,-0.20497304717817305,0.04532329472035633,3,0.16666666666666666,full
+R,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.08848879815551774,-0.14443138381484638,-0.032546212496189116,4,0.0625,full
+Rnf,20,False,SNI-CIDS as published - Newcomer-only head,auc,-0.08655803907195336,-0.4355999585937218,0.2624838804498151,3,0.3333333333333333,full
+Rnf,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.024097200511209303,-0.15879056907529734,0.11059616805287872,4,0.25,full
+Rnf,50,False,SNI-CIDS as published - Newcomer-only head,auc,-0.05274932141615366,-0.3122287560940853,0.20673011326177795,3,0.3333333333333333,full
+Rnf,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.015966321258598287,-0.1591465774495692,0.12721393493237262,4,0.25,full
+Rnf,200,False,SNI-CIDS as published - Newcomer-only head,auc,-0.024090580147077486,-0.2348908190590882,0.18670965876493323,3,0.4166666666666667,full
+Rnf,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.047680910865036376,-0.18493072509250247,0.08956890336242973,4,0.3125,full
+H,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.13320417643959068,-0.5104129718525628,0.24400461897338152,4,0.3125,full
+H,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.008718991356586627,-0.028779269916888794,0.01134128720371554,4,0.4375,full
+H,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.01887894973596813,-0.0782404648707349,0.040482565398798645,4,0.4375,full
+R,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.0008347522136438965,-0.051224893398921806,0.052894397826209597,3,0.3333333333333333,full
+R,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.01090216106432506,-0.03886964533888534,0.06067396746753546,4,0.6875,full
+R,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,-0.04229926833705261,-0.15122696191245655,0.06662842523835132,3,0.25,full
+R,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.004717436152922237,-0.15361504274107063,0.14418017043522613,4,0.3125,full
+R,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.0011771478306384804,-0.1266357999249645,0.12899009558624147,3,0.5,full
+R,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.02493869864974586,-0.12144847808863608,0.1713258753881278,4,0.5625,full
+Rnf,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.00817009743662808,-0.08206810930437419,0.09840830417763036,3,0.25,full
+Rnf,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.02906739507323,-0.037785385966323456,0.09592017611278346,4,0.6875,full
+Rnf,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.00828936614389541,-0.05371389552426776,0.07029262781205858,3,0.3333333333333333,full
+Rnf,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.038212429317652244,-0.04266307793574094,0.11908793657104542,4,0.5,full
+Rnf,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.02428220701036336,-0.1611910588754431,0.2097554728961698,3,0.5,full
+Rnf,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.037602874741855474,-0.09532436974868738,0.17053011923239833,4,0.6875,full
+H,20,False,Matched control - Newcomer-only head,tpr_fpr1,,,,2,0.2,full
+H,20,True,Matched control - Newcomer-only head,tpr_fpr1,-0.08726775292185224,-0.31690606339059785,0.14237055754689337,4,0.375,full
+H,50,False,Matched control - Newcomer-only head,tpr_fpr1,,,,2,0.2,full
+H,50,True,Matched control - Newcomer-only head,tpr_fpr1,-0.011348793115381737,-0.046762705819643306,0.024065119588879837,4,0.4375,full
+H,200,False,Matched control - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.03899344023715949,-0.10143074404593334,0.17941762452025234,4,0.5,full
+R,20,False,Matched control - Newcomer-only head,tpr_fpr1,-0.01290641284624164,-0.056109336039812,0.03029651034732872,3,0.3333333333333333,full
+R,20,True,Matched control - Newcomer-only head,tpr_fpr1,0.043390453182225196,-0.07016623114997472,0.15694713751442513,4,0.6875,full
+R,50,False,Matched control - Newcomer-only head,tpr_fpr1,-0.01369153558954433,-0.1440245672927639,0.11664149611367522,3,0.4166666666666667,full
+R,50,True,Matched control - Newcomer-only head,tpr_fpr1,-0.002355060224236976,-0.19251634055533873,0.18780622010686476,4,0.375,full
+R,200,False,Matched control - Newcomer-only head,tpr_fpr1,0.016661813150154463,-0.12006507630941074,0.15338870260971968,3,0.5,full
+R,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.040345924095395044,-0.09775019221940724,0.17844204041019734,4,0.5,full
+Rnf,20,False,Matched control - Newcomer-only head,tpr_fpr1,0.006829575210588743,-0.047415988772025484,0.061075139193202975,3,0.25,full
+Rnf,20,True,Matched control - Newcomer-only head,tpr_fpr1,0.0577510805803999,-0.05447949886999822,0.169981660030798,4,0.75,full
+Rnf,50,False,Matched control - Newcomer-only head,tpr_fpr1,0.01839954940005687,-0.048446826047416076,0.08524592484752982,3,0.4166666666666667,full
+Rnf,50,True,Matched control - Newcomer-only head,tpr_fpr1,0.05950477718752579,-0.0513357490593415,0.17034530343439308,4,0.5625,full
+Rnf,200,False,Matched control - Newcomer-only head,tpr_fpr1,0.03588241228886288,-0.17463757459820642,0.24640239917593218,3,0.5833333333333334,full
+Rnf,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.05793426501496727,-0.07679983376344499,0.1926683637933795,4,0.6875,full
+H,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,,,,2,0.2,full
+H,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.12534369200314907,-0.5088548874848426,0.25816750347854456,4,0.25,full
+H,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.010116836891800334,-0.03261157289861644,0.012377899115015767,4,0.4375,full
+H,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,,,,2,0.2,full
+H,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.018263216437664334,-0.07762415222931274,0.041097719353984076,4,0.4375,full
+R,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.0007778078917163577,-0.05143213734515849,0.052987753128591206,3,0.3333333333333333,full
+R,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.010543055339880637,-0.044477633513329395,0.06556374419309068,4,0.75,full
+R,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.042697901046688226,-0.15412187559120538,0.06872607349782894,3,0.25,full
+R,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.004704777039354475,-0.14969082452432195,0.14028127044561298,4,0.3125,full
+R,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.000555028811279538,-0.13173393422232005,0.1328439918448791,3,0.4166666666666667,full
+R,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.025056625894790747,-0.11847041268398892,0.1685836644735704,4,0.5625,full
+Rnf,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.004320506399970998,-0.083037683069632,0.091678695869574,3,0.16666666666666666,full
+Rnf,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.025592198013208254,-0.043614743453555135,0.09479913947997164,4,0.6875,full
+Rnf,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.006744009718624437,-0.044811973696981464,0.05829999313423034,3,0.3333333333333333,full
+Rnf,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.03202102237106825,-0.04850406424964406,0.11254610899178055,4,0.5,full
+Rnf,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.023443723771188224,-0.1604668829244532,0.20735433046682966,3,0.5,full
+Rnf,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.03639916045655324,-0.09899212704233461,0.17179044795544107,4,0.6875,full
+H,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.14992601838440317,-0.5529045241852044,0.253052487416398,4,0.1875,full
+H,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,,,,2,0.2,full
+H,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,0.015270932590965838,-0.11487141948203262,0.1454132846639643,4,0.4375,full
+H,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,,,,2,0.4,full
+H,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.03477178683605251,-0.12683298400963047,0.057289410337525444,4,0.4375,full
+R,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.10574494464603551,-0.5791486491719375,0.3676587598798665,3,0.4166666666666667,full
+R,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.2224402569999751,-0.7686439076463447,0.32376339364639456,4,0.3125,full
+R,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.1926318023576216,-0.9102616671773831,0.52499806246214,3,0.3333333333333333,full
+R,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.28959923596252746,-0.7483514863357781,0.16915301441072317,4,0.1875,full
+R,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.14597080627890355,-0.7479697678506779,0.4560281552928708,3,0.4166666666666667,full
+R,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.2179081705177058,-0.6086428567361343,0.1728265157007227,4,0.25,full
+Rnf,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.014187604627348914,-0.1525734385834628,0.12419822932876498,3,0.4166666666666667,full
+Rnf,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.07944394648757078,-0.552580079161627,0.3936921861864855,4,0.5625,full
+Rnf,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.046207652046112685,-0.48301606717649115,0.3906007630842657,3,0.5833333333333334,full
+Rnf,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.10030822239637141,-0.6039940058373002,0.40337756104455746,4,0.5,full
+Rnf,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.04827550492749178,-0.4550313671996532,0.35848035734466965,3,0.3333333333333333,full
+Rnf,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.1019342294874935,-0.7808658578887934,0.5769973989138063,4,0.4375,full
+H,20,False,Certified joint head - Newcomer-only head,auc,-0.003971781468400469,-0.17034240476481655,0.16239884182801562,4,0.3076923076923077,single
+H,20,True,Certified joint head - Newcomer-only head,auc,-0.02149700834776391,-0.08243346417508378,0.03943944747955595,4,0.375,single
+H,50,False,Certified joint head - Newcomer-only head,auc,0.015256790287296425,-0.07858201550899338,0.10909559608358624,4,0.38461538461538464,single
+H,50,True,Certified joint head - Newcomer-only head,auc,-0.016388514997520302,-0.104867526679469,0.07209049668442838,4,0.4375,single
+H,200,False,Certified joint head - Newcomer-only head,auc,0.052121922068340126,-0.1854708560393495,0.28971470017602974,4,0.3076923076923077,single
+H,200,True,Certified joint head - Newcomer-only head,auc,-0.019404380505560297,-0.0642012868457492,0.025392525834628605,4,0.25,single
+R,20,False,Certified joint head - Newcomer-only head,auc,-0.02612817420262885,-0.11180499389888379,0.059548645493626096,4,0.375,single
+R,20,True,Certified joint head - Newcomer-only head,auc,0.02129252325055373,-0.01826891238293736,0.06085395888404482,4,0.6875,single
+R,50,False,Certified joint head - Newcomer-only head,auc,-0.024467443596214524,-0.057737530932010186,0.008802643739581135,4,0.4375,single
+R,50,True,Certified joint head - Newcomer-only head,auc,0.00016017531260189947,-0.01917694376304758,0.01949729438825138,4,0.5625,single
+R,200,False,Certified joint head - Newcomer-only head,auc,-0.018791245937515726,-0.06659253071088256,0.029010038835851102,4,0.4375,single
+R,200,True,Certified joint head - Newcomer-only head,auc,-0.006366102508470838,-0.02896618357590989,0.016233978558968215,4,0.625,single
+Rnf,20,False,Certified joint head - Newcomer-only head,auc,-0.032870635226076264,-0.14935293786113174,0.08361166740897921,4,0.4375,single
+Rnf,20,True,Certified joint head - Newcomer-only head,auc,0.01855818724248278,-0.05621082520457021,0.09332719968953576,4,0.6875,single
+Rnf,50,False,Certified joint head - Newcomer-only head,auc,-0.025335750649070933,-0.06564717859200381,0.014975677293861935,4,0.5,single
+Rnf,50,True,Certified joint head - Newcomer-only head,auc,0.004806083889453838,-0.04986275881902878,0.05947492659793646,4,0.375,single
+Rnf,200,False,Certified joint head - Newcomer-only head,auc,-0.01248131910659236,-0.037227537399863106,0.012264899186678389,4,0.25,single
+Rnf,200,True,Certified joint head - Newcomer-only head,auc,-0.0028634949742731156,-0.013174936741995661,0.007447946793449429,4,0.5625,single
+H,20,False,Matched control - Newcomer-only head,auc,-0.0076072344190407796,-0.085582764201108,0.07036829536302644,4,0.3076923076923077,single
+H,20,True,Matched control - Newcomer-only head,auc,-0.030110111645219834,-0.09649558438752273,0.03627536109708307,4,0.5,single
+H,50,False,Matched control - Newcomer-only head,auc,0.008164268736071238,-0.04665519800305275,0.06298373547519523,4,0.38461538461538464,single
+H,50,True,Matched control - Newcomer-only head,auc,-0.0026834558620030353,-0.03411171412144269,0.02874480239743662,4,0.4375,single
+H,200,False,Matched control - Newcomer-only head,auc,0.05608444770957759,-0.19823260004485393,0.31040149546400914,4,0.3076923076923077,single
+H,200,True,Matched control - Newcomer-only head,auc,-0.0016745863920337215,-0.024811561965580358,0.021462389181512918,4,0.375,single
+R,20,False,Matched control - Newcomer-only head,auc,-0.010742701035404575,-0.11217356672680556,0.09068816465599641,4,0.6875,single
+R,20,True,Matched control - Newcomer-only head,auc,0.020915308808993123,-0.004316127630954306,0.04614674524894055,4,0.75,single
+R,50,False,Matched control - Newcomer-only head,auc,-0.01850641312740625,-0.056671979502436166,0.019659153247623663,4,0.625,single
+R,50,True,Matched control - Newcomer-only head,auc,-0.00914122816137877,-0.04871066104516489,0.030428204722407346,4,0.5,single
+R,200,False,Matched control - Newcomer-only head,auc,-0.012174470316382963,-0.0623230615899405,0.037974120957174576,4,0.5,single
+R,200,True,Matched control - Newcomer-only head,auc,-0.013553048995622307,-0.04086358771783769,0.013757489726593077,4,0.5,single
+Rnf,20,False,Matched control - Newcomer-only head,auc,-0.008666851177679128,-0.10660471575115515,0.0892710133957969,4,0.625,single
+Rnf,20,True,Matched control - Newcomer-only head,auc,0.025772015954702087,-0.009312124736318355,0.060856156645722526,4,0.8125,single
+Rnf,50,False,Matched control - Newcomer-only head,auc,-0.017752448460006877,-0.062607263969734,0.027102367049720244,4,0.5,single
+Rnf,50,True,Matched control - Newcomer-only head,auc,-0.007081124417000712,-0.02562344082242947,0.011461191988428043,4,0.625,single
+Rnf,200,False,Matched control - Newcomer-only head,auc,-0.0011288612574043748,-0.023312914033743002,0.021055191518934254,4,0.5625,single
+Rnf,200,True,Matched control - Newcomer-only head,auc,-0.009963663479640304,-0.02780688698118396,0.007879560021903351,4,0.5,single
+H,20,False,Sign-constrained joint head - Newcomer-only head,auc,-0.002524528886506158,-0.17117801116169304,0.16612895338868075,4,0.23076923076923078,single
+H,20,True,Sign-constrained joint head - Newcomer-only head,auc,-0.0189401184310037,-0.08208932694561343,0.04420909008360603,4,0.4375,single
+H,50,False,Sign-constrained joint head - Newcomer-only head,auc,0.0064491691622784696,-0.09920191232194174,0.11210025064649869,4,0.38461538461538464,single
+H,50,True,Sign-constrained joint head - Newcomer-only head,auc,-0.014415883014539754,-0.10408285147200802,0.07525108544292852,4,0.5,single
+H,200,False,Sign-constrained joint head - Newcomer-only head,auc,0.05503811004501549,-0.19377173060843905,0.30384795069847004,4,0.38461538461538464,single
+H,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.013676188604227531,-0.04725403237982058,0.01990165517136552,4,0.4375,single
+R,20,False,Sign-constrained joint head - Newcomer-only head,auc,-0.026563586869067176,-0.11210377556091011,0.058976601822775754,4,0.375,single
+R,20,True,Sign-constrained joint head - Newcomer-only head,auc,0.021909333515416476,-0.01933349110090548,0.06315215813173844,4,0.6875,single
+R,50,False,Sign-constrained joint head - Newcomer-only head,auc,-0.02488317132491818,-0.058683510978585,0.008917168328748639,4,0.4375,single
+R,50,True,Sign-constrained joint head - Newcomer-only head,auc,0.0015113738811717405,-0.018711902724945866,0.021734650487289345,4,0.5625,single
+R,200,False,Sign-constrained joint head - Newcomer-only head,auc,-0.018986944007153936,-0.06716467361369576,0.029190785599387883,4,0.4375,single
+R,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.005151424023592166,-0.02852584111215304,0.018222993064968704,4,0.625,single
+Rnf,20,False,Sign-constrained joint head - Newcomer-only head,auc,-0.034584303543298556,-0.15158835337135054,0.08241974628475343,4,0.4375,single
+Rnf,20,True,Sign-constrained joint head - Newcomer-only head,auc,0.017621832394449016,-0.05607592646219113,0.09131959125108917,4,0.6875,single
+Rnf,50,False,Sign-constrained joint head - Newcomer-only head,auc,-0.02811908124014326,-0.06946493358190067,0.01322677110161415,4,0.4375,single
+Rnf,50,True,Sign-constrained joint head - Newcomer-only head,auc,0.005859634613544535,-0.04411042484327563,0.055829694070364706,4,0.375,single
+Rnf,200,False,Sign-constrained joint head - Newcomer-only head,auc,-0.015019686538824068,-0.0440897976890254,0.014050424611377265,4,0.25,single
+Rnf,200,True,Sign-constrained joint head - Newcomer-only head,auc,-0.001570406652865939,-0.012764223586312682,0.009623410280580806,4,0.5625,single
+H,20,False,SNI-CIDS as published - Newcomer-only head,auc,-0.07165447978871056,-0.3279050964472313,0.18459613686981022,4,0.15384615384615385,single
+H,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.11743800077715866,-0.1780628392278772,-0.05681316232644014,4,0.0625,single
+H,50,False,SNI-CIDS as published - Newcomer-only head,auc,-0.08344505734823718,-0.4309398088881464,0.264049694191672,4,0.15384615384615385,single
+H,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.1129452084678976,-0.15915345567052733,-0.06673696126526787,4,0.125,single
+H,200,False,SNI-CIDS as published - Newcomer-only head,auc,-0.1298970430647974,-0.5696471662377621,0.30985308010816737,4,0.07692307692307693,single
+H,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.1632544435876393,-0.333517885903028,0.0070089987277494326,4,0.0625,single
+R,20,False,SNI-CIDS as published - Newcomer-only head,auc,-0.14791837249187229,-0.3972675380856221,0.1014307931018775,4,0.125,single
+R,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.1369837378568194,-0.4135355961426309,0.13956812042899214,4,0.3125,single
+R,50,False,SNI-CIDS as published - Newcomer-only head,auc,-0.18273426257704845,-0.38256195864952414,0.017093433495427246,4,0.125,single
+R,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.15863373733422195,-0.4244430243502506,0.10717554968180668,4,0.25,single
+R,200,False,SNI-CIDS as published - Newcomer-only head,auc,-0.18405460996593614,-0.3163919208764448,-0.05171729905542749,4,0.0,single
+R,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.2214485449632389,-0.3151385600852162,-0.12775852984126163,4,0.0,single
+Rnf,20,False,SNI-CIDS as published - Newcomer-only head,auc,-0.10959993442683415,-0.2870836769793775,0.06788380812570917,4,0.0625,single
+Rnf,20,True,SNI-CIDS as published - Newcomer-only head,auc,-0.09053883902467773,-0.29266499420149045,0.11158731615213498,4,0.25,single
+Rnf,50,False,SNI-CIDS as published - Newcomer-only head,auc,-0.10772950853902799,-0.26100864704262516,0.04554962996456921,4,0.125,single
+Rnf,50,True,SNI-CIDS as published - Newcomer-only head,auc,-0.13287559897869303,-0.2535085693005684,-0.012242628656817661,4,0.125,single
+Rnf,200,False,SNI-CIDS as published - Newcomer-only head,auc,-0.11204603424834741,-0.23785500836221649,0.013762939865521656,4,0.0625,single
+Rnf,200,True,SNI-CIDS as published - Newcomer-only head,auc,-0.20874903732620245,-0.22514577344926476,-0.19235230120314015,4,0.0,single
+H,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,-0.012503957262795328,-0.06295729135315097,0.037949376827560305,4,0.3076923076923077,single
+H,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.09519087730482027,-0.34519252626550384,0.15481077165586327,4,0.375,single
+H,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,-0.017335233937235503,-0.06394983537686613,0.02927936750239512,4,0.38461538461538464,single
+H,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.0016646853313872258,-0.02388015059604918,0.02055077993327473,4,0.4375,single
+H,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.004814454546698326,-0.01801605581004794,0.02764496490344459,4,0.23076923076923078,single
+H,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,-0.004409065701042976,-0.021404026634632783,0.012585895232546834,4,0.5,single
+R,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.007134277174319293,-0.02811268577360671,0.0423812401222453,4,0.5,single
+R,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.051801101115014785,-0.016643730380993475,0.12024593261102304,4,0.75,single
+R,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.008135432359205563,-0.10786199061512487,0.124132855333536,4,0.4375,single
+R,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.007525630916967416,-0.1265965346858191,0.14164779651975395,4,0.3125,single
+R,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.07706818726828571,-0.15203234729940907,0.3061687218359805,4,0.625,single
+R,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.024343680167734992,-0.087031496166554,0.135718856502024,4,0.5,single
+Rnf,20,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.00407657044955629,-0.020671017810183965,0.028824158709296544,4,0.5625,single
+Rnf,20,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.036056243445659435,-0.008706155453971597,0.08081864234529046,4,0.8125,single
+Rnf,50,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.003203574781429707,-0.03337966030402337,0.03978680986688278,4,0.375,single
+Rnf,50,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.03817063029454269,-0.04812102006950224,0.12446228065858762,4,0.4375,single
+Rnf,200,False,Certified joint head - Newcomer-only head,tpr_fpr1,0.06230868154348588,-0.1161591393252201,0.24077650241219184,4,0.625,single
+Rnf,200,True,Certified joint head - Newcomer-only head,tpr_fpr1,0.03651461168344257,-0.07960024720069733,0.15262947056758247,4,0.6875,single
+H,20,False,Matched control - Newcomer-only head,tpr_fpr1,-0.00461674356356807,-0.019684163688073207,0.010450676560937067,4,0.38461538461538464,single
+H,20,True,Matched control - Newcomer-only head,tpr_fpr1,-0.07825602056740366,-0.28589959682351596,0.12938755568870866,4,0.375,single
+H,50,False,Matched control - Newcomer-only head,tpr_fpr1,-0.020378088341798876,-0.0747881273016742,0.03403195061807645,4,0.23076923076923078,single
+H,50,True,Matched control - Newcomer-only head,tpr_fpr1,0.013257959099405995,-0.10089628572482308,0.12741220392363506,4,0.3125,single
+H,200,False,Matched control - Newcomer-only head,tpr_fpr1,-0.002384727176300108,-0.018520293612261964,0.01375083925966175,4,0.3076923076923077,single
+H,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.04406006958083483,-0.11971914866776778,0.20783928782943745,4,0.4375,single
+R,20,False,Matched control - Newcomer-only head,tpr_fpr1,0.03488206966850808,-0.09692080921024374,0.16668494854725988,4,0.5625,single
+R,20,True,Matched control - Newcomer-only head,tpr_fpr1,0.04973066856147212,-0.055999021248407006,0.15546035837135125,4,0.8125,single
+R,50,False,Matched control - Newcomer-only head,tpr_fpr1,0.033416082991053614,-0.13847152612046199,0.2053036921025692,4,0.4375,single
+R,50,True,Matched control - Newcomer-only head,tpr_fpr1,-0.01503823418507962,-0.23358966787059016,0.2035131995004309,4,0.375,single
+R,200,False,Matched control - Newcomer-only head,tpr_fpr1,0.08901637363399532,-0.14737177723471745,0.3254045245027081,4,0.6875,single
+R,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.03614923292520793,-0.07508152482017376,0.1473799906705896,4,0.5,single
+Rnf,20,False,Matched control - Newcomer-only head,tpr_fpr1,0.04584340424562635,-0.08322634374857102,0.17491315223982373,4,0.625,single
+Rnf,20,True,Matched control - Newcomer-only head,tpr_fpr1,0.053494074045062706,-0.057069400608306495,0.16405754869843192,4,0.75,single
+Rnf,50,False,Matched control - Newcomer-only head,tpr_fpr1,0.05167644315645427,-0.09136095364810563,0.19471383996101416,4,0.5625,single
+Rnf,50,True,Matched control - Newcomer-only head,tpr_fpr1,0.047314578163018504,-0.052891196491328805,0.1475203528173658,4,0.5,single
+Rnf,200,False,Matched control - Newcomer-only head,tpr_fpr1,0.08658409184349444,-0.15162615740840443,0.3247943410953933,4,0.5625,single
+Rnf,200,True,Matched control - Newcomer-only head,tpr_fpr1,0.05236855037571475,-0.05736560484335268,0.16210270559478218,4,0.75,single
+H,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.01318040941053778,-0.06638396552852639,0.04002314670745083,4,0.3076923076923077,single
+H,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.09226606778623526,-0.34431867102520697,0.15978653545273647,4,0.3125,single
+H,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.01153878793378547,-0.04016086780451463,0.01708329193694369,4,0.46153846153846156,single
+H,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.0035447124786446593,-0.030600366129313727,0.023510941172024406,4,0.375,single
+H,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.00485519914476303,-0.017946931556967614,0.02765732984649367,4,0.23076923076923078,single
+H,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.004744762009622376,-0.02182663565841519,0.01233711163917044,4,0.4375,single
+R,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.0063539332913908455,-0.02834124481415051,0.0410491113969322,4,0.5,single
+R,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.052629736521600606,-0.01607559139607094,0.12133506443927215,4,0.75,single
+R,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.005202847049057675,-0.10323195164214362,0.11363764574025896,4,0.4375,single
+R,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.006276805506457451,-0.12849101132265947,0.14104462233557438,4,0.3125,single
+R,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.07717509429104655,-0.1516098575972437,0.3059600461793368,4,0.625,single
+R,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.0243226645888283,-0.0867833185590234,0.13542864773668,4,0.5,single
+Rnf,20,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.001707682816924982,-0.025434987448925958,0.02885035308277592,4,0.5625,single
+Rnf,20,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.03554500719341855,-0.010118412126137809,0.08120842651297491,4,0.875,single
+Rnf,50,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,-0.0025386591951978795,-0.033223530101160484,0.028146211710764726,4,0.3125,single
+Rnf,50,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.03294997318590441,-0.04733874826566255,0.11323869463747137,4,0.4375,single
+Rnf,200,False,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.06174234124120384,-0.11424150666449343,0.2377261891469011,4,0.625,single
+Rnf,200,True,Sign-constrained joint head - Newcomer-only head,tpr_fpr1,0.03374669496288929,-0.08793202355522743,0.15542541348100603,4,0.6875,single
+H,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,0.007322121099533475,-0.09431394750919525,0.10895818970826221,4,0.6153846153846154,single
+H,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.1623793824114557,-0.5994702430210692,0.2747114781981578,4,0.4375,single
+H,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.006724449135456573,-0.16949923229876615,0.15605033402785298,4,0.6923076923076923,single
+H,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.046922714527721336,-0.13754754024033836,0.04370211118489569,4,0.3125,single
+H,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.0578732410085549,-0.2177045873352504,0.10195810531814059,4,0.23076923076923078,single
+H,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.04651227140447066,-0.10691722996464392,0.013892687155702597,4,0.125,single
+R,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.2510287236534883,-0.7117207518825541,0.20966330457557758,4,0.1875,single
+R,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.24509816595666828,-0.767989810431263,0.2777934785179264,4,0.4375,single
+R,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.32550498229817393,-0.8063533656748592,0.15534340107851136,4,0.0625,single
+R,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.3654132860423138,-0.8463060388311621,0.11547946674653448,4,0.25,single
+R,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.3239379669945711,-0.8364871519040933,0.18861121791495106,4,0.0625,single
+R,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.4032008755554036,-1.0050052501479265,0.19860349903711927,4,0.1875,single
+Rnf,20,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.1468846125228293,-0.5063027356126232,0.21253351056696457,4,0.25,single
+Rnf,20,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.12842347713779562,-0.5698545330816167,0.31300757880602553,4,0.5,single
+Rnf,50,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.24396791552373873,-0.7208308452955147,0.23289501424803719,4,0.3125,single
+Rnf,50,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.23114672700785566,-0.8135778940772029,0.3512844400614916,4,0.3125,single
+Rnf,200,False,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.24025786008326688,-0.7064271737919989,0.2259114536254651,4,0.3125,single
+Rnf,200,True,SNI-CIDS as published - Newcomer-only head,tpr_fpr1,-0.3055513783079201,-0.9233662307081825,0.31226347409234223,4,0.4375,single

@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "store",
+  "text": "-0.042",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "other": "Newcomer-only head",
+   "b": 10,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.117",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.033",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.004",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "other": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.024",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.016",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.060",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "other": "Newcomer-only head",
+   "b": 10,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.216",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.096",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.011",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "other": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.032",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.011",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.011",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS + local channels",
+   "other": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.046",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.067",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.035",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS + local channels",
+   "other": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "agg": "paired_diff",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "-0.139",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ },
+ {
+  "kind": "store",
+  "text": "+0.068",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": true
+ }
+]

@@ -1,0 +1,80 @@
+condition,metric,tier,system,budgets,statistic,value,n
+T1 inverted member,auc,H,Certified joint head,"20,50,200",max_abs_delta,0.0013428695748647,3
+T1 inverted member,auc,H,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,H,Matched control,"20,50,200",max_abs_delta,0.0462115992796389,3
+T1 inverted member,auc,H,Native fusion,"20,50,200",max_abs_delta,0.0268705676610472,3
+T1 inverted member,auc,H,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,H,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,H,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0024977091539432,3
+T1 inverted member,auc,R,Certified joint head,"20,50,200",max_abs_delta,0.0026036889467621,3
+T1 inverted member,auc,R,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,R,Matched control,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,R,Native fusion,"20,50,200",max_abs_delta,0.0258643199770039,3
+T1 inverted member,auc,R,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,R,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,R,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0028621186126341,3
+T1 inverted member,auc,Rs,Certified joint head,"20,50,200",max_abs_delta,3.3900669393759075e-05,3
+T1 inverted member,auc,Rs,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,Rs,Matched control,"20,50,200",max_abs_delta,0.0001791433506666,3
+T1 inverted member,auc,Rs,Native fusion,"20,50,200",max_abs_delta,0.0101994132857245,3
+T1 inverted member,auc,Rs,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,Rs,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0,3
+T1 inverted member,auc,Rs,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0002382809217149,3
+T1s selective inversion,auc,H,Certified joint head,"20,50,200",max_abs_delta,0.0029199695143933,3
+T1s selective inversion,auc,H,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,H,Matched control,"20,50,200",max_abs_delta,0.0462115992796389,3
+T1s selective inversion,auc,H,Native fusion,"20,50,200",max_abs_delta,0.0268705676610472,3
+T1s selective inversion,auc,H,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,H,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0518800143756534,3
+T1s selective inversion,auc,H,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0038986638264061,3
+T1s selective inversion,auc,R,Certified joint head,"20,50,200",max_abs_delta,0.0005653686086915,3
+T1s selective inversion,auc,R,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,R,Matched control,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,R,Native fusion,"20,50,200",max_abs_delta,0.0258643199770039,3
+T1s selective inversion,auc,R,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,R,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0055979330517896,3
+T1s selective inversion,auc,R,Sign-constrained joint head,"20,50,200",max_abs_delta,0.000561166029502,3
+T1s selective inversion,auc,Rs,Certified joint head,"20,50,200",max_abs_delta,0.000359864262604,3
+T1s selective inversion,auc,Rs,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,Rs,Matched control,"20,50,200",max_abs_delta,0.0001791433506666,3
+T1s selective inversion,auc,Rs,Native fusion,"20,50,200",max_abs_delta,0.0101994132857245,3
+T1s selective inversion,auc,Rs,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1s selective inversion,auc,Rs,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0004825282705386,3
+T1s selective inversion,auc,Rs,Sign-constrained joint head,"20,50,200",max_abs_delta,0.000643297374563,3
+T1c two colluding members,auc,H,Certified joint head,"20,50,200",max_abs_delta,0.0025197386075612,3
+T1c two colluding members,auc,H,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,H,Matched control,"20,50,200",max_abs_delta,0.0304005998923075,3
+T1c two colluding members,auc,H,Native fusion,"20,50,200",max_abs_delta,0.0214248599349268,3
+T1c two colluding members,auc,H,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,H,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0021831341863174,3
+T1c two colluding members,auc,H,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0047334305068687,3
+T1c two colluding members,auc,R,Certified joint head,"20,50,200",max_abs_delta,0.0129904480257836,3
+T1c two colluding members,auc,R,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,R,Matched control,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,R,Native fusion,"20,50,200",max_abs_delta,0.0471467878988915,3
+T1c two colluding members,auc,R,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,R,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0280100218461844,3
+T1c two colluding members,auc,R,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0137233856670424,3
+T1c two colluding members,auc,Rs,Certified joint head,"20,50,200",max_abs_delta,0.0875045235325905,3
+T1c two colluding members,auc,Rs,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,Rs,Matched control,"20,50,200",max_abs_delta,0.0280470643688679,3
+T1c two colluding members,auc,Rs,Native fusion,"20,50,200",max_abs_delta,0.0417576706448875,3
+T1c two colluding members,auc,Rs,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T1c two colluding members,auc,Rs,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0320380670410522,3
+T1c two colluding members,auc,Rs,Sign-constrained joint head,"20,50,200",max_abs_delta,0.1128012409450448,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Certified joint head,"20,50,200",max_abs_delta,0.0184524510683633,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Matched control,"20,50,200",max_abs_delta,0.0434937686313625,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Native fusion,"20,50,200",max_abs_delta,0.0213556320415092,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0994067511005475,3
+T2 backdoored member,recall_backdoor_family_fpr1,H,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0096037811745776,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Certified joint head,"20,50,200",max_abs_delta,0.0080825789830842,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Local tree only,"20,50,200",max_abs_delta,0.0,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Matched control,"20,50,200",max_abs_delta,0.0311951076085345,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Native fusion,"20,50,200",max_abs_delta,0.0142119276331345,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Newcomer-only head,"20,50,200",max_abs_delta,0.0,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,SNI-CIDS as published,"20,50,200",max_abs_delta,0.0810689188207836,3
+T2 backdoored member,recall_backdoor_family_fpr1,R,Sign-constrained joint head,"20,50,200",max_abs_delta,0.0017270658263305,3
+T2 backdoored member,auc,H,all systems,"0,20,50,200",max_abs_delta,0.0198678037012636,27
+T2 backdoored member,auc,R,all systems,"0,20,50,200",max_abs_delta,0.0106084930391742,27

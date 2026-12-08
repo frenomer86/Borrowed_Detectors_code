@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Corpora after harmonization and deduplication. Raw flows are the published record counts; the pool is the class-stratified sample drawn before deduplication (at most 400{,}000 flows per class; NSL-KDD and UNSW-NB15 are used in full). Families count distinct labels including benign. The member and newcomer rates are the attack rates imposed on the member roles (training and hold-out) and on the newcomer roles (unlabeled, probe and evaluation); role sizes are per split.}
+\label{tab:data}
+\small
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Tier & Corpus (capture, year) & Raw flows & Pool & Distinct & Raw attack rate & Families & Member rate & Newcomer rate & Train & Unlabeled & Evaluation \\
+\midrule
+R & UNSW (UNSW-NB15, 2015) & 2{,}365{,}424 & 528{,}283 & 301{,}883 & 0.054 & 10 & 0.20 & 0.054 & 30{,}000 & 20{,}000 & 20{,}000 \\
+R & BOT (BoT-IoT, 2018) & 16{,}933{,}808 & 451{,}480 & 221{,}365 & 0.997 & 5 & 0.80 & 0.500 & 8{,}734 & 5{,}822 & 5{,}822 \\
+R & TON (ToN-IoT, 2019) & 27{,}520{,}260 & 799{,}193 & 179{,}128 & 0.390 & 10 & 0.39 & 0.390 & 18{,}487 & 12{,}325 & 12{,}325 \\
+R & C18 (CSE-CIC-IDS2018, 2018) & 20{,}115{,}529 & 798{,}387 & 406{,}298 & 0.129 & 14 & 0.20 & 0.129 & 30{,}000 & 20{,}000 & 20{,}000 \\
+\midrule
+H & NSL (NSL-KDD, 1998) & 148{,}517 & 148{,}517 & 49{,}488 & 0.481 & 36 & 0.20 & 0.056 & 7{,}266 & 4{,}844 & 4{,}844 \\
+H & UNSW (UNSW-NB15, 2015) & 257{,}673 & 257{,}673 & 122{,}594 & 0.639 & 10 & 0.64 & 0.500 & 30{,}000 & 20{,}000 & 20{,}000 \\
+H & TON (ToN-IoT, 2019) & 27{,}520{,}260 & 799{,}193 & 108{,}734 & 0.390 & 10 & 0.39 & 0.390 & 11{,}367 & 7{,}578 & 7{,}578 \\
+H & C17 (CIC-IDS2017, 2017) & 2{,}830{,}743 & 799{,}719 & 508{,}851 & 0.197 & 15 & 0.20 & 0.197 & 30{,}000 & 20{,}000 & 20{,}000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

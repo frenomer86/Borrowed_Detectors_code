@@ -1,0 +1,33 @@
+tier,base_tier,corpus,capture,capture_year,rendering,laboratory,capture_cluster,lab_cluster,shares_with
+R,R,UNSW,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"H/UNSW same capture, other rendering"
+Rs,R,UNSW_P1,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,R/UNSW same deduplicated pool; random part 1 of 4 per split
+Rs,R,UNSW_P2,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,R/UNSW same deduplicated pool; random part 2 of 4 per split
+Rs,R,UNSW_P3,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,R/UNSW same deduplicated pool; random part 3 of 4 per split
+Rs,R,UNSW_P4,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,R/UNSW same deduplicated pool; random part 4 of 4 per split
+Rnf,R,UNSW,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"H/UNSW same capture, other rendering"
+Rc,R,UNSW,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"H/UNSW same capture, other rendering"
+Rt,R,UNSW,UNSW-NB15,2015,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"H/UNSW same capture, other rendering"
+R,R,BOT,BoT-IoT,2018,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,BoT-IoT,UNSW-Canberra,
+Rnf,R,BOT,BoT-IoT,2018,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,BoT-IoT,UNSW-Canberra,
+Rc,R,BOT,BoT-IoT,2018,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,BoT-IoT,UNSW-Canberra,
+Rt,R,BOT,BoT-IoT,2018,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range Lab,BoT-IoT,UNSW-Canberra,
+R,R,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,H/TON same NetFlow-v3 records and same sampled pool
+Rs,R,TON_P1,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same deduplicated pool; random part 1 of 4 per split
+Rs,R,TON_P2,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same deduplicated pool; random part 2 of 4 per split
+Rs,R,TON_P3,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same deduplicated pool; random part 3 of 4 per split
+Rs,R,TON_P4,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same deduplicated pool; random part 4 of 4 per split
+Rnf,R,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,H/TON same NetFlow-v3 records and same sampled pool
+Rc,R,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,H/TON same NetFlow-v3 records and same sampled pool
+Rt,R,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ)",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,H/TON same NetFlow-v3 records and same sampled pool
+R,R,C18,CSE-CIC-IDS2018,2018,"NetFlow-v3 (nProbe, UQ)","CIC (UNB) and CSE, AWS testbed",CSE-CIC-IDS2018,CIC-UNB,
+Rnf,R,C18,CSE-CIC-IDS2018,2018,"NetFlow-v3 (nProbe, UQ)","CIC (UNB) and CSE, AWS testbed",CSE-CIC-IDS2018,CIC-UNB,
+Rc,R,C18,CSE-CIC-IDS2018,2018,"NetFlow-v3 (nProbe, UQ)","CIC (UNB) and CSE, AWS testbed",CSE-CIC-IDS2018,CIC-UNB,
+Rt,R,C18,CSE-CIC-IDS2018,2018,"NetFlow-v3 (nProbe, UQ)","CIC (UNB) and CSE, AWS testbed",CSE-CIC-IDS2018,CIC-UNB,
+H,H,NSL,"DARPA 1998 (KDD Cup 99, NSL-KDD subset)",1998,KDD connection features,MIT Lincoln Laboratory (NSL-KDD selection at UNB),NSL-KDD,MIT-LL,
+Hc,H,NSL,"DARPA 1998 (KDD Cup 99, NSL-KDD subset)",1998,KDD connection features,MIT Lincoln Laboratory (NSL-KDD selection at UNB),NSL-KDD,MIT-LL,
+H,H,UNSW,UNSW-NB15,2015,Argus and Bro features,UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"R/UNSW same capture, other rendering"
+Hc,H,UNSW,UNSW-NB15,2015,Argus and Bro features,UNSW Canberra Cyber Range Lab,UNSW-NB15,UNSW-Canberra,"R/UNSW same capture, other rendering"
+H,H,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ), coarse",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same NetFlow-v3 records and same sampled pool
+Hc,H,TON,ToN-IoT,2019,"NetFlow-v3 (nProbe, UQ), coarse",UNSW Canberra Cyber Range and IoT Labs,ToN-IoT,UNSW-Canberra,R/TON same NetFlow-v3 records and same sampled pool
+H,H,C17,CIC-IDS2017,2017,CICFlowMeter features,CIC (UNB) testbed,CIC-IDS2017,CIC-UNB,
+Hc,H,C17,CIC-IDS2017,2017,CICFlowMeter features,CIC (UNB) testbed,CIC-IDS2017,CIC-UNB,

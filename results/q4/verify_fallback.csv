@@ -1,0 +1,96 @@
+check,file,tier,system,probe,n_rows,n_without_twin,max_abs_diff,n_newcomer_equal_certified
+twin in store,q4/temporal_R.csv,R,Certified joint head,fitted,336,0.0,3.3306690738754696e-16,
+twin in store,q4/temporal_R.csv,R,Certified joint head,no labels,112,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_R.csv,R,Isolation Forest,fitted,336,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,Isolation Forest,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,Local tree only,fitted,336,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_R.csv,R,Matched control,fitted,336,0.0,3.3306690738754696e-16,
+twin in store,q4/temporal_R.csv,R,Matched control,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,Native fusion,fitted,336,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_R.csv,R,Native fusion,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,Newcomer-only head,fitted,336,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_R.csv,R,Newcomer-only head,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,SNI-CIDS as published,fitted,336,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_R.csv,R,SNI-CIDS as published,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_R.csv,R,Sign-constrained joint head,fitted,336,0.0,3.3306690738754696e-16,
+twin in store,q4/temporal_R.csv,R,Sign-constrained joint head,no labels,112,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Certified joint head,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Certified joint head,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Certified joint head,one class,7,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Isolation Forest,fitted,329,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Isolation Forest,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Isolation Forest,one class,7,0.0,0.0,
+twin in store,q4/temporal_Rt.csv,Rt,Local tree only,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Local tree only,one class,7,0.0,0.0,
+twin in store,q4/temporal_Rt.csv,Rt,Matched control,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Matched control,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Matched control,one class,7,0.0,8.326672684688674e-17,
+twin in store,q4/temporal_Rt.csv,Rt,Native fusion,fitted,329,0.0,1.6653345369377348e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Native fusion,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Native fusion,one class,7,0.0,5.551115123125783e-17,
+twin in store,q4/temporal_Rt.csv,Rt,Newcomer-only head,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Newcomer-only head,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Newcomer-only head,one class,7,0.0,0.0,
+twin in store,q4/temporal_Rt.csv,Rt,SNI-CIDS as published,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,SNI-CIDS as published,no labels,112,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,SNI-CIDS as published,one class,7,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Sign-constrained joint head,fitted,329,0.0,2.220446049250313e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Sign-constrained joint head,no labels,112,0.0,1.1102230246251565e-16,
+twin in store,q4/temporal_Rt.csv,Rt,Sign-constrained joint head,one class,7,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Certified joint head,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,Certified joint head,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Certified joint head,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Local tree only,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,Local tree only,one class,3,0.0,0.0,
+twin in store,q5/threats.csv (clean),H,Matched control,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,Matched control,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Matched control,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Native fusion,fitted,45,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Native fusion,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Native fusion,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Newcomer-only head,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,Newcomer-only head,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Newcomer-only head,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,SNI-CIDS as published,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,SNI-CIDS as published,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,SNI-CIDS as published,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Sign-constrained joint head,fitted,45,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),H,Sign-constrained joint head,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),H,Sign-constrained joint head,one class,3,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Certified joint head,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,Certified joint head,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Local tree only,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,Matched control,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,Matched control,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Native fusion,fitted,48,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Native fusion,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Newcomer-only head,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,Newcomer-only head,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,SNI-CIDS as published,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,SNI-CIDS as published,no labels,16,0.0,1.1102230246251565e-16,
+twin in store,q5/threats.csv (clean),R,Sign-constrained joint head,fitted,48,0.0,2.220446049250313e-16,
+twin in store,q5/threats.csv (clean),R,Sign-constrained joint head,no labels,16,0.0,1.1102230246251565e-16,
+newcomer-only vs certified,q4/heldout_family_R.csv,R,Newcomer-only head,fitted,992,,,0.0
+newcomer-only vs certified,q4/heldout_family_R.csv,R,Newcomer-only head,one class,16,,,0.0
+newcomer-only vs certified,q4/heldout_family_Rnf.csv,Rnf,Newcomer-only head,fitted,992,,,0.0
+newcomer-only vs certified,q4/heldout_family_Rnf.csv,Rnf,Newcomer-only head,one class,16,,,0.0
+newcomer-only vs certified,q4/heldout_family_H.csv,H,Newcomer-only head,fitted,1096,,,6.0
+newcomer-only vs certified,q4/heldout_family_H.csv,H,Newcomer-only head,one class,56,,,0.0
+newcomer-only vs certified,q4/prevalence_probe_R.csv,R,Newcomer-only head,fitted,1456,,,7.0
+newcomer-only vs certified,q4/prevalence_probe_R.csv,R,Newcomer-only head,no labels,448,,,0.0
+newcomer-only vs certified,q4/prevalence_probe_R.csv,R,Newcomer-only head,one class,480,,,0.0
+newcomer-only vs certified,q4/prevalence_probe_H.csv,H,Newcomer-only head,fitted,1421,,,0.0
+newcomer-only vs certified,q4/prevalence_probe_H.csv,H,Newcomer-only head,no labels,448,,,0.0
+newcomer-only vs certified,q4/prevalence_probe_H.csv,H,Newcomer-only head,one class,515,,,0.0
+newcomer-only vs certified,q4/temporal_R.csv,R,Newcomer-only head,fitted,336,,,0.0
+newcomer-only vs certified,q4/temporal_R.csv,R,Newcomer-only head,no labels,112,,,0.0
+newcomer-only vs certified,q4/temporal_Rt.csv,Rt,Newcomer-only head,fitted,329,,,0.0
+newcomer-only vs certified,q4/temporal_Rt.csv,Rt,Newcomer-only head,no labels,112,,,0.0
+newcomer-only vs certified,q4/temporal_Rt.csv,Rt,Newcomer-only head,one class,7,,,0.0
+newcomer-only vs certified,q5/label_flips.csv,H,Newcomer-only head,fitted,128,,,0.0
+newcomer-only vs certified,q5/label_flips.csv,R,Newcomer-only head,fitted,128,,,0.0
+newcomer-only vs certified,q5/threats.csv,H,Newcomer-only head,fitted,225,,,0.0
+newcomer-only vs certified,q5/threats.csv,H,Newcomer-only head,no labels,80,,,0.0
+newcomer-only vs certified,q5/threats.csv,H,Newcomer-only head,one class,15,,,0.0
+newcomer-only vs certified,q5/threats.csv,R,Newcomer-only head,fitted,240,,,0.0
+newcomer-only vs certified,q5/threats.csv,R,Newcomer-only head,no labels,80,,,0.0

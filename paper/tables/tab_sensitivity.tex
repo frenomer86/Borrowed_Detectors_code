@@ -1,0 +1,33 @@
+% source: script experiments/exp_sensitivity.py --tables
+\begin{table}[t]
+\centering
+\caption{Sensitivity of the certified joint head to one setting at a time (mean AUC over the newcomer--split units of both tiers, splits 1--4). The default value is in bold; the first row repeats the default configuration.}
+\label{tab:sensitivity}
+\footnotesize
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Setting & Value & $b{=}0$ & $b{=}20$ & $b{=}50$ & $b{=}200$ \\
+\midrule
+Default & -- & 0.519 & 0.794 & 0.877 & 0.937 \\
+\midrule
+$\lambda$ scorer coefficients & 1 & 0.519 & 0.788 & 0.877 & 0.936 \\
+ & 5 & 0.519 & 0.793 & 0.877 & 0.937 \\
+ & \textbf{20} & 0.519 & 0.794 & 0.877 & 0.937 \\
+$\lambda$ linear channel & 1 & 0.519 & 0.796 & 0.873 & 0.933 \\
+ & \textbf{5} & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & 20 & 0.519 & 0.785 & 0.882 & 0.939 \\
+$\lambda$ tree channel & 0.25 & 0.519 & 0.790 & 0.877 & 0.938 \\
+ & \textbf{1} & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & 5 & 0.519 & 0.793 & 0.873 & 0.935 \\
+$\lambda$ slope of $f_0$ & 0.1 & 0.519 & 0.796 & 0.877 & 0.937 \\
+ & \textbf{0.5} & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & 2 & 0.519 & 0.787 & 0.876 & 0.937 \\
+fit-index threshold & 0.3 & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & \textbf{0.5} & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & 0.8 & 0.519 & 0.794 & 0.877 & 0.937 \\
+relative tetrad threshold & 0.1 & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & \textbf{0.25} & 0.519 & 0.794 & 0.877 & 0.937 \\
+ & 1 & 0.521 & 0.792 & 0.877 & 0.938 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,37 @@
+tier,b,system,mean,lo95,hi95,p_one,n_clusters,split0_candidate,chosen_split0_pooled,chosen_split0_tier,split0_tier_choice,split0_tier_choice_source,posthoc_max_hi
+R,20,SNI-CIDS as published,-0.14463412746745197,-0.3091526326749562,0.019884377740052278,0.966011626464258,4,True,False,False,"HTL, all channels",split0_choices.json,False
+R,20,SNI-CIDS + local channels,0.010519346557921467,-0.04580105482776986,0.06683974794361279,0.2970426055148162,4,True,True,False,"HTL, all channels",split0_choices.json,True
+R,20,Pooled fine-tuning,-0.0515599710118885,-0.165378432122955,0.06225849009917801,0.8774672891449896,4,True,False,False,"HTL, all channels",split0_choices.json,False
+R,20,DANN fine-tuned,-0.0241056000331493,-0.1095053085002769,0.06129410843397829,0.7823873584351295,4,False,False,False,"HTL, all channels",split0_choices.json,False
+R,20,FedAvg + personal head,-0.046558326737562605,-0.1386268419074153,0.045510188432290086,0.8970415153814639,4,True,False,False,"HTL, all channels",split0_choices.json,False
+R,20,"HTL, all channels",-0.025394101682509877,-0.07792343643072341,0.027135233065703653,0.8892262121779206,4,True,False,True,"HTL, all channels",split0_choices.json,False
+R,50,SNI-CIDS as published,-0.15908353055031,-0.2757303106764442,-0.04243675042417579,0.9887135076106839,4,True,False,False,"HTL, all channels",split0_choices.json,False
+R,50,SNI-CIDS + local channels,-0.007401867293020177,-0.04346759243339761,0.028663857847357255,0.719872228926624,4,True,True,False,"HTL, all channels",split0_choices.json,False
+R,50,Pooled fine-tuning,-0.030829594142872434,-0.12019392804034505,0.058534739754600176,0.8237669256712574,4,True,False,False,"HTL, all channels",split0_choices.json,True
+R,50,DANN fine-tuned,-0.0439066397928632,-0.0958017683485225,0.007988488762796085,0.9628734986565457,4,False,False,False,"HTL, all channels",split0_choices.json,False
+R,50,FedAvg + personal head,-0.09051478723439665,-0.17729361290071233,-0.003735961568080981,0.9774637931491433,4,True,False,False,"HTL, all channels",split0_choices.json,False
+R,50,"HTL, all channels",-0.014226675110578367,-0.04938059931491695,0.020927249093760217,0.8559381489087826,4,True,False,True,"HTL, all channels",split0_choices.json,False
+Rnf,20,SNI-CIDS as published,-0.0965927668466714,-0.19733335865154777,0.004147824958204968,0.9723168856033515,4,True,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,20,SNI-CIDS + local channels,-0.0019444884864892702,-0.07298326922320424,0.06909429225022569,0.531963855876543,4,True,True,False,"HTL, all channels",split 0 of the store,False
+Rnf,20,Pooled fine-tuning,-0.074740381319053,-0.22400629397009458,0.07452553133198858,0.8953509221054428,4,True,False,False,"HTL, all channels",split 0 of the store,True
+Rnf,20,DANN fine-tuned,-0.025551606153187044,-0.09883589128162193,0.047732678975247834,0.8259420861131039,4,False,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,20,FedAvg + personal head,-0.05208467792744163,-0.1525805631097515,0.04841120725486822,0.9011849469783613,4,True,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,20,"HTL, all channels",-0.03485598291228697,-0.11553223462142612,0.045820268796852186,0.8685825888983998,4,True,False,True,"HTL, all channels",split 0 of the store,False
+Rnf,50,SNI-CIDS as published,-0.12367463954956097,-0.18275991071487796,-0.06458936838424398,0.9965517767538584,4,True,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,50,SNI-CIDS + local channels,-0.02020084929807841,-0.07554879072147969,0.035147092125322875,0.8352774757161585,4,True,True,False,"HTL, all channels",split 0 of the store,False
+Rnf,50,Pooled fine-tuning,-0.04704005754217424,-0.16130358293270164,0.06722346784835315,0.8592842612562481,4,True,False,False,"HTL, all channels",split 0 of the store,True
+Rnf,50,DANN fine-tuned,-0.0466115594991412,-0.09634803975073211,0.003124920752449717,0.9707598793486734,4,False,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,50,FedAvg + personal head,-0.10360443310370877,-0.20345925955510633,-0.0037496066523112215,0.977166661073609,4,True,False,False,"HTL, all channels",split 0 of the store,False
+Rnf,50,"HTL, all channels",-0.02411086322829994,-0.07966791249863943,0.03144618604203954,0.8694318978852128,4,True,False,True,"HTL, all channels",split 0 of the store,False
+H,20,SNI-CIDS as published,-0.13571918265834254,-0.251540457876273,-0.019897907440412088,0.9832031606035562,4,True,False,False,Pooled fine-tuning,split0_choices.json,False
+H,20,SNI-CIDS + local channels,-0.03545176840121787,-0.1385050109403037,0.06760147413786796,0.8231864505414209,4,True,True,False,Pooled fine-tuning,split0_choices.json,False
+H,20,Pooled fine-tuning,-0.03473755126939147,-0.2500211573630949,0.18054605482431196,0.678489573848823,4,True,False,True,Pooled fine-tuning,split0_choices.json,False
+H,20,DANN fine-tuned,-0.009587079463035535,-0.24820251770841834,0.22902835878234729,0.5468268946976969,4,False,False,False,Pooled fine-tuning,split0_choices.json,True
+H,20,FedAvg + personal head,-0.003913469241486278,-0.19971849391947047,0.1918915554364979,0.5233576161325835,4,True,False,False,Pooled fine-tuning,split0_choices.json,False
+H,20,"HTL, all channels",-0.05139465574297578,-0.2216537636890635,0.11886445220311195,0.7962039256668505,4,True,False,False,Pooled fine-tuning,split0_choices.json,False
+H,50,SNI-CIDS as published,-0.1632146818696299,-0.32638192541119027,-4.743832806949899e-05,0.9750177512894208,4,True,False,False,Pooled fine-tuning,split0_choices.json,False
+H,50,SNI-CIDS + local channels,-0.01499038126177397,-0.028637279014153798,-0.0013434835093941392,0.9801988488879945,4,True,True,False,Pooled fine-tuning,split0_choices.json,False
+H,50,Pooled fine-tuning,-0.01570712195951037,-0.055151875590603965,0.02373763167158322,0.8527535105046459,4,True,False,True,Pooled fine-tuning,split0_choices.json,True
+H,50,DANN fine-tuned,-0.011008587684553182,-0.04190106745990127,0.019883892090794903,0.8304048011571195,4,False,False,False,Pooled fine-tuning,split0_choices.json,False
+H,50,FedAvg + personal head,-0.016798279337503066,-0.038121060302556006,0.00452450162754987,0.9564224217770231,4,True,False,False,Pooled fine-tuning,split0_choices.json,False
+H,50,"HTL, all channels",-0.021898449703699967,-0.05603390248603214,0.012237003078632208,0.9330792031781384,4,True,False,False,Pooled fine-tuning,split0_choices.json,False

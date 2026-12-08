@@ -1,0 +1,34 @@
+% source: script experiments/exp_stats_extra.py
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Published integration methods minus the newcomer-only head (AUC, mean of newcomer cluster means over splits 1--4, 95\% $t$ interval, 3 degrees of freedom), as specified. P5 and P6 tested the method selected on split 0 with tiers R and H pooled (SNI-CIDS + local channels, $\dagger$). Selecting on split 0 within each tier would have chosen the method marked $\ddagger$, and choosing after the fact the method with the largest upper bound (bold) would report a larger compatible benefit. The protocol fixed only the pooled choice; the other two are shown for comparison. The per-tier choice for tier Rnf, which was not a tuning tier, is the candidate with the highest mean AUC on split 0 of tier Rnf at $b=20$. DANN fine-tuned was not among the split-0 candidates.}
+\label{tab:published}
+\begin{tabular}{llcc}
+\toprule
+Tier & Method & $b=20$ & $b=50$ \\
+\midrule
+R & SNI-CIDS as published & -0.145\,{\tiny[-0.309, +0.020]} & -0.159\,{\tiny[-0.276, -0.042]} \\
+ & SNI-CIDS + local channels$^{\dagger}$ & +0.011\,{\tiny[-0.046, \textbf{+0.067}]} & -0.007\,{\tiny[-0.043, +0.029]} \\
+ & Pooled fine-tuning & -0.052\,{\tiny[-0.165, +0.062]} & -0.031\,{\tiny[-0.120, \textbf{+0.059}]} \\
+ & DANN fine-tuned & -0.024\,{\tiny[-0.110, +0.061]} & -0.044\,{\tiny[-0.096, +0.008]} \\
+ & FedAvg + personal head & -0.047\,{\tiny[-0.139, +0.046]} & -0.091\,{\tiny[-0.177, -0.004]} \\
+ & HTL, all channels$^{\ddagger}$ & -0.025\,{\tiny[-0.078, +0.027]} & -0.014\,{\tiny[-0.049, +0.021]} \\
+\midrule
+Rnf & SNI-CIDS as published & -0.097\,{\tiny[-0.197, +0.004]} & -0.124\,{\tiny[-0.183, -0.065]} \\
+ & SNI-CIDS + local channels$^{\dagger}$ & -0.002\,{\tiny[-0.073, +0.069]} & -0.020\,{\tiny[-0.076, +0.035]} \\
+ & Pooled fine-tuning & -0.075\,{\tiny[-0.224, \textbf{+0.075}]} & -0.047\,{\tiny[-0.161, \textbf{+0.067}]} \\
+ & DANN fine-tuned & -0.026\,{\tiny[-0.099, +0.048]} & -0.047\,{\tiny[-0.096, +0.003]} \\
+ & FedAvg + personal head & -0.052\,{\tiny[-0.153, +0.048]} & -0.104\,{\tiny[-0.203, -0.004]} \\
+ & HTL, all channels$^{\ddagger}$ & -0.035\,{\tiny[-0.116, +0.046]} & -0.024\,{\tiny[-0.080, +0.031]} \\
+\midrule
+H & SNI-CIDS as published & -0.136\,{\tiny[-0.252, -0.020]} & -0.163\,{\tiny[-0.326, -0.000]} \\
+ & SNI-CIDS + local channels$^{\dagger}$ & -0.035\,{\tiny[-0.139, +0.068]} & -0.015\,{\tiny[-0.029, -0.001]} \\
+ & Pooled fine-tuning$^{\ddagger}$ & -0.035\,{\tiny[-0.250, +0.181]} & -0.016\,{\tiny[-0.055, \textbf{+0.024}]} \\
+ & DANN fine-tuned & -0.010\,{\tiny[-0.248, \textbf{+0.229}]} & -0.011\,{\tiny[-0.042, +0.020]} \\
+ & FedAvg + personal head & -0.004\,{\tiny[-0.200, +0.192]} & -0.017\,{\tiny[-0.038, +0.005]} \\
+ & HTL, all channels & -0.051\,{\tiny[-0.222, +0.119]} & -0.022\,{\tiny[-0.056, +0.012]} \\
+\bottomrule
+\end{tabular}
+\end{table}

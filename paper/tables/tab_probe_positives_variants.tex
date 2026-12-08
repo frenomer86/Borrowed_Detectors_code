@@ -1,0 +1,27 @@
+% source: data (experiments/check_consistency.py)
+\begin{table}[t]
+\centering
+\small
+\caption{Attack flows in the probes of the data variants (conflicting vectors kept, Rc and Hc; temporal newcomer roles, Rt), minimum and maximum over the four reported splits.}
+\label{tab:probe-positives-variants}
+\begin{tabular}{llrrrrrr}
+\toprule
+Tier & Newcomer & $b=10$ & $b=20$ & $b=50$ & $b=100$ & $b=200$ & $b=500$ \\
+\midrule
+Rc & UNSW & 0--3 & 1--3 & 1--5 & 5--7 & 8--14 & 28--36 \\
+Rc & BOT & 3--5 & 8--10 & 23--26 & 47--54 & 96--100 & 231--273 \\
+Rc & TON & 1--5 & 5--9 & 12--19 & 27--46 & 71--92 & 178--201 \\
+Rc & C18 & 0--3 & 0--5 & 4--8 & 13--19 & 25--33 & 68--75 \\
+\midrule
+Hc & NSL & 0--1 & 0--2 & 1--3 & 4--6 & 7--12 & 24--34 \\
+Hc & UNSW & 4--5 & 8--11 & 19--23 & 37--52 & 84--107 & 232--261 \\
+Hc & TON & 2--5 & 4--9 & 15--22 & 35--43 & 75--82 & 181--205 \\
+Hc & C17 & 1--2 & 3--4 & 6--8 & 11--19 & 27--42 & 83--99 \\
+\midrule
+Rt & UNSW & 0--1 & 0--3 & 1--6 & 4--8 & 6--14 & 19--32 \\
+Rt & BOT & 1--2 & 2--5 & 5--10 & 12--21 & 30--43 & 83--100 \\
+Rt & TON & 1--8 & 7--15 & 16--24 & 36--39 & 69--82 & 184--208 \\
+Rt & C18 & 1--2 & 1--5 & 6--11 & 14--19 & 27--32 & 69--84 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,19 @@
+tier,b,n_cfg,n_one_class,pct_one_class,n_units,n_units_one_class,one_class_units,newcomers_without_fitted_head,captures_without_fitted_head,n_newcomers_without_fitted_head,auc_newcomer_fallback,auc_certified_fallback,auc_matched_fallback
+R,10,112,14,12.5,16,2,C18 split 4; UNSW split 3,none,none,0,0.759499507388451,0.5212691494179681,0.5846386538057612
+R,20,112,0,0.0,16,0,none,none,none,0,,,
+R,50,112,0,0.0,16,0,none,none,none,0,,,
+R,100,112,0,0.0,16,0,none,none,none,0,,,
+R,200,112,0,0.0,16,0,none,none,none,0,,,
+R,500,112,0,0.0,16,0,none,none,none,0,,,
+Rnf,10,112,14,12.5,16,2,C18 split 4; UNSW split 3,none,none,0,0.7511827727178195,0.5122957976821153,0.5233214268786489
+Rnf,20,112,0,0.0,16,0,none,none,none,0,,,
+Rnf,50,112,0,0.0,16,0,none,none,none,0,,,
+Rnf,100,112,0,0.0,16,0,none,none,none,0,,,
+Rnf,200,112,0,0.0,16,0,none,none,none,0,,,
+Rnf,500,112,0,0.0,16,0,none,none,none,0,,,
+H,10,112,42,37.5,16,6,"C17 split 1,2,3,4; NSL split 1,3",C17,CIC-IDS2017,1,0.6844002876470588,0.5570026246217531,0.5457401300762188
+H,20,112,21,18.75,16,3,"C17 split 1; NSL split 1,3",none,none,0,0.8236955782757456,0.6028461888881972,0.6425790768782099
+H,50,112,0,0.0,16,0,none,none,none,0,,,
+H,100,112,0,0.0,16,0,none,none,none,0,,,
+H,200,112,0,0.0,16,0,none,none,none,0,,,
+H,500,112,0,0.0,16,0,none,none,none,0,,,

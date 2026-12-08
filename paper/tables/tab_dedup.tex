@@ -1,0 +1,22 @@
+% source: script src/vane_data.py dedup_table
+\begin{table}[t]
+\centering
+\caption{Removals during deduplication, per tier and corpus. Copies of a (feature vector, label) pair are first collapsed to one row; the tier R and H policy then deletes both rows of every vector observed with both labels, whereas the Rc and Hc variants keep them. The last column gives the share of pooled flows whose vector is conflicting, that is, the removal that would be attributed to conflicts if conflicting vectors were deleted before collapsing copies.}
+\label{tab:dedup}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Tier & Corpus & Pooled flows & Collapsed copies & Conflict deletions & Kept (R/H) & Attacks pooled / kept & Flows on conflicting vectors \\
+\midrule
+R & UNSW & 528{,}283 & 226{,}400 & 0 & 301{,}883 & 127{,}693 / 95{,}580 & 0.0\% \\
+R & BOT & 451{,}480 & 229{,}739 & 376 & 221{,}365 & 399{,}491 / 210{,}713 & 10.8\% \\
+R & TON & 799{,}193 & 616{,}985 & 3{,}080 & 179{,}128 & 400{,}281 / 145{,}995 & 46.5\% \\
+R & C18 & 798{,}387 & 384{,}539 & 7{,}550 & 406{,}298 & 399{,}537 / 173{,}259 & 13.6\% \\
+\midrule
+H & NSL & 148{,}517 & 98{,}857 & 172 & 49{,}488 & 71{,}463 / 2{,}755 & 47.5\% \\
+H & UNSW & 257{,}673 & 133{,}961 & 1{,}118 & 122{,}594 & 164{,}673 / 55{,}152 & 11.4\% \\
+H & TON & 799{,}193 & 686{,}943 & 3{,}516 & 108{,}734 & 400{,}281 / 87{,}186 & 71.0\% \\
+H & C17 & 799{,}719 & 287{,}532 & 3{,}336 & 508{,}851 & 399{,}879 / 229{,}419 & 17.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,85 @@
+version,statistic,value
+spec,n_cells,162
+spec,n_holm_sig,0
+spec,n_holm_sig_joint_higher,0
+spec,n_holm_sig_newcomer_higher,0
+spec,n_raw_sig,35
+spec,n_raw_sig_joint_higher,2
+spec,n_raw_sig_newcomer_higher,33
+spec,n_equivalent_tost,19
+spec,n_equivalent_tost_holm,0
+spec,n_equivalent_calibrated,11
+spec,n_positive_mean,5
+spec,n_lower_bound_above_zero,2
+spec,min_p_holm,0.05998874176894511
+spec,max_hi95,0.22902835878234729
+spec,max_hi95_cal,0.3221927319853301
+spec,holm_t_crit,19.198325481453956
+spec,max_abs_t,18.05985963135582
+spec,max_abs_t_cell,"SNI-CIDS + local channels, tier H, b = 100"
+spec,holm_sig_cells,none
+spec,n_holm_sig|Certified joint head,0
+spec,n_holm_sig|Sign-constrained joint head,0
+spec,n_holm_sig|Matched control,0
+spec,"n_holm_sig|HTL, all channels",0
+spec,n_holm_sig|SNI-CIDS as published,0
+spec,n_holm_sig|SNI-CIDS + local channels,0
+spec,n_holm_sig|Pooled fine-tuning,0
+spec,n_holm_sig|DANN fine-tuned,0
+spec,n_holm_sig|FedAvg + personal head,0
+fitted,n_cells,162
+fitted,n_holm_sig,0
+fitted,n_holm_sig_joint_higher,0
+fitted,n_holm_sig_newcomer_higher,0
+fitted,n_raw_sig,35
+fitted,n_raw_sig_joint_higher,3
+fitted,n_raw_sig_newcomer_higher,32
+fitted,n_equivalent_tost,19
+fitted,n_equivalent_tost_holm,0
+fitted,n_equivalent_calibrated,11
+fitted,n_positive_mean,15
+fitted,n_lower_bound_above_zero,3
+fitted,min_p_holm,0.05998874176894511
+fitted,max_hi95,0.19541620415949248
+fitted,max_hi95_cal,0.2772126834831671
+fitted,holm_t_crit,19.198325481453956
+fitted,max_abs_t,18.05985963135582
+fitted,max_abs_t_cell,"SNI-CIDS + local channels, tier H, b = 100"
+fitted,holm_sig_cells,none
+fitted,n_holm_sig|Certified joint head,0
+fitted,n_holm_sig|Sign-constrained joint head,0
+fitted,n_holm_sig|Matched control,0
+fitted,"n_holm_sig|HTL, all channels",0
+fitted,n_holm_sig|SNI-CIDS as published,0
+fitted,n_holm_sig|SNI-CIDS + local channels,0
+fitted,n_holm_sig|Pooled fine-tuning,0
+fitted,n_holm_sig|DANN fine-tuned,0
+fitted,n_holm_sig|FedAvg + personal head,0
+shared,n_cells,162
+shared,n_holm_sig,0
+shared,n_holm_sig_joint_higher,0
+shared,n_holm_sig_newcomer_higher,0
+shared,n_raw_sig,34
+shared,n_raw_sig_joint_higher,3
+shared,n_raw_sig_newcomer_higher,31
+shared,n_equivalent_tost,19
+shared,n_equivalent_tost_holm,0
+shared,n_equivalent_calibrated,11
+shared,n_positive_mean,14
+shared,n_lower_bound_above_zero,3
+shared,min_p_holm,0.05998874176894511
+shared,max_hi95,0.14790165547197104
+shared,max_hi95_cal,0.23977320048485734
+shared,holm_t_crit,19.198325481453956
+shared,max_abs_t,18.05985963135582
+shared,max_abs_t_cell,"SNI-CIDS + local channels, tier H, b = 100"
+shared,holm_sig_cells,none
+shared,n_holm_sig|Certified joint head,0
+shared,n_holm_sig|Sign-constrained joint head,0
+shared,n_holm_sig|Matched control,0
+shared,"n_holm_sig|HTL, all channels",0
+shared,n_holm_sig|SNI-CIDS as published,0
+shared,n_holm_sig|SNI-CIDS + local channels,0
+shared,n_holm_sig|Pooled fine-tuning,0
+shared,n_holm_sig|DANN fine-tuned,0
+shared,n_holm_sig|FedAvg + personal head,0

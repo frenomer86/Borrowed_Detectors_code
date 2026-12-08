@@ -1,0 +1,9 @@
+tier,corpus,capture,year,testbed,flows_raw,flows_pool,flows_dedup,conflicting_dropped,duplicates_dropped,natural_attack_rate,pool_attack_rate_after_dedup,families,features,member_rate,newcomer_rate,rate_source,shrink_factor,n_train,n_hold,n_unl,n_probe,n_eval
+H,C17,CIC-IDS2017 (CICFlowMeter),2017,CIC UNB testbed,2830743,799719,508851,143465,147403,0.197,0.4509,15,6,0.2,0.197,published corpus attack rate,1.0,30000,10000,20000,5000,20000
+H,NSL,NSL-KDD,1998,MIT Lincoln Laboratory DARPA testbed,148517,148517,49488,70526,28503,0.4812,0.0557,36,6,0.2,0.056,attack rate after deduplication (published rate infeasible),0.242,7266,2422,4844,5000,4844
+H,TON,"ToN-IoT (NetFlow-v3, coarse)",2019,UNSW Canberra IoT/IIoT testbed,27520260,799193,108734,567858,122601,0.3898,0.8018,10,6,0.39,0.39,published corpus attack rate,0.379,11367,3789,7578,5000,7578
+H,UNSW,UNSW-NB15 (Argus/Bro),2015,UNSW Canberra Cyber Range Lab,257673,257673,122594,29419,105660,0.6391,0.4499,10,6,0.639,0.5,published corpus attack rate,1.0,30000,10000,20000,5000,20000
+R,BOT,BoT-IoT (NetFlow-v3),2018,UNSW Canberra IoT testbed,16933808,451480,221365,48639,181476,0.9969,0.9519,5,46,0.8,0.5,published corpus attack rate,0.291,8734,2911,5822,5000,5822
+R,C18,CSE-CIC-IDS2018 (NetFlow-v3),2018,CSE/CIC AWS testbed,20115529,798387,406298,108640,283449,0.1293,0.4264,14,46,0.2,0.129,published corpus attack rate,1.0,30000,10000,20000,5000,20000
+R,TON,ToN-IoT (NetFlow-v3),2019,UNSW Canberra IoT/IIoT testbed,27520260,799193,179128,371413,248652,0.3898,0.815,10,46,0.39,0.39,published corpus attack rate,0.616,18487,6162,12325,5000,12325
+R,UNSW,UNSW-NB15 (NetFlow-v3),2015,UNSW Canberra Cyber Range Lab,2365424,528283,301883,0,226400,0.054,0.3166,10,46,0.2,0.054,published corpus attack rate,1.0,30000,10000,20000,5000,20000

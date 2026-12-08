@@ -1,0 +1,65 @@
+Consistency report (experiments/check_consistency.py --final --release)
+      release mode: read-only; data arrays absent, scorer cache absent
+      store read as shipped: 173691 rows
+PASS  store rebuilt from the shipped grid files equals results/store.parquet
+
+== (a) budgets versus probe pools, nested prefixes; (b) probe positives
+SKIP  data arrays not stored: probe pools and nested prefixes are not recounted from the data files
+PASS  probe positives recorded in 151592 store rows equal the shipped prefix counts (results/repro/probe_positives.csv)
+PASS  tab_probe_positives.tex equals the table rebuilt from results/repro/probe_positives.csv
+PASS  tab_probe_positives_variants.tex equals the table rebuilt from results/repro/probe_positives.csv
+
+== (c) store keys, reported splits and coverage
+PASS  no duplicate keys among 173691 rows
+      tiers in store: ['H', 'Hc', 'R', 'Rc', 'Rnf', 'Rs', 'Rt', 'heart']; systems: 42
+PASS  every system present in a tier covers every configuration of that tier at every expected budget
+
+== (d) macros and tables versus their sources
+PASS  16866 macros in numbers.tex agree with numbers.json; 16313 recomputed from the store or results files
+SKIP  120 cache macros (zero-shot inversion counts) not recomputed: the scorer cache is not stored
+PASS  433 data and cache macros recomputed from MANIFEST.json
+PASS  tab_main_H: 435 cells recomputed
+PASS  tab_main_R: 435 cells recomputed
+PASS  tab_main_Rnf: 435 cells recomputed
+PASS  tab_primary: 18 cells recomputed
+PASS  tab_supp_ablation: 702 cells recomputed
+PASS  tab_supp_ap: 1305 cells recomputed
+PASS  tab_supp_contrasts: 216 cells recomputed
+PASS  tab_supp_dev: 429 cells recomputed
+PASS  tab_supp_ece: 1305 cells recomputed
+PASS  tab_supp_mixed: 144 cells recomputed
+PASS  tab_supp_newcomer: 684 cells recomputed
+PASS  tab_supp_variants: 261 cells recomputed
+PASS  tab_value_borrowing: 486 cells recomputed
+      table provenance: cells: 13, data: 2, script: 24
+PASS  experiments/coverage_sim.py --tables: regenerated 1 file(s) in a scratch copy, identical to the packaged versions
+PASS  experiments/exp_sensitivity.py --tables: regenerated 1 file(s) in a scratch copy, identical to the packaged versions
+PASS  experiments/exp_stats_extra.py: regenerated 15 file(s) in a scratch copy, identical to the packaged versions
+PASS  experiments/exp_synth_main.py --tables: regenerated 1 file(s) in a scratch copy, identical to the packaged versions
+PASS  experiments/tune_split0.py select: regenerated 2 file(s) in a scratch copy, identical to the packaged versions
+PASS  scripts/make_compact_tables.py: regenerated 3 file(s) in a scratch copy, identical to the packaged versions
+PASS  src/vane_data.py dedup_table: regenerated 1 file(s) in a scratch copy, identical to the packaged versions
+PASS  identical queries print identical values across numbers.tex and all verified tables
+
+== (e) MANIFEST.json versus the data files
+SKIP  132 processed data files not stored: role sizes and attack rates are not recounted; the role indices are checked below
+PASS  34 role index files (data/roles) match their SHA-256 in MANIFEST.json
+      24 raw files with SHA-256 recorded (verified by scripts/download_data.sh)
+
+== (f) results catalogue
+PASS  181 shipped results files match their SHA-256 in results/repro/results_catalog.csv
+SKIP  2 catalogued results files not stored: ['results/q1/retrain_scores_split1.npz', 'results/q1/retrain_scores_split2.npz']
+PASS  183 files catalogued with SHA-256 (results/repro/results_catalog.csv): data 6, deploy 4, derived 10, figures 23, operating_point 6, positive_control 7, primary_metrics 2, q1 14, q2 13, q3_signcost 2, q4 22, q5 7, sensitivity 1, stats 9, stats_extra 40, synthetic 1, theory_checks 4, tuning 12
+PASS  76 results files named by provenance records exist
+
+== (g) figures
+PASS  results/figures/INDEX.md: the 23 shipped figures are indexed as recorded
+PASS  results/figures/INDEX.md: 23 figures indexed, 0 unknown, 0 missing
+
+== (h) README defaults block
+PASS  README defaults block matches results/tuning/split0_choices.json and src/vane.py
+
+== (i) LaTeX logs
+      paper/main.log not present
+
+SUMMARY: 0 FAIL, 0 WARN, 4 SKIP

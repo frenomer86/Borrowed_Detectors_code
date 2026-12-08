@@ -1,0 +1,24 @@
+system,parameter,statistic,value,selected,grid
+Newcomer-only head,lam_x,at_edge,1,80.0,1.0;5.0;20.0;80.0
+Newcomer-only head,lam_loc,at_edge,0,0.25,0.0625;0.25;1.0;5.0
+Certified joint head,lam_x,at_edge,0,5.0,1.0;5.0;20.0
+Certified joint head,lam_dir,at_edge,1,20.0,1.0;5.0;20.0
+Sign-constrained joint head,lam_x,at_edge,0,5.0,1.0;5.0;20.0
+Sign-constrained joint head,lam_dir,at_edge,1,20.0,1.0;5.0;20.0
+"Matched control (all channels, no polarity)",lam,at_edge,0,16.0,0.25;1.0;4.0;16.0;64.0
+"Matched control (all channels, no polarity)",mult,at_edge,0,1.0,0.5;1.0;4.0;16.0
+"HTL, all channels",lam_x,at_edge,0,1.0,0.25;1.0;4.0
+"HTL, all channels",lam_s,at_edge,1,0.25,0.25;1.0;4.0
+SNI-CIDS as published,ridge,at_edge,1,0.1,0.1;1.0;10.0
+SNI-CIDS as published,hold_w,at_edge,1,0.0,0.0;0.25;1.0
+SNI-CIDS + local channels,ridge,at_edge,0,1.0,0.1;1.0;10.0
+SNI-CIDS + local channels,hold_w,at_edge,1,0.0,0.0;0.25;1.0
+Pooled fine-tuning,n_add,at_edge,1,400.0,25;50;100;200;400
+Pooled fine-tuning,lr,at_edge,0,0.2,0.02;0.05;0.1;0.2;0.4
+Local tree only,depth,at_edge,0,4.0,3;4;6
+Local tree only,trees,at_edge,1,600.0,100;150;300;600
+Isolation Forest,max_samples,at_edge,1,64.0,64;256;1024;4096
+DANN fine-tuned,w_probe,at_edge,0,16.0,0.5;1.0;4.0;16.0;64.0
+DANN fine-tuned,epochs,at_edge,1,160.0,10;20;40;80;160
+FedAvg + personal head,lam,at_edge,1,0.1,0.1;1.0;10.0
+FedAvg + personal head,shrink,at_edge,0,0.5,0.0;0.5;1.0

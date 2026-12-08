@@ -1,0 +1,5 @@
+comparison,a,b,n_pair_splits,orientation_changes,share_changes,mean_abs_diff,max_abs_diff,inverted_a,inverted_b
+seed only (full size),full_s0,full_s1,48,6,0.125,0.05916790415843328,0.40742723643779755,22,26
+"two 5,000-flow subsamples",n5k_a,n5k_b,48,10,0.20833333333333334,0.10080272052437067,0.6122437119483948,23,23
+"full vs 5,000 (same seed)",full_s0,n5k_a,48,11,0.22916666666666666,0.14029552279195437,0.8663538843393326,22,23
+"full vs 5,000 (second seed)",full_s1,n5k_b,48,7,0.14583333333333334,0.10274105049514522,0.5276667177677155,26,23

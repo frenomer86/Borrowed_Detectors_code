@@ -1,0 +1,80 @@
+% source: script experiments/exp_stats_extra.py
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Per-member gate and P-switchN under the inversion threats of results/q5/threats.csv (full coalitions): T1 negates one member's detectors everywhere, T1s only on the newcomer's flows, T1c negates two members on the newcomer's flows. A negated member's probe AUC is one minus its clean probe AUC, so the per-member gate excludes it, and P-member returns the stored clean result of SNI-CIDS as published on the passing honest sub-coalition; this is exact because excluded members do not enter the head (a configuration in which an attacked member passes the gate on a proper sub-coalition has no exact value and is left out). P-switchN uses the threat run of SNI-CIDS as published when the coalition-level resemblance, with attacked members flipped, still reaches $\tau_N$, otherwise the newcomer-only head (N). Tiers R and H: mean of newcomer cluster means with the 95\% $t$ interval; tier Rs: per capture, $t$ on the four part means (descriptive), both: mean of the two capture means with their range. Fires counts every configuration; in tier R under T1c the one configuration in which P-member fires at 20 and 50 labels is a left-out one, so its difference over the kept configurations is 0.000.}
+\label{tab:protocol_threats}
+\begin{tabular}{lll r rc rc}
+\toprule
+& & & & \multicolumn{2}{c}{P-member} & \multicolumn{2}{c}{P-switchN} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Tier & Capture & Threat & $b$ & Fires (\%) & $-$ N & Fires (\%) & $-$ N \\
+\midrule
+R &  & clean & 20 & 6 & +0.011\,{\tiny[-0.024, +0.046]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1 & 20 & 6 & +0.011\,{\tiny[-0.024, +0.046]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1s & 20 & 6 & +0.011\,{\tiny[-0.024, +0.046]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1c & 20 & 6 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 6 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+\midrule
+H &  & clean & 20 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 6 & +0.001\,{\tiny[-0.001, +0.003]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 19 & -0.015\,{\tiny[-0.063, +0.033]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1 & 20 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 6 & +0.001\,{\tiny[-0.001, +0.003]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 6 & -0.005\,{\tiny[-0.021, +0.011]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1s & 20 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 6 & +0.001\,{\tiny[-0.001, +0.003]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 6 & -0.005\,{\tiny[-0.021, +0.011]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1c & 20 & 0 & 0.000\,{\tiny[0.000, 0.000]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 & 6 & +0.001\,{\tiny[-0.001, +0.003]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 & 6 & -0.005\,{\tiny[-0.021, +0.011]} & 0 & 0.000\,{\tiny[0.000, 0.000]} \\
+\midrule
+Rs & TON & clean & 20 &  & +0.225\,{\tiny[+0.188, +0.262]} &  & +0.238\,{\tiny[+0.201, +0.275]} \\
+ &  &  & 50 &  & +0.136\,{\tiny[+0.121, +0.151]} &  & +0.136\,{\tiny[+0.121, +0.151]} \\
+ &  &  & 200 &  & +0.061\,{\tiny[+0.048, +0.073]} &  & +0.061\,{\tiny[+0.048, +0.073]} \\
+ &  & T1 & 20 &  & +0.225\,{\tiny[+0.188, +0.261]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.136\,{\tiny[+0.120, +0.152]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.060\,{\tiny[+0.048, +0.072]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1s & 20 &  & +0.225\,{\tiny[+0.188, +0.261]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.136\,{\tiny[+0.120, +0.152]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.060\,{\tiny[+0.048, +0.072]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1c & 20 &  & +0.223\,{\tiny[+0.186, +0.260]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.135\,{\tiny[+0.120, +0.151]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.058\,{\tiny[+0.046, +0.070]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+\midrule
+Rs & UNSW & clean & 20 &  & +0.014\,{\tiny[-0.004, +0.031]} &  & +0.014\,{\tiny[-0.004, +0.031]} \\
+ &  &  & 50 &  & +0.003\,{\tiny[-0.001, +0.006]} &  & +0.003\,{\tiny[-0.001, +0.006]} \\
+ &  &  & 200 &  & +0.001\,{\tiny[+0.000, +0.002]} &  & +0.001\,{\tiny[+0.000, +0.002]} \\
+ &  & T1 & 20 &  & +0.014\,{\tiny[-0.004, +0.031]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.003\,{\tiny[-0.001, +0.006]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.001\,{\tiny[+0.000, +0.002]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1s & 20 &  & +0.014\,{\tiny[-0.004, +0.031]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.003\,{\tiny[-0.001, +0.006]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.001\,{\tiny[+0.000, +0.002]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  & T1c & 20 &  & +0.013\,{\tiny[-0.004, +0.031]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 50 &  & +0.002\,{\tiny[-0.002, +0.006]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+ &  &  & 200 &  & +0.001\,{\tiny[+0.000, +0.001]} &  & 0.000\,{\tiny[0.000, 0.000]} \\
+\midrule
+Rs & both & clean & 20 & 94 & +0.119\,{\tiny(+0.014, +0.225)} & 97 & +0.126\,{\tiny(+0.014, +0.238)} \\
+ &  &  & 50 & 100 & +0.069\,{\tiny(+0.003, +0.136)} & 100 & +0.069\,{\tiny(+0.003, +0.136)} \\
+ &  &  & 200 & 100 & +0.031\,{\tiny(+0.001, +0.061)} & 100 & +0.031\,{\tiny(+0.001, +0.061)} \\
+ &  & T1 & 20 & 94 & +0.119\,{\tiny(+0.014, +0.225)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 50 & 100 & +0.069\,{\tiny(+0.003, +0.136)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 200 & 100 & +0.031\,{\tiny(+0.001, +0.060)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  & T1s & 20 & 94 & +0.119\,{\tiny(+0.014, +0.225)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 50 & 100 & +0.069\,{\tiny(+0.003, +0.136)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 200 & 100 & +0.031\,{\tiny(+0.001, +0.060)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  & T1c & 20 & 94 & +0.118\,{\tiny(+0.013, +0.223)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 50 & 100 & +0.069\,{\tiny(+0.002, +0.135)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+ &  &  & 200 & 100 & +0.029\,{\tiny(+0.001, +0.058)} & 0 & 0.000\,{\tiny(0.000, 0.000)} \\
+\bottomrule
+\end{tabular}
+\end{table*}

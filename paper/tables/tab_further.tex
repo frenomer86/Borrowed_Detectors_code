@@ -1,0 +1,23 @@
+% source: script scripts/make_compact_tables.py
+\begin{table*}[t]
+\centering
+\caption{Further experiments, splits 1--4 unless stated. Differences are system minus newcomer-only head with the 95\% $t$ interval on the four newcomer cluster means.}
+\label{tab:further}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}p{0.15\textwidth}p{0.27\textwidth}p{0.545\textwidth}@{}}
+\toprule
+Experiment & Design & Outcome \\
+\midrule
+Stability of inversion (Q1) & Orientation across the four reporting splits; tier-R members retrained on splits 1--2 with a second seed and on two 5{,}000-flow subsamples & \OrientChangePctR\% of the tier-R pairs change orientation across splits; a new seed alone reverses \RetrainFullSzeroVsFullSoneChanges{} of \RetrainFullSzeroVsFullSonePairs{} pair--split cases, yet every retrained variant leaves \RetrainInvEveryVariantMin{} to \RetrainInvEveryVariantMax{} of them inverted. \\
+Fingerprints and single features (Q1) & Tier Rnf removes the TTL and window fields and retrains every member; univariate AUC of each feature on each capture & \RnfVanishPairSplit{} of the \RnfInvRPairSplit{} inverted pair--split cases of tier R recover in Rnf while \RnfNewInRnfPairSplit{} new ones appear, \RnfInvRnfPairSplit{} in all; \FeatOppositeR{} of the \FeatOppositeTotalR{} tier-R features and all \FeatOppositeH{} tier-H features are above one half on one capture and below it on another, \FeatStrongFlipR{} and \FeatStrongFlipH{} of them beyond 0.6 and 0.4. \\
+Certification (Q2) & Rule of Section~\ref{th:ident} on every multi-member coalition of tiers R, Rnf and H & \CertCountAll{} of \CertCountAllTotal{} coalitions certified, all with two members; median relative tetrad size \TetradRelMedianTwo{} with two members and \TetradRelMedianThree{} with three against a threshold of 0.25; under a permutation null the two-member fit index has a median of \PhiNullMedianTwo{} against an observed mean of \PhiObsMeanTwo, so it carries no evidence. \\
+Factorial decomposition (Q2) & Direction over the member detectors crossed with the source of the global sign; AUC in tiers R/Rnf/H & Synchronized direction: \FactAucSyncAnchorR/\FactAucSyncAnchorRnf/\FactAucSyncAnchorH{} with the unlabeled majority anchor, \FactAucSyncProbetenR/\FactAucSyncProbetenRnf/\FactAucSyncProbetenH{} with the sign of a 10-flow probe and \FactAucSyncOracleR/\FactAucSyncOracleRnf/\FactAucSyncOracleH{} with an oracle sign; equal weights with every detector oriented by an oracle reach \FactAucOrientedEqualOracleR/\FactAucOrientedEqualOracleRnf/\FactAucOrientedEqualOracleH. \\
+Secondary family (Q3) & Every joint head against the newcomer-only head at every budget, two-sided, Holm over all cells & None of the \SecondaryCellsSpec{} cells is significant, the smallest adjusted $p$ being \SecondaryMinPholmSpec; without adjustment \SecondaryRawSigNegSpec{} cells favor the newcomer-only head and \SecondaryRawSigPosSpec{} a joint head. Choosing the published method after the fact would allow \PosthocMaxHiHtwenty{} (\PosthocMaxHiSystemHtwenty, tier H, 20 labels). \\
+Synthetic coalitions & Four members with two learners, six regions, inversion per member or per member and region with probability $q$, shared nuisance factor $\gamma$, ten seeds per cell & Per-member inversion, $q=0.5$, $\gamma=0$: certified joint head 0.825 against 0.737 for the newcomer-only head at 20 labels; per-region inversion, $q=0.5$: 0.734 against 0.736; the unlabeled estimate was certified in 60\% to 100\% of the runs of each cell. \\
+Coverage of the interval & Simulated layout of one tier, four newcomers and four splits, Gaussian and heavy-tailed effects & Nominal 95\% interval covers \CoverageCrossedMin{} to \CoverageCrossedMax{} with crossed member effects and \CoverageNoMemberMin{} to \CoverageNoMemberMax{} with nested effects; treating the sixteen newcomer--split units as independent covers only \CoverageNaiveMin{} to \CoverageNaiveMax. \\
+Sensitivity of the certified head & Eight settings varied one at a time around the tuned configuration, tiers R and H & AUC between 0.785 and 0.796 at 20 labels, 0.873 and 0.882 at 50, and 0.933 and 0.939 at 200, against 0.794, 0.877 and 0.937 for the tuned head. \\
+\bottomrule
+\end{tabular}
+\end{table*}

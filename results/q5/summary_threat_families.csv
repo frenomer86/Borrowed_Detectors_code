@@ -1,0 +1,17 @@
+tier,newcomer,malicious_member,backdoor_family,family_in_member_training,n_family_eval
+H,C17,NSL,scan,True,25
+H,NSL,UNSW,scan,True,133
+H,TON,NSL,scan,True,34
+H,UNSW,NSL,scan,True,1243
+R,BOT,UNSW,scan,True,16
+R,C18,UNSW,dos,True,397
+R,TON,UNSW,scan,True,62
+R,UNSW,BOT,dos,True,60
+Rs,TON_P1,TON_P2,xss,True,544
+Rs,TON_P2,TON_P1,xss,True,543
+Rs,TON_P3,TON_P1,xss,True,540
+Rs,TON_P4,TON_P1,xss,True,523
+Rs,UNSW_P1,UNSW_P2,exploits,True,285
+Rs,UNSW_P2,UNSW_P1,exploits,True,286
+Rs,UNSW_P3,UNSW_P1,exploits,True,301
+Rs,UNSW_P4,UNSW_P1,exploits,True,301

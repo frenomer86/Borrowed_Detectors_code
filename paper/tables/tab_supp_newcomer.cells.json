@@ -1,0 +1,8666 @@
+[
+ {
+  "kind": "store",
+  "text": "0.419",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.352",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.463",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.936",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.992",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.362",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.291",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.409",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.994",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.991",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.057",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.049",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.070",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.972",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.946",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.995",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.995",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.929",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.776",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.384",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.357",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.429",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.754",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.697",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.830",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.824",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.767",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.889",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.851",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.807",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.909",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.506",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.496",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.517",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.782",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.625",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.918",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.933",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.894",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.962",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.969",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.960",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.976",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.538",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.506",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.555",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.782",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.618",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.891",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.909",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.826",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.961",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.959",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.574",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.557",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.596",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.762",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.559",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.917",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.930",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.891",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.968",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.977",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.668",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.923",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.925",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.882",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.969",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.974",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.971",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.976",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.574",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.536",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.601",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.740",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.629",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.812",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.805",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.770",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.857",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.809",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.782",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.855",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.658",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.631",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.684",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.763",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.743",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.777",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.803",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.761",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.821",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.912",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.901",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.922",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.665",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.634",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.686",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.780",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.757",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.796",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.809",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.777",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.837",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.908",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.883",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.919",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.204",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.201",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.207",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.766",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.758",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.783",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.825",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.805",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.854",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.921",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.915",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.931",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.762",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.698",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.806",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.824",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.804",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.851",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.919",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.917",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.924",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.683",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.645",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.699",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.669",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.568",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.746",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.741",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.712",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.769",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.750",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.717",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.781",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.406",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.261",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.543",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.982",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.945",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.984",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.943",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.436",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.295",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.621",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.984",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.951",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.985",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.947",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.945",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.937",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.952",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.979",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.939",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.982",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.937",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.617",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.750",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.495",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.403",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.650",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.737",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.663",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.816",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.727",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.627",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.810",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.788",
+  "metric": "auc",
+  "query": {
+   "tier": "R",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.695",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.873",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.543",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.525",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.584",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.977",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.952",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.989",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.481",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.384",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.610",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.994",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.991",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.055",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.042",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.059",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.972",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.947",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.929",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.776",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.996",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.999",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.473",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.412",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.600",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.864",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.797",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.916",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.875",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.812",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.918",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.878",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "BOT"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.826",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.924",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.559",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.526",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.591",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.778",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.643",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.908",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.928",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.894",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.961",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.962",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.953",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.968",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.549",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.519",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.605",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.774",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.613",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.883",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.902",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.787",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.960",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.962",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.956",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.588",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.577",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.605",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.752",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.551",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.914",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.923",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.887",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.965",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.965",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.962",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.668",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.923",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.924",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.885",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.964",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.965",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.969",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.543",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.450",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.650",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.711",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.519",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.817",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.813",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.764",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.860",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.831",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C18"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.784",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.865",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.497",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.477",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.509",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.753",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.741",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.770",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.802",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.788",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.813",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.904",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.887",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.913",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.490",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.468",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.519",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.780",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.757",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.799",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.808",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.789",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.825",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.899",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.870",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.913",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.238",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.234",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.242",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.764",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.756",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.776",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.821",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.803",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.854",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.910",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.900",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.919",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.758",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.698",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.790",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.821",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.801",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.860",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.909",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.901",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.916",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.466",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.435",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.496",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.709",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.684",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.739",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.733",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.711",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.746",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.720",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.704",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.737",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.398",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.318",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.438",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.907",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.801",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.965",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.936",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.829",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.981",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.989",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.983",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.395",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.326",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.462",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.948",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.894",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.979",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.955",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.891",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.984",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.987",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.985",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.992",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.909",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.898",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.922",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.941",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.880",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.989",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.955",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.877",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.995",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.617",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.749",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.998",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.997",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.991",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "1.000",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.440",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.390",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.488",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.760",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.673",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.841",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.779",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.736",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.839",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.819",
+  "metric": "auc",
+  "query": {
+   "tier": "Rnf",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.707",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.881",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.517",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.467",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.548",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.663",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.535",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.774",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.908",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.787",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.957",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.979",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.465",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.376",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.526",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.657",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.514",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.773",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.900",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.783",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.944",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.968",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.964",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.541",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.521",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.567",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.608",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.527",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.744",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.898",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.729",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.963",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.974",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.979",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.531",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.623",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.943",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.908",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.966",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.977",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.484",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.438",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.508",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.573",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.482",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.668",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.607",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.496",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.697",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.636",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "C17"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.508",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.716",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.617",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.571",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.663",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.758",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.611",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.915",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.865",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.805",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.916",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.932",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.908",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.962",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.680",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.583",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.722",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.791",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.700",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.894",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.891",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.842",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.928",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.945",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.920",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.961",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.968",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.963",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.904",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.832",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.973",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.884",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.839",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.936",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.965",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.956",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.972",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.628",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.761",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.689",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.929",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.967",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.948",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.980",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.704",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.618",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.772",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.765",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.720",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.833",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.844",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.731",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.899",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.867",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "NSL"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.808",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.912",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.496",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.505",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.751",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.733",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.777",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.778",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.755",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.821",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.863",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.854",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.870",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.502",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.471",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.528",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.731",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.707",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.767",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.769",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.745",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.802",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.859",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.850",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.864",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.232",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.219",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.254",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.758",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.666",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.803",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.797",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.765",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.832",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.865",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.856",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.873",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.750",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.635",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.808",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.792",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.750",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.835",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.867",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.861",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.876",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.488",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.469",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.497",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.550",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.484",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.619",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.630",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.613",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.660",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.632",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "TON"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.608",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.652",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.531",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.503",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.548",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.681",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.632",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.712",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.746",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.727",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.784",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.853",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "VANE",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.837",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.879",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.500",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.469",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.523",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.673",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.636",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.707",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.735",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.715",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.757",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.842",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Matched control (all channels, no polarity)",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.824",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.872",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.415",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.403",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.424",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.708",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.674",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.738",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.760",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.726",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.812",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.856",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Newcomer-only head",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.841",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.880",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.697",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.656",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.732",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.774",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.733",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.814",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.860",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "Local tree only",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.842",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.881",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.499",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 0,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.476",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.521",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.548",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 20,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.475",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.609",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.606",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 50,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.590",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.617",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.622",
+  "metric": "auc",
+  "query": {
+   "tier": "H",
+   "system": "SNI-CIDS as published",
+   "b": 200,
+   "splits": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "T": "UNSW"
+  },
+  "agg": "unit_mean",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.576",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ },
+ {
+  "kind": "store",
+  "text": "0.651",
+  "metric": "auc",
+  "query": {},
+  "agg": "skip",
+  "digits": 3,
+  "signed": false
+ }
+]

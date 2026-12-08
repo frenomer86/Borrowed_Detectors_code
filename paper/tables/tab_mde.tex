@@ -1,0 +1,22 @@
+% source: script experiments/exp_stats_extra.py
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Sensitivity of the six primary comparisons (AUC, joint head minus newcomer-only head). SE is the standard error of the mean of the four cluster differences. The minimum detectable difference is the smallest observed mean that the one-sided $t$ test (3 degrees of freedom) would have declared significant at the observed spread, at the first Holm step ($\alpha=0.05/6$, $t_3=4.86$) and at $\alpha=0.05$ without adjustment ($t_3=2.35$); the 80\% power column gives the true benefit that the same test detects with probability 0.8 (noncentral $t$). The equal-effects bound widens the upper half of the 95\% interval by the largest multiplier that the coverage simulation of the crossed layout with member effects as large as newcomer effects (experiments/coverage\_sim.py) requires for the upper bound alone to hold with probability 0.975 ($m_{\max}=1.40$): difference $+\,m_{\max}\times$(upper bound $-$ difference), shown for the three fallback versions (as specified; fitted only, i.e. probes holding both classes; shared fallback, i.e. difference set to zero on one-class probes). The bounds calibrated at the variance components estimated for each comparison, which the article reports, are in the calibration table. In P3 (fitted only) only 3 clusters remain (2 degrees of freedom).}
+\label{tab:mde}
+\begin{tabular}{lllr cc c cc cc ccc}
+\toprule
+& Joint head & Tier & $b$ & Difference & Upper 95\% & SE & \multicolumn{2}{c}{Minimum detectable} & \multicolumn{2}{c}{80\% power} & \multicolumn{3}{c}{Equal-effects bound} \\
+\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-14}
+& & & & & & & Holm & $\alpha=0.05$ & Holm & $\alpha=0.05$ & Spec. & Fitted & Shared \\
+\midrule
+P1 & Certified joint head & R & 10 & -0.042 & +0.033 & 0.024 & 0.114 & 0.055 & 0.147 & 0.078 & +0.064 & +0.042 & +0.043 \\
+P2 & Certified joint head & R & 50 & -0.004 & +0.016 & 0.006 & 0.030 & 0.014 & 0.038 & 0.020 & +0.023 & +0.023 & +0.023 \\
+P3 & Certified joint head & H & 10 & -0.060 & +0.096 & 0.049 & 0.238 & 0.115 & 0.306 & 0.162 & +0.159 & +0.123 & +0.038 \\
+P4 & Certified joint head & H & 50 & -0.011 & +0.011 & 0.007 & 0.033 & 0.016 & 0.043 & 0.022 & +0.020 & +0.020 & +0.020 \\
+P5 & SNI-CIDS + local channels & R & 20 & +0.011 & +0.067 & 0.018 & 0.086 & 0.042 & 0.111 & 0.058 & +0.090 & +0.090 & +0.090 \\
+P6 & SNI-CIDS + local channels & H & 20 & -0.035 & +0.068 & 0.032 & 0.157 & 0.076 & 0.202 & 0.107 & +0.109 & +0.145 & +0.117 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,13 @@
+tier,transition,statistic,value,n
+R,"full size -> 5,000 flows",n_cases,48.0,48
+R,"full size -> 5,000 flows",n_changed,11.0,48
+R,"full size -> 5,000 flows",n_censored,1.0,11
+R,"full size -> 5,000 flows",median_b95,184.0,11
+R,"new 5,000-flow sample",n_cases,48.0,48
+R,"new 5,000-flow sample",n_changed,10.0,48
+R,"new 5,000-flow sample",n_censored,0.0,10
+R,"new 5,000-flow sample",median_b95,339.0,10
+R,"reseed, full size",n_cases,48.0,48
+R,"reseed, full size",n_changed,6.0,48
+R,"reseed, full size",n_censored,2.0,6
+R,"reseed, full size",median_b95,680.0,6

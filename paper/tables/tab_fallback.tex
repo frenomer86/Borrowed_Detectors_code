@@ -1,0 +1,37 @@
+% source: script experiments/exp_stats_extra.py
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Fallback sensitivity of the AUC difference joint head minus newcomer-only head. When the probe holds one class, the newcomer-only head returns the newcomer's Isolation Forest fitted on its unlabeled flows, whereas every joint head returns the coalition's zero-label output. \emph{As specified}: all configurations (the primary analysis); \emph{fitted only}: configurations whose probe holds both classes, so that a newcomer whose probes all hold one class drops out (cl.: clusters left); \emph{shared fallback}: all configurations, with the difference set to zero where the probe holds one class, as if both systems shared one fallback. Entries are means of newcomer cluster means over splits 1--4 with the 95\% $t$ interval on the cluster means (clusters $-\,1$ degrees of freedom); one-class gives the configurations whose probe holds one class out of all configurations of the cell. Holm-adjusted one-sided $p$ values are given within each version over P1--P6.}
+\label{tab:fallback}
+\begin{tabular}{lllrr ccc ccc}
+\toprule
+& Joint head & Tier & $b$ & One-class & \multicolumn{3}{c}{Difference [95\% interval]} & \multicolumn{3}{c}{Holm $p$} \\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+& & & & & As specified & Fitted only & Shared fallback & Spec. & Fitted & Shared \\
+\midrule
+P1 & Certified joint head & R & 10 & 14/112 & -0.042\,{\tiny[-0.117, +0.033]} & -0.013\,{\tiny[-0.051, +0.026]} & -0.012\,{\tiny[-0.051, +0.027]} & 1.000 & 1.000 & 1.000 \\
+P2 & Certified joint head & R & 50 & 0/112 & -0.004\,{\tiny[-0.024, +0.016]} & -0.004\,{\tiny[-0.024, +0.016]} & -0.004\,{\tiny[-0.024, +0.016]} & 1.000 & 1.000 & 1.000 \\
+P3 & Certified joint head & H & 10 & 42/112 & -0.060\,{\tiny[-0.216, +0.096]} & -0.029\,{\tiny[-0.137, +0.079]}\,{\tiny(3 cl.)} & -0.012\,{\tiny[-0.048, +0.023]} & 1.000 & 1.000 & 1.000 \\
+P4 & Certified joint head & H & 50 & 0/112 & -0.011\,{\tiny[-0.032, +0.011]} & -0.011\,{\tiny[-0.032, +0.011]} & -0.011\,{\tiny[-0.032, +0.011]} & 1.000 & 1.000 & 1.000 \\
+P5 & SNI-CIDS + local channels & R & 20 & 0/112 & +0.011\,{\tiny[-0.046, +0.067]} & +0.011\,{\tiny[-0.046, +0.067]} & +0.011\,{\tiny[-0.046, +0.067]} & 1.000 & 1.000 & 1.000 \\
+P6 & SNI-CIDS + local channels & H & 20 & 21/112 & -0.035\,{\tiny[-0.139, +0.068]} & +0.002\,{\tiny[-0.100, +0.103]} & -0.006\,{\tiny[-0.094, +0.081]} & 1.000 & 1.000 & 1.000 \\
+\midrule
+\multicolumn{11}{l}{\textit{Further joint heads at the budgets with one-class probes (rows not shown above)}} \\
+ & Certified joint head & Rnf & 10 & 14/112 & -0.046\,{\tiny[-0.157, +0.064]} & -0.017\,{\tiny[-0.070, +0.036]} & -0.017\,{\tiny[-0.062, +0.029]} & & & \\
+ & Certified joint head & H & 20 & 21/112 & -0.032\,{\tiny[-0.165, +0.102]} & +0.020\,{\tiny[-0.051, +0.090]} & +0.010\,{\tiny[-0.045, +0.065]} & & & \\
+ & Matched control & R & 10 & 14/112 & -0.004\,{\tiny[-0.083, +0.075]} & +0.021\,{\tiny[-0.002, +0.044]} & +0.018\,{\tiny[-0.000, +0.036]} & & & \\
+ & Matched control & Rnf & 10 & 14/112 & -0.015\,{\tiny[-0.116, +0.086]} & +0.016\,{\tiny[+0.001, +0.030]} & +0.014\,{\tiny[+0.001, +0.026]} & & & \\
+ & Matched control & H & 10 & 42/112 & -0.061\,{\tiny[-0.188, +0.067]} & -0.023\,{\tiny[-0.127, +0.080]}\,{\tiny(3 cl.)} & -0.009\,{\tiny[-0.039, +0.022]} & & & \\
+ & Matched control & H & 20 & 21/112 & -0.032\,{\tiny[-0.137, +0.074]} & +0.012\,{\tiny[-0.070, +0.093]} & +0.002\,{\tiny[-0.063, +0.068]} & & & \\
+\midrule
+\multicolumn{11}{l}{\textit{One-class probes: newcomers without any fitted head and mean AUC of the two fallbacks on the one-class configurations}} \\
+& Tier & $b$ & Units & \multicolumn{3}{l}{No fitted head} & \multicolumn{2}{l}{Isolation Forest} & \multicolumn{2}{l}{Coalition (certified)} \\
+ & R & 10 & 2/16 & \multicolumn{3}{l}{none} & \multicolumn{2}{l}{0.759} & \multicolumn{2}{l}{0.521} \\
+ & Rnf & 10 & 2/16 & \multicolumn{3}{l}{none} & \multicolumn{2}{l}{0.751} & \multicolumn{2}{l}{0.512} \\
+ & H & 10 & 6/16 & \multicolumn{3}{l}{CIC-IDS2017} & \multicolumn{2}{l}{0.684} & \multicolumn{2}{l}{0.557} \\
+ & H & 20 & 3/16 & \multicolumn{3}{l}{none} & \multicolumn{2}{l}{0.824} & \multicolumn{2}{l}{0.603} \\
+\bottomrule
+\end{tabular}
+\end{table*}

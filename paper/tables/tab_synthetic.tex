@@ -1,0 +1,25 @@
+% source: script experiments/exp_synth_main.py --tables
+\begin{table*}[t]
+\centering
+\caption{Controlled synthetic coalitions (four members with two learners each, six regions, ten seeds per cell): mean AUC at budgets $b=0$, $20$ and $50$. Inversions are drawn per member (the newcomer reverses a member on all regions) or per member and region, with probability $q$; $\gamma$ is the strength of a factor shared by all members and unrelated to the label. The certification rate of the unlabeled stage is given for the certified joint head. The newcomer-only head uses the newcomer's tree and linear channels with the settings tuned on split 0; without labels, or with a probe of one class, it returns its Isolation Forest on the unlabeled flows. The certified joint head without the unlabeled synchronization is compared in the ablation table (Table~\ref{tab:supp_ablation}).}
+\label{tab:synthetic}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccccccccccccc@{}}
+\toprule
+Inversion & $q$ & $\gamma$ & Cert. & \multicolumn{3}{c}{Certified joint head} & \multicolumn{3}{c}{Newcomer-only head} & \multicolumn{3}{c}{Matched control} & \multicolumn{3}{c}{Local tree only} \\
+ & & & (\%) & 0 & 20 & 50 & 0 & 20 & 50 & 0 & 20 & 50 & 0 & 20 & 50 \\
+\midrule
+member & 0 & 0 & 100 & 0.863 & 0.842 & 0.849 & 0.543 & 0.737 & 0.773 & 0.863 & 0.813 & 0.828 & -- & 0.706 & 0.766 \\
+member & 0 & 1 & 100 & 0.827 & 0.819 & 0.826 & 0.543 & 0.737 & 0.773 & 0.827 & 0.797 & 0.814 & -- & 0.706 & 0.766 \\
+member & 0.25 & 0 & 100 & 0.673 & 0.844 & 0.845 & 0.543 & 0.737 & 0.773 & 0.779 & 0.825 & 0.830 & -- & 0.706 & 0.766 \\
+member & 0.25 & 1 & 80 & 0.724 & 0.819 & 0.828 & 0.543 & 0.737 & 0.773 & 0.733 & 0.811 & 0.822 & -- & 0.706 & 0.766 \\
+member & 0.5 & 0 & 100 & 0.356 & 0.825 & 0.838 & 0.543 & 0.737 & 0.773 & 0.473 & 0.822 & 0.827 & -- & 0.706 & 0.766 \\
+member & 0.5 & 1 & 60 & 0.404 & 0.789 & 0.827 & 0.543 & 0.737 & 0.773 & 0.469 & 0.810 & 0.823 & -- & 0.706 & 0.766 \\
+region & 0.25 & 0 & 100 & 0.622 & 0.807 & 0.810 & 0.533 & 0.736 & 0.759 & 0.770 & 0.776 & 0.794 & -- & 0.718 & 0.753 \\
+region & 0.25 & 1 & 80 & 0.663 & 0.787 & 0.801 & 0.533 & 0.736 & 0.759 & 0.731 & 0.768 & 0.787 & -- & 0.718 & 0.753 \\
+region & 0.5 & 0 & 100 & 0.472 & 0.734 & 0.777 & 0.533 & 0.736 & 0.759 & 0.475 & 0.720 & 0.772 & -- & 0.718 & 0.753 \\
+region & 0.5 & 1 & 60 & 0.501 & 0.739 & 0.775 & 0.533 & 0.736 & 0.759 & 0.485 & 0.712 & 0.771 & -- & 0.718 & 0.753 \\
+\bottomrule
+\end{tabular}
+\end{table*}

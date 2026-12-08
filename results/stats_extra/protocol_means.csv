@@ -1,0 +1,277 @@
+tier,b,system,mean,best_fixed
+R,10,Newcomer-only head,0.8167391178993533,False
+R,10,Certified joint head,0.7751251637761548,False
+R,10,Sign-constrained joint head,0.7741859553009688,False
+R,10,Matched control,0.8128571834259297,False
+R,10,SNI-CIDS as published,0.695918943384519,False
+R,10,SNI-CIDS + local channels,0.8146279000978738,False
+R,10,Local tree only,0.665091002679873,False
+R,10,"Matched control, newcomer fallback",0.834714790123766,True
+R,10,P-default,0.834714790123766,False
+R,10,P-switch,0.8272474152482956,False
+R,10,P-switchN,0.8161774257793679,False
+R,10,P-member,0.8254757545815226,False
+R,20,Newcomer-only head,0.8697289281454768,False
+R,20,Certified joint head,0.8747446400970823,False
+R,20,Sign-constrained joint head,0.8743201166040705,False
+R,20,Matched control,0.8851995296261552,True
+R,20,SNI-CIDS as published,0.7250948006780248,False
+R,20,SNI-CIDS + local channels,0.8802482747033982,False
+R,20,Local tree only,0.7438500764254458,False
+R,20,"Matched control, newcomer fallback",0.8851995296261552,False
+R,20,P-default,0.8851995296261552,False
+R,20,P-switch,0.8843962918040734,False
+R,20,P-switchN,0.8713039681273023,False
+R,20,P-member,0.8760290880727787,False
+R,50,Newcomer-only head,0.9331755027212923,True
+R,50,Certified joint head,0.9291970094715866,False
+R,50,Sign-constrained joint head,0.9289433203893773,False
+R,50,Matched control,0.9252786033444098,False
+R,50,SNI-CIDS as published,0.7740919721709824,False
+R,50,SNI-CIDS + local channels,0.9257736354282724,False
+R,50,Local tree only,0.8738102738417475,False
+R,50,"Matched control, newcomer fallback",0.9252786033444098,False
+R,50,P-default,0.9252786033444098,False
+R,50,P-switch,0.9243518763841974,False
+R,50,P-switchN,0.9331755027212923,False
+R,50,P-member,0.9331755027212923,False
+R,200,Newcomer-only head,0.9726366291073887,True
+R,200,Certified joint head,0.9692984045122419,False
+R,200,Sign-constrained joint head,0.9692766558221444,False
+R,200,Matched control,0.9678134491142013,False
+R,200,SNI-CIDS as published,0.7994810868515839,False
+R,200,SNI-CIDS + local channels,0.9618677759013736,False
+R,200,Local tree only,0.9724729315476839,False
+R,200,"Matched control, newcomer fallback",0.9678134491142013,False
+R,200,P-default,0.9678134491142013,False
+R,200,P-switch,0.9636712851722742,False
+R,200,P-switchN,0.9726366291073887,False
+R,200,P-member,0.9726366291073887,False
+Rnf,10,Newcomer-only head,0.8066397838406218,False
+Rnf,10,Certified joint head,0.7601675529487526,False
+Rnf,10,Sign-constrained joint head,0.7586505339643975,False
+Rnf,10,Matched control,0.7917539813813544,False
+Rnf,10,SNI-CIDS as published,0.6844302888724433,False
+Rnf,10,SNI-CIDS + local channels,0.7791572584671813,False
+Rnf,10,Local tree only,0.6610066075390322,False
+Rnf,10,"Matched control, newcomer fallback",0.8202366496112508,True
+Rnf,10,P-default,0.8202366496112508,False
+Rnf,10,P-switch,0.8094406158515504,False
+Rnf,10,P-switchN,0.8075491586796574,False
+Rnf,10,P-member,0.813997313382678,False
+Rnf,20,Newcomer-only head,0.8575443737074354,False
+Rnf,20,Certified joint head,0.8535648157388667,False
+Rnf,20,Sign-constrained joint head,0.8517186303731965,False
+Rnf,20,Matched control,0.8738978479862034,True
+Rnf,20,SNI-CIDS as published,0.760951606860764,False
+Rnf,20,SNI-CIDS + local channels,0.8555998852209461,False
+Rnf,20,Local tree only,0.7428550560224887,False
+Rnf,20,"Matched control, newcomer fallback",0.8738978479862034,False
+Rnf,20,P-default,0.8738978479862034,False
+Rnf,20,P-switch,0.8680068616717869,False
+Rnf,20,P-switchN,0.861168003227378,False
+Rnf,20,P-member,0.8575443737074354,False
+Rnf,50,Newcomer-only head,0.9237097446471468,True
+Rnf,50,Certified joint head,0.9156951333663018,False
+Rnf,50,Sign-constrained joint head,0.914514456691923,False
+Rnf,50,Matched control,0.9157780290171116,False
+Rnf,50,SNI-CIDS as published,0.8000351050975858,False
+Rnf,50,SNI-CIDS + local channels,0.9035088953490684,False
+Rnf,50,Local tree only,0.872336580447283,False
+Rnf,50,"Matched control, newcomer fallback",0.9157780290171116,False
+Rnf,50,P-default,0.9157780290171116,False
+Rnf,50,P-switch,0.9130431314198026,False
+Rnf,50,P-switchN,0.9237097446471468,False
+Rnf,50,P-member,0.9237097446471468,False
+Rnf,200,Newcomer-only head,0.9673774939065826,False
+Rnf,200,Certified joint head,0.9630956315358054,False
+Rnf,200,Sign-constrained joint head,0.9625739061882318,False
+Rnf,200,Matched control,0.9615160991224214,False
+Rnf,200,SNI-CIDS as published,0.8121795724689076,False
+Rnf,200,SNI-CIDS + local channels,0.9505519849215057,False
+Rnf,200,Local tree only,0.9674815858490295,True
+Rnf,200,"Matched control, newcomer fallback",0.9615160991224214,False
+Rnf,200,P-default,0.9615160991224214,False
+Rnf,200,P-switch,0.9594641142268936,False
+Rnf,200,P-switchN,0.9655063823273874,False
+Rnf,200,P-member,0.9673774939065826,False
+H,10,Newcomer-only head,0.7016707211835134,True
+H,10,Certified joint head,0.6414206432085108,False
+H,10,Sign-constrained joint head,0.6431819340135151,False
+H,10,Matched control,0.641025076653968,False
+H,10,SNI-CIDS as published,0.5833400082908751,False
+H,10,SNI-CIDS + local channels,0.6531870308276119,False
+H,10,Local tree only,0.5965721802623696,False
+H,10,"Matched control, newcomer fallback",0.6930226357430329,False
+H,10,P-default,0.6930226357430329,False
+H,10,P-switch,0.6881760608258101,False
+H,10,P-switchN,0.7002048470422167,False
+H,10,P-member,0.7016707211835134,False
+H,20,Newcomer-only head,0.7446502930804583,False
+H,20,Certified joint head,0.7130675341170968,False
+H,20,Sign-constrained joint head,0.7106957899684347,False
+H,20,Matched control,0.7129829999291724,False
+H,20,SNI-CIDS as published,0.6089311104221158,False
+H,20,SNI-CIDS + local channels,0.7091985246792405,False
+H,20,Local tree only,0.6513163516178584,False
+H,20,"Matched control, newcomer fallback",0.7469423439412102,True
+H,20,P-default,0.7469423439412102,False
+H,20,P-switch,0.7442141771866174,False
+H,20,P-switchN,0.743368591773565,False
+H,20,P-member,0.7446502930804583,False
+H,50,Newcomer-only head,0.8349431549751585,True
+H,50,Certified joint head,0.8242604181685881,False
+H,50,Sign-constrained joint head,0.8236731411855629,False
+H,50,Matched control,0.8238627227139004,False
+H,50,SNI-CIDS as published,0.6717284731055286,False
+H,50,SNI-CIDS + local channels,0.8199527737133846,False
+H,50,Local tree only,0.799244062141741,False
+H,50,"Matched control, newcomer fallback",0.8238627227139004,False
+H,50,P-default,0.8238627227139004,False
+H,50,P-switch,0.8240629283852472,False
+H,50,P-switchN,0.8350732611885616,False
+H,50,P-member,0.8353358449666679,False
+H,200,Newcomer-only head,0.9151261392201298,False
+H,200,Certified joint head,0.905331908457143,False
+H,200,Sign-constrained joint head,0.9055402476441758,False
+H,200,Matched control,0.9035645665255245,False
+H,200,SNI-CIDS as published,0.6892857965092147,False
+H,200,SNI-CIDS + local channels,0.9032832758592615,False
+H,200,Local tree only,0.9165396409696706,True
+H,200,"Matched control, newcomer fallback",0.9035645665255245,False
+H,200,P-default,0.9035645665255245,False
+H,200,P-switch,0.8998216776875329,False
+H,200,P-switchN,0.9119405613160341,False
+H,200,P-member,0.9065551791351776,False
+Rt,10,Newcomer-only head,0.6847140465166615,False
+Rt,10,Certified joint head,0.6098977475533669,False
+Rt,10,Sign-constrained joint head,0.6083677363061518,False
+Rt,10,Matched control,0.6305308081548585,False
+Rt,10,SNI-CIDS as published,0.6092301552537083,False
+Rt,10,SNI-CIDS + local channels,0.6315062825438544,False
+Rt,10,Local tree only,0.496247045877112,False
+Rt,10,"Matched control, newcomer fallback",0.6911518683466854,True
+Rt,10,P-default,0.6911518683466854,False
+Rt,10,P-switch,0.6903537300765079,False
+Rt,10,P-switchN,0.6767702819144228,False
+Rt,10,P-member,0.6807458703545844,False
+Rt,20,Newcomer-only head,0.7586751348871812,True
+Rt,20,Certified joint head,0.679825912241496,False
+Rt,20,Sign-constrained joint head,0.6785356652912969,False
+Rt,20,Matched control,0.6916619699491459,False
+Rt,20,SNI-CIDS as published,0.6180193368798339,False
+Rt,20,SNI-CIDS + local channels,0.681154942559365,False
+Rt,20,Local tree only,0.6318088401153321,False
+Rt,20,"Matched control, newcomer fallback",0.7323614863531499,False
+Rt,20,P-default,0.7323614863531499,False
+Rt,20,P-switch,0.7248123677747907,False
+Rt,20,P-switchN,0.7543402005174823,False
+Rt,20,P-member,0.7548879803535542,False
+Rt,50,Newcomer-only head,0.8128034741519424,True
+Rt,50,Certified joint head,0.7795939458430152,False
+Rt,50,Sign-constrained joint head,0.7785822340946698,False
+Rt,50,Matched control,0.7758452905002008,False
+Rt,50,SNI-CIDS as published,0.6274815555571416,False
+Rt,50,SNI-CIDS + local channels,0.757746328813554,False
+Rt,50,Local tree only,0.7277432082598995,False
+Rt,50,"Matched control, newcomer fallback",0.7758452905002008,False
+Rt,50,P-default,0.7758452905002008,False
+Rt,50,P-switch,0.7675625596949363,False
+Rt,50,P-switchN,0.8033046693719249,False
+Rt,50,P-member,0.8116555043070591,False
+Rt,200,Newcomer-only head,0.8100355079626611,False
+Rt,200,Certified joint head,0.7767958340957936,False
+Rt,200,Sign-constrained joint head,0.775882279497327,False
+Rt,200,Matched control,0.779210593878917,False
+Rt,200,SNI-CIDS as published,0.6571287748796321,False
+Rt,200,SNI-CIDS + local channels,0.7393967285189624,False
+Rt,200,Local tree only,0.8188490294212333,True
+Rt,200,"Matched control, newcomer fallback",0.779210593878917,False
+Rt,200,P-default,0.779210593878917,False
+Rt,200,P-switch,0.7730315184241262,False
+Rt,200,P-switchN,0.8056070103107928,False
+Rt,200,P-member,0.8100355079626611,False
+Rs,10,Newcomer-only head,0.8476546615794486,False
+Rs,10,Certified joint head,0.9699609053741773,False
+Rs,10,Sign-constrained joint head,0.9699608256916135,False
+Rs,10,Matched control,0.9213902309279651,False
+Rs,10,SNI-CIDS as published,0.9856452344412667,True
+Rs,10,SNI-CIDS + local channels,0.9779905893493994,False
+Rs,10,Local tree only,0.5950543619573254,False
+Rs,10,"Matched control, newcomer fallback",0.918742880203304,False
+Rs,10,P-default,0.918742880203304,False
+Rs,10,P-switch,0.9818050208453475,False
+Rs,10,P-switchN,0.9818050208453475,False
+Rs,10,P-member,0.9669012899818591,False
+Rs,20,Newcomer-only head,0.858844488717099,False
+Rs,20,Certified joint head,0.9721002879551864,False
+Rs,20,Sign-constrained joint head,0.9721004275674983,False
+Rs,20,Matched control,0.9417030112021973,False
+Rs,20,SNI-CIDS as published,0.9858240294694289,True
+Rs,20,SNI-CIDS + local channels,0.9763118374463583,False
+Rs,20,Local tree only,0.7191739462851043,False
+Rs,20,"Matched control, newcomer fallback",0.9409616411210486,False
+Rs,20,P-default,0.9409616411210486,False
+Rs,20,P-switch,0.9840185636751437,False
+Rs,20,P-switchN,0.9840185636751437,False
+Rs,20,P-member,0.9757731652678878,False
+Rs,50,Newcomer-only head,0.9165003167564267,False
+Rs,50,Certified joint head,0.9793551392245159,False
+Rs,50,Sign-constrained joint head,0.9793551779345552,False
+Rs,50,Matched control,0.9708351915744333,False
+Rs,50,SNI-CIDS as published,0.9855831922162624,True
+Rs,50,SNI-CIDS + local channels,0.9776816355023468,False
+Rs,50,Local tree only,0.8569239303127597,False
+Rs,50,"Matched control, newcomer fallback",0.9708351915744333,False
+Rs,50,P-default,0.9708351915744333,False
+Rs,50,P-switch,0.9855831922162624,False
+Rs,50,P-switchN,0.9855831922162624,False
+Rs,50,P-member,0.9855831922162624,False
+Rs,200,Newcomer-only head,0.9561712923234691,False
+Rs,200,Certified joint head,0.9817356894805482,False
+Rs,200,Sign-constrained joint head,0.9817297348039575,False
+Rs,200,Matched control,0.9803507176415022,False
+Rs,200,SNI-CIDS as published,0.9862693588833326,True
+Rs,200,SNI-CIDS + local channels,0.9803396047945552,False
+Rs,200,Local tree only,0.9549231232994443,False
+Rs,200,"Matched control, newcomer fallback",0.9803507176415022,False
+Rs,200,P-default,0.9803507176415022,False
+Rs,200,P-switch,0.9862693588833326,False
+Rs,200,P-switchN,0.9862693588833326,False
+Rs,200,P-member,0.9862693588833326,False
+heart,10,Newcomer-only head,0.6562690067264614,False
+heart,10,Certified joint head,0.7533597706579279,False
+heart,10,Sign-constrained joint head,0.7563585599385437,True
+heart,10,Matched control,0.7306570287532015,False
+heart,10,SNI-CIDS as published,0.7116469222246375,False
+heart,10,SNI-CIDS + local channels,0.7256720955824879,False
+heart,10,Local tree only,0.5993693930462566,False
+heart,10,"Matched control, newcomer fallback",0.6558867130182119,False
+heart,10,P-default,0.6558867130182119,False
+heart,10,P-switch,0.6502144867278776,False
+heart,10,P-switchN,0.6571073454989969,False
+heart,10,P-member,0.6572857484148449,False
+heart,20,Newcomer-only head,0.6779592788985446,False
+heart,20,Certified joint head,0.7599894052379226,False
+heart,20,Sign-constrained joint head,0.7620467803580753,True
+heart,20,Matched control,0.7531744894444328,False
+heart,20,SNI-CIDS as published,0.7344197491106284,False
+heart,20,SNI-CIDS + local channels,0.719628918101173,False
+heart,20,Local tree only,0.6668282556478585,False
+heart,20,"Matched control, newcomer fallback",0.6958084180158614,False
+heart,20,P-default,0.6958084180158614,False
+heart,20,P-switch,0.6905673504498612,False
+heart,20,P-switchN,0.6757288654553772,False
+heart,20,P-member,0.6763722652832291,False
+heart,50,Newcomer-only head,0.7660801193771936,False
+heart,50,Certified joint head,0.7888512134128131,False
+heart,50,Sign-constrained joint head,0.7890010904806894,False
+heart,50,Matched control,0.807129740708468,True
+heart,50,SNI-CIDS as published,0.7437291652350556,False
+heart,50,SNI-CIDS + local channels,0.7322682244065218,False
+heart,50,Local tree only,0.7198744850638877,False
+heart,50,"Matched control, newcomer fallback",0.807129740708468,False
+heart,50,P-default,0.807129740708468,False
+heart,50,P-switch,0.7966303341495307,False
+heart,50,P-switchN,0.7652860405786721,False
+heart,50,P-member,0.7665510299469954,False

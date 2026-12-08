@@ -1,0 +1,38 @@
+% source: script experiments/coverage_sim.py --tables
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Simulated coverage of the interval used in the paper ($t$ on four cluster means, 3 degrees of freedom) under the layout of one tier (four newcomers, four splits), 20,000 replicates per row. $\sigma_a$ and $\sigma_e$ are the newcomer and split standard deviations; ``crossed'' adds member effects shared by the three other newcomers, because every corpus is a member of the other newcomers' coalitions; t$_3$ draws all effects from a $t$ distribution with 3 degrees of freedom. The naive column treats the 16 newcomer-split units as independent. Size is the rejection rate of the one-sided test at level 0.05 when the true difference is zero. $m_{95}$ is the factor by which the half-width of the 95\% interval must be multiplied for its coverage to be exactly 95\%. $m_{\mathrm{up}}$ is the factor by which the upper half of the interval must be widened for the upper bound alone to hold with probability 0.975 (one-sided), the factor used for upper bounds.}
+\label{tab:supp_coverage}
+\begin{tabular}{cccl cccccc}
+\toprule
+$\sigma_a$ & $\sigma_e$ & Crossed & Effects & 95\% & 90\% & Naive 95\% & Size & $m_{95}$ & $m_{\mathrm{up}}$ \\
+\midrule
+0.005 & 0.005 & no & Gaussian & 0.950 & 0.899 & 0.769 & 0.049 & 1.00 & 1.02 \\
+0.005 & 0.005 & no & t$_3$ & 0.958 & 0.913 & 0.784 & 0.044 & 0.93 & 0.93 \\
+0.005 & 0.005 & yes & Gaussian & 0.910 & 0.834 & 0.643 & 0.083 & 1.28 & 1.29 \\
+0.005 & 0.005 & yes & t$_3$ & 0.908 & 0.832 & 0.639 & 0.084 & 1.29 & 1.28 \\
+0.005 & 0.020 & no & Gaussian & 0.951 & 0.901 & 0.931 & 0.051 & 0.99 & 0.98 \\
+0.005 & 0.020 & no & t$_3$ & 0.957 & 0.911 & 0.933 & 0.046 & 0.93 & 0.92 \\
+0.005 & 0.020 & yes & Gaussian & 0.937 & 0.881 & 0.902 & 0.062 & 1.10 & 1.09 \\
+0.005 & 0.020 & yes & t$_3$ & 0.945 & 0.886 & 0.901 & 0.056 & 1.04 & 1.04 \\
+0.020 & 0.005 & no & Gaussian & 0.949 & 0.898 & 0.611 & 0.053 & 1.00 & 1.00 \\
+0.020 & 0.005 & no & t$_3$ & 0.964 & 0.919 & 0.614 & 0.042 & 0.89 & 0.87 \\
+0.020 & 0.005 & yes & Gaussian & 0.902 & 0.822 & 0.492 & 0.091 & 1.34 & 1.36 \\
+0.020 & 0.005 & yes & t$_3$ & 0.895 & 0.813 & 0.467 & 0.097 & 1.39 & 1.38 \\
+0.020 & 0.020 & no & Gaussian & 0.948 & 0.898 & 0.766 & 0.053 & 1.02 & 0.99 \\
+0.020 & 0.020 & no & t$_3$ & 0.960 & 0.914 & 0.782 & 0.044 & 0.91 & 0.91 \\
+0.020 & 0.020 & yes & Gaussian & 0.908 & 0.831 & 0.642 & 0.084 & 1.29 & 1.30 \\
+0.020 & 0.020 & yes & t$_3$ & 0.915 & 0.838 & 0.651 & 0.082 & 1.24 & 1.22 \\
+0.050 & 0.005 & no & Gaussian & 0.949 & 0.899 & 0.591 & 0.050 & 1.01 & 1.02 \\
+0.050 & 0.005 & no & t$_3$ & 0.963 & 0.919 & 0.581 & 0.042 & 0.90 & 0.89 \\
+0.050 & 0.005 & yes & Gaussian & 0.904 & 0.825 & 0.474 & 0.087 & 1.34 & 1.35 \\
+0.050 & 0.005 & yes & t$_3$ & 0.896 & 0.815 & 0.447 & 0.094 & 1.39 & 1.40 \\
+0.050 & 0.020 & no & Gaussian & 0.951 & 0.901 & 0.639 & 0.049 & 0.99 & 1.00 \\
+0.050 & 0.020 & no & t$_3$ & 0.962 & 0.918 & 0.642 & 0.042 & 0.91 & 0.91 \\
+0.050 & 0.020 & yes & Gaussian & 0.905 & 0.827 & 0.518 & 0.087 & 1.30 & 1.31 \\
+0.050 & 0.020 & yes & t$_3$ & 0.904 & 0.820 & 0.509 & 0.091 & 1.31 & 1.30 \\
+\bottomrule
+\end{tabular}
+\end{table}

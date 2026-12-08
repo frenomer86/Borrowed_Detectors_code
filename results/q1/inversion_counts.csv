@@ -1,0 +1,4 @@
+tier,n_splits,n_pairs,inverted_mean,inverted_min,inverted_max,inverted_per_split,pairs_inverted_on_mean,pairs_inverted_every_split,pairs_changing_orientation,share_changing,mean_auc_inverted_on_mean,min_pair_mean_auc
+H,4,24,9.75,8,11,1:8;2:10;3:10;4:11,10,6,7,0.2916666666666667,0.39233282264322045,0.20423407666385174
+R,4,24,11.0,9,13,1:12;2:10;3:9;4:13,12,7,8,0.3333333333333333,0.359510486247018,0.22072924859821796
+Rnf,4,24,12.0,10,15,1:15;2:11;3:12;4:10,11,9,6,0.25,0.2894859221679243,0.1552736945450306

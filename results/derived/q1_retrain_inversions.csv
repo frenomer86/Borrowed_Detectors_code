@@ -1,0 +1,9 @@
+tier,variant,statistic,value,n_train,splits
+R,full_s0,n_cases,48,30000,"1,2"
+R,full_s0,n_inverted,22,30000,"1,2"
+R,full_s1,n_cases,48,30000,"1,2"
+R,full_s1,n_inverted,26,30000,"1,2"
+R,n5k_a,n_cases,48,5000,"1,2"
+R,n5k_a,n_inverted,23,5000,"1,2"
+R,n5k_b,n_cases,48,5000,"1,2"
+R,n5k_b,n_inverted,23,5000,"1,2"

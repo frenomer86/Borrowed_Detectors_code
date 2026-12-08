@@ -1,0 +1,76 @@
+% source: script experiments/exp_stats_extra.py
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Operating point: true-positive rate (TPR), precision and F1 of each system minus those of the newcomer-only head when every system alerts above the 99th percentile of its own scores on the newcomer's unlabeled flows U, a threshold set without labels. The newcomer-fallback head returns the newcomer's Isolation Forest when the probe holds one class. Tiers R, Rnf, H: mean of newcomer cluster means with the 95\% $t$ interval (3 degrees of freedom); tier Rs: mean of the two capture means with their range in parentheses. Every system of results/operating\_point/rows.csv is in results/stats\_extra/operating\_point\_contrasts.csv. At this threshold every system alerts on about 1\% of the flows, so the TPR cannot exceed $0.01/\pi$, $\pi$ the newcomer's evaluation attack rate: R BoT-IoT 0.020, CSE-CIC-IDS2018 0.077, ToN-IoT 0.026, UNSW-NB15 0.185; Rnf BoT-IoT 0.020, CSE-CIC-IDS2018 0.077, ToN-IoT 0.026, UNSW-NB15 0.185; H CIC-IDS2017 0.051, NSL-KDD 0.179, ToN-IoT 0.026, UNSW-NB15 0.020; Rs ToN-IoT parts 0.026, UNSW-NB15 parts 0.185.}
+\label{tab:operating}
+\begin{tabular}{lllcccc}
+\toprule
+Metric & Tier & System & $b=10$ & $b=20$ & $b=50$ & $b=200$ \\
+\midrule
+TPR & R & Certified joint head & -0.004\,{\tiny[-0.011, +0.004]} & +0.004\,{\tiny[-0.013, +0.020]} & +0.000\,{\tiny[-0.008, +0.009]} & -0.000\,{\tiny[-0.006, +0.005]} \\
+ &  & Matched control & -0.003\,{\tiny[-0.016, +0.010]} & +0.001\,{\tiny[-0.003, +0.005]} & -0.001\,{\tiny[-0.005, +0.002]} & -0.003\,{\tiny[-0.006, +0.001]} \\
+ &  & Matched control, newcomer fallback & +0.002\,{\tiny[+0.000, +0.003]} & +0.001\,{\tiny[-0.003, +0.005]} & -0.001\,{\tiny[-0.005, +0.002]} & -0.003\,{\tiny[-0.006, +0.001]} \\
+ &  & SNI-CIDS as published & -0.021\,{\tiny[-0.045, +0.003]} & -0.023\,{\tiny[-0.052, +0.006]} & -0.025\,{\tiny[-0.057, +0.008]} & -0.023\,{\tiny[-0.053, +0.006]} \\
+ &  & SNI-CIDS + local channels & -0.009\,{\tiny[-0.021, +0.004]} & -0.002\,{\tiny[-0.018, +0.013]} & -0.002\,{\tiny[-0.014, +0.010]} & -0.002\,{\tiny[-0.008, +0.003]} \\
+ & Rnf & Certified joint head & -0.003\,{\tiny[-0.009, +0.003]} & +0.004\,{\tiny[-0.011, +0.018]} & -0.001\,{\tiny[-0.010, +0.008]} & +0.000\,{\tiny[-0.003, +0.004]} \\
+ &  & Matched control & -0.002\,{\tiny[-0.009, +0.006]} & +0.002\,{\tiny[-0.000, +0.005]} & +0.001\,{\tiny[-0.009, +0.011]} & +0.001\,{\tiny[-0.005, +0.008]} \\
+ &  & Matched control, newcomer fallback & +0.002\,{\tiny[-0.005, +0.010]} & +0.002\,{\tiny[-0.000, +0.005]} & +0.001\,{\tiny[-0.009, +0.011]} & +0.001\,{\tiny[-0.005, +0.008]} \\
+ &  & SNI-CIDS as published & -0.017\,{\tiny[-0.046, +0.012]} & -0.009\,{\tiny[-0.029, +0.010]} & -0.014\,{\tiny[-0.022, -0.007]} & -0.020\,{\tiny[-0.052, +0.011]} \\
+ &  & SNI-CIDS + local channels & -0.013\,{\tiny[-0.034, +0.008]} & -0.015\,{\tiny[-0.034, +0.005]} & -0.009\,{\tiny[-0.016, -0.001]} & -0.004\,{\tiny[-0.009, +0.001]} \\
+ & H & Certified joint head & -0.008\,{\tiny[-0.030, +0.014]} & -0.008\,{\tiny[-0.027, +0.010]} & -0.000\,{\tiny[-0.020, +0.019]} & -0.005\,{\tiny[-0.014, +0.004]} \\
+ &  & Matched control & -0.008\,{\tiny[-0.027, +0.011]} & -0.007\,{\tiny[-0.025, +0.011]} & +0.003\,{\tiny[-0.022, +0.028]} & -0.002\,{\tiny[-0.006, +0.003]} \\
+ &  & Matched control, newcomer fallback & +0.000\,{\tiny[-0.002, +0.003]} & -0.000\,{\tiny[-0.005, +0.004]} & +0.003\,{\tiny[-0.022, +0.028]} & -0.002\,{\tiny[-0.006, +0.003]} \\
+ &  & SNI-CIDS as published & -0.013\,{\tiny[-0.055, +0.028]} & -0.016\,{\tiny[-0.060, +0.028]} & -0.022\,{\tiny[-0.053, +0.010]} & -0.037\,{\tiny[-0.098, +0.024]} \\
+ &  & SNI-CIDS + local channels & -0.008\,{\tiny[-0.031, +0.014]} & -0.008\,{\tiny[-0.027, +0.012]} & -0.009\,{\tiny[-0.019, +0.000]} & -0.010\,{\tiny[-0.035, +0.014]} \\
+ & Rs & Certified joint head & +0.006\,{\tiny(+0.002, +0.010)} & +0.006\,{\tiny(+0.003, +0.009)} & +0.002\,{\tiny(+0.002, +0.002)} & +0.002\,{\tiny(+0.000, +0.003)} \\
+ &  & Matched control & +0.006\,{\tiny(+0.002, +0.009)} & +0.007\,{\tiny(+0.005, +0.009)} & +0.002\,{\tiny(+0.002, +0.002)} & +0.001\,{\tiny(+0.000, +0.001)} \\
+ &  & Matched control, newcomer fallback & +0.005\,{\tiny(+0.000, +0.009)} & +0.008\,{\tiny(+0.007, +0.009)} & +0.002\,{\tiny(+0.002, +0.002)} & +0.001\,{\tiny(+0.000, +0.001)} \\
+ &  & SNI-CIDS as published & +0.020\,{\tiny(+0.012, +0.027)} & +0.015\,{\tiny(+0.010, +0.021)} & +0.006\,{\tiny(+0.003, +0.008)} & +0.004\,{\tiny(+0.001, +0.007)} \\
+ &  & SNI-CIDS + local channels & +0.017\,{\tiny(+0.012, +0.021)} & +0.012\,{\tiny(+0.011, +0.014)} & +0.004\,{\tiny(+0.002, +0.006)} & +0.002\,{\tiny(-0.000, +0.005)} \\
+\midrule
+Precision & R & Certified joint head & -0.036\,{\tiny[-0.276, +0.204]} & +0.010\,{\tiny[-0.049, +0.070]} & -0.020\,{\tiny[-0.134, +0.094]} & -0.011\,{\tiny[-0.045, +0.022]} \\
+ &  & Matched control & +0.019\,{\tiny[-0.158, +0.197]} & +0.031\,{\tiny[-0.036, +0.099]} & -0.019\,{\tiny[-0.068, +0.030]} & -0.010\,{\tiny[-0.042, +0.022]} \\
+ &  & Matched control, newcomer fallback & +0.048\,{\tiny[-0.091, +0.187]} & +0.031\,{\tiny[-0.036, +0.099]} & -0.019\,{\tiny[-0.068, +0.030]} & -0.010\,{\tiny[-0.042, +0.022]} \\
+ &  & SNI-CIDS as published & -0.339\,{\tiny[-0.733, +0.054]} & -0.322\,{\tiny[-0.633, -0.010]} & -0.329\,{\tiny[-0.394, -0.264]} & -0.313\,{\tiny[-0.447, -0.179]} \\
+ &  & SNI-CIDS + local channels & -0.072\,{\tiny[-0.202, +0.057]} & -0.096\,{\tiny[-0.277, +0.084]} & -0.082\,{\tiny[-0.378, +0.214]} & -0.051\,{\tiny[-0.186, +0.084]} \\
+ & Rnf & Certified joint head & -0.035\,{\tiny[-0.124, +0.054]} & +0.002\,{\tiny[-0.103, +0.106]} & -0.055\,{\tiny[-0.221, +0.112]} & +0.008\,{\tiny[-0.065, +0.081]} \\
+ &  & Matched control & -0.011\,{\tiny[-0.070, +0.049]} & +0.018\,{\tiny[-0.004, +0.039]} & -0.034\,{\tiny[-0.147, +0.080]} & +0.010\,{\tiny[-0.066, +0.085]} \\
+ &  & Matched control, newcomer fallback & +0.009\,{\tiny[-0.033, +0.052]} & +0.018\,{\tiny[-0.004, +0.039]} & -0.034\,{\tiny[-0.147, +0.080]} & +0.010\,{\tiny[-0.066, +0.085]} \\
+ &  & SNI-CIDS as published & -0.209\,{\tiny[-0.410, -0.007]} & -0.193\,{\tiny[-0.429, +0.042]} & -0.273\,{\tiny[-0.396, -0.149]} & -0.287\,{\tiny[-0.430, -0.144]} \\
+ &  & SNI-CIDS + local channels & -0.087\,{\tiny[-0.257, +0.083]} & -0.183\,{\tiny[-0.401, +0.035]} & -0.168\,{\tiny[-0.487, +0.151]} & -0.066\,{\tiny[-0.202, +0.071]} \\
+ & H & Certified joint head & -0.048\,{\tiny[-0.325, +0.230]} & -0.103\,{\tiny[-0.182, -0.024]} & -0.109\,{\tiny[-0.499, +0.281]} & -0.014\,{\tiny[-0.023, -0.005]} \\
+ &  & Matched control & -0.082\,{\tiny[-0.283, +0.118]} & -0.090\,{\tiny[-0.216, +0.036]} & -0.110\,{\tiny[-0.589, +0.369]} & -0.011\,{\tiny[-0.093, +0.072]} \\
+ &  & Matched control, newcomer fallback & +0.002\,{\tiny[-0.114, +0.117]} & -0.042\,{\tiny[-0.208, +0.125]} & -0.110\,{\tiny[-0.589, +0.369]} & -0.011\,{\tiny[-0.093, +0.072]} \\
+ &  & SNI-CIDS as published & -0.058\,{\tiny[-0.504, +0.388]} & -0.156\,{\tiny[-0.423, +0.110]} & -0.311\,{\tiny[-0.780, +0.158]} & -0.471\,{\tiny[-0.847, -0.095]} \\
+ &  & SNI-CIDS + local channels & -0.059\,{\tiny[-0.367, +0.249]} & -0.071\,{\tiny[-0.177, +0.035]} & -0.153\,{\tiny[-0.370, +0.063]} & -0.045\,{\tiny[-0.153, +0.062]} \\
+ & Rs & Certified joint head & +0.294\,{\tiny(+0.102, +0.486)} & +0.216\,{\tiny(+0.092, +0.339)} & +0.051\,{\tiny(+0.003, +0.100)} & +0.029\,{\tiny(+0.007, +0.050)} \\
+ &  & Matched control & +0.250\,{\tiny(+0.084, +0.417)} & +0.202\,{\tiny(+0.083, +0.321)} & +0.051\,{\tiny(+0.001, +0.100)} & +0.028\,{\tiny(+0.005, +0.050)} \\
+ &  & Matched control, newcomer fallback & +0.213\,{\tiny(+0.010, +0.417)} & +0.185\,{\tiny(+0.048, +0.321)} & +0.051\,{\tiny(+0.001, +0.100)} & +0.028\,{\tiny(+0.005, +0.050)} \\
+ &  & SNI-CIDS as published & +0.309\,{\tiny(+0.127, +0.491)} & +0.219\,{\tiny(+0.094, +0.344)} & +0.052\,{\tiny(+0.003, +0.100)} & +0.028\,{\tiny(+0.006, +0.050)} \\
+ &  & SNI-CIDS + local channels & +0.309\,{\tiny(+0.127, +0.491)} & +0.218\,{\tiny(+0.094, +0.343)} & +0.049\,{\tiny(+0.003, +0.096)} & +0.026\,{\tiny(+0.007, +0.045)} \\
+\midrule
+F1 & R & Certified joint head & -0.007\,{\tiny[-0.020, +0.007]} & +0.006\,{\tiny[-0.020, +0.031]} & +0.000\,{\tiny[-0.014, +0.015]} & -0.001\,{\tiny[-0.011, +0.008]} \\
+ &  & Matched control & -0.005\,{\tiny[-0.027, +0.018]} & +0.002\,{\tiny[-0.005, +0.009]} & -0.002\,{\tiny[-0.008, +0.003]} & -0.005\,{\tiny[-0.009, +0.000]} \\
+ &  & Matched control, newcomer fallback & +0.003\,{\tiny[-0.000, +0.007]} & +0.002\,{\tiny[-0.005, +0.009]} & -0.002\,{\tiny[-0.008, +0.003]} & -0.005\,{\tiny[-0.009, +0.000]} \\
+ &  & SNI-CIDS as published & -0.039\,{\tiny[-0.077, +0.000]} & -0.041\,{\tiny[-0.090, +0.009]} & -0.044\,{\tiny[-0.096, +0.008]} & -0.041\,{\tiny[-0.087, +0.005]} \\
+ &  & SNI-CIDS + local channels & -0.016\,{\tiny[-0.038, +0.006]} & -0.006\,{\tiny[-0.032, +0.021]} & -0.004\,{\tiny[-0.026, +0.019]} & -0.005\,{\tiny[-0.014, +0.005]} \\
+ & Rnf & Certified joint head & -0.006\,{\tiny[-0.017, +0.005]} & +0.006\,{\tiny[-0.018, +0.030]} & -0.002\,{\tiny[-0.018, +0.013]} & +0.001\,{\tiny[-0.007, +0.008]} \\
+ &  & Matched control & -0.003\,{\tiny[-0.017, +0.010]} & +0.004\,{\tiny[-0.000, +0.009]} & +0.001\,{\tiny[-0.015, +0.018]} & +0.002\,{\tiny[-0.009, +0.012]} \\
+ &  & Matched control, newcomer fallback & +0.004\,{\tiny[-0.008, +0.015]} & +0.004\,{\tiny[-0.000, +0.009]} & +0.001\,{\tiny[-0.015, +0.018]} & +0.002\,{\tiny[-0.009, +0.012]} \\
+ &  & SNI-CIDS as published & -0.030\,{\tiny[-0.078, +0.018]} & -0.017\,{\tiny[-0.053, +0.018]} & -0.027\,{\tiny[-0.040, -0.013]} & -0.037\,{\tiny[-0.089, +0.016]} \\
+ &  & SNI-CIDS + local channels & -0.022\,{\tiny[-0.059, +0.014]} & -0.027\,{\tiny[-0.061, +0.007]} & -0.017\,{\tiny[-0.032, -0.001]} & -0.007\,{\tiny[-0.017, +0.002]} \\
+ & H & Certified joint head & -0.014\,{\tiny[-0.053, +0.026]} & -0.015\,{\tiny[-0.047, +0.018]} & -0.001\,{\tiny[-0.037, +0.035]} & -0.008\,{\tiny[-0.022, +0.006]} \\
+ &  & Matched control & -0.014\,{\tiny[-0.047, +0.019]} & -0.012\,{\tiny[-0.043, +0.018]} & +0.004\,{\tiny[-0.040, +0.049]} & -0.003\,{\tiny[-0.010, +0.004]} \\
+ &  & Matched control, newcomer fallback & +0.001\,{\tiny[-0.004, +0.006]} & -0.001\,{\tiny[-0.009, +0.007]} & +0.004\,{\tiny[-0.040, +0.049]} & -0.003\,{\tiny[-0.010, +0.004]} \\
+ &  & SNI-CIDS as published & -0.023\,{\tiny[-0.095, +0.050]} & -0.028\,{\tiny[-0.103, +0.047]} & -0.038\,{\tiny[-0.093, +0.016]} & -0.065\,{\tiny[-0.164, +0.034]} \\
+ &  & SNI-CIDS + local channels & -0.015\,{\tiny[-0.054, +0.025]} & -0.013\,{\tiny[-0.046, +0.019]} & -0.016\,{\tiny[-0.028, -0.004]} & -0.017\,{\tiny[-0.055, +0.021]} \\
+ & Rs & Certified joint head & +0.012\,{\tiny(+0.004, +0.019)} & +0.012\,{\tiny(+0.007, +0.017)} & +0.003\,{\tiny(+0.003, +0.004)} & +0.003\,{\tiny(+0.001, +0.004)} \\
+ &  & Matched control & +0.011\,{\tiny(+0.004, +0.018)} & +0.013\,{\tiny(+0.009, +0.017)} & +0.004\,{\tiny(+0.002, +0.005)} & +0.001\,{\tiny(+0.000, +0.001)} \\
+ &  & Matched control, newcomer fallback & +0.009\,{\tiny(+0.001, +0.018)} & +0.015\,{\tiny(+0.012, +0.017)} & +0.004\,{\tiny(+0.002, +0.005)} & +0.001\,{\tiny(+0.000, +0.001)} \\
+ &  & SNI-CIDS as published & +0.035\,{\tiny(+0.024, +0.045)} & +0.027\,{\tiny(+0.020, +0.034)} & +0.009\,{\tiny(+0.005, +0.012)} & +0.006\,{\tiny(+0.003, +0.010)} \\
+ &  & SNI-CIDS + local channels & +0.030\,{\tiny(+0.023, +0.036)} & +0.022\,{\tiny(+0.021, +0.024)} & +0.006\,{\tiny(+0.004, +0.009)} & +0.003\,{\tiny(-0.000, +0.007)} \\
+\bottomrule
+\end{tabular}
+\end{table*}

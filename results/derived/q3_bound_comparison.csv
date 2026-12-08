@@ -1,0 +1,6 @@
+statistic,value
+n_uncensored,246.0
+n_below_line,4.0
+n_with_b_lower,205.0
+n_b_lower_above_b95,2.0
+pct_b_lower_above_b95,0.975609756097561

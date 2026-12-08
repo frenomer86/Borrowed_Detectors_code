@@ -1,0 +1,34 @@
+% source: cells (tab_supp_contrasts.cells.json)
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Further contrasts (AUC, paired within configurations, newcomer cluster means over splits 1--4, 95\% $t$ interval with 3 degrees of freedom). $\approx$: 90\% interval inside $\pm0.01$.}
+\label{tab:supp_contrasts}
+\begin{tabular}{llcccc}
+\toprule
+Tier & Contrast & $b=10$ & $b=20$ & $b=50$ & $b=200$ \\
+\midrule
+R & Certified joint head $-$ Sign-constrained joint head & +0.001\,{\tiny[-0.000, +0.002]}\,$\approx$ & +0.000\,{\tiny[-0.000, +0.001]}\,$\approx$ & +0.000\,{\tiny[-0.000, +0.001]}\,$\approx$ & +0.000\,{\tiny[-0.000, +0.000]}\,$\approx$ \\
+R & Newcomer-only head $-$ SNI-CIDS as published & +0.121\,{\tiny[-0.152, +0.393]} & +0.145\,{\tiny[-0.020, +0.309]} & +0.159\,{\tiny[+0.042, +0.276]} & +0.173\,{\tiny[+0.130, +0.217]} \\
+R & Newcomer-only head $-$ SNI-CIDS + local channels & +0.002\,{\tiny[-0.108, +0.113]} & -0.011\,{\tiny[-0.067, +0.046]} & +0.007\,{\tiny[-0.029, +0.043]} & +0.011\,{\tiny[-0.008, +0.029]} \\
+R & Newcomer-only head $-$ FedAvg + personal head & +0.099\,{\tiny[-0.078, +0.277]} & +0.047\,{\tiny[-0.046, +0.139]} & +0.091\,{\tiny[+0.004, +0.177]} & +0.104\,{\tiny[-0.003, +0.210]} \\
+R & Newcomer-only head $-$ HTL, all channels & +0.103\,{\tiny[-0.051, +0.256]} & +0.025\,{\tiny[-0.027, +0.078]} & +0.014\,{\tiny[-0.021, +0.049]} & +0.009\,{\tiny[-0.011, +0.028]} \\
+R & Newcomer-only head $-$ Pooled fine-tuning & +0.111\,{\tiny[-0.125, +0.346]} & +0.052\,{\tiny[-0.062, +0.165]} & +0.031\,{\tiny[-0.059, +0.120]} & +0.005\,{\tiny[-0.010, +0.020]} \\
+\midrule
+Rnf & Certified joint head $-$ Sign-constrained joint head & +0.002\,{\tiny[-0.000, +0.003]}\,$\approx$ & +0.002\,{\tiny[-0.000, +0.004]}\,$\approx$ & +0.001\,{\tiny[-0.002, +0.004]}\,$\approx$ & +0.001\,{\tiny[-0.000, +0.002]}\,$\approx$ \\
+Rnf & Newcomer-only head $-$ SNI-CIDS as published & +0.122\,{\tiny[-0.101, +0.346]} & +0.097\,{\tiny[-0.004, +0.197]} & +0.124\,{\tiny[+0.065, +0.183]} & +0.155\,{\tiny[+0.101, +0.210]} \\
+Rnf & Newcomer-only head $-$ SNI-CIDS + local channels & +0.027\,{\tiny[-0.137, +0.192]} & +0.002\,{\tiny[-0.069, +0.073]} & +0.020\,{\tiny[-0.035, +0.076]} & +0.017\,{\tiny[-0.011, +0.045]} \\
+Rnf & Newcomer-only head $-$ FedAvg + personal head & +0.072\,{\tiny[-0.069, +0.214]} & +0.052\,{\tiny[-0.048, +0.153]} & +0.104\,{\tiny[+0.004, +0.203]} & +0.113\,{\tiny[+0.003, +0.222]} \\
+Rnf & Newcomer-only head $-$ HTL, all channels & +0.115\,{\tiny[-0.049, +0.278]} & +0.035\,{\tiny[-0.046, +0.116]} & +0.024\,{\tiny[-0.031, +0.080]} & +0.009\,{\tiny[-0.003, +0.022]} \\
+Rnf & Newcomer-only head $-$ Pooled fine-tuning & +0.131\,{\tiny[-0.139, +0.401]} & +0.075\,{\tiny[-0.075, +0.224]} & +0.047\,{\tiny[-0.067, +0.161]} & +0.005\,{\tiny[-0.008, +0.019]} \\
+\midrule
+H & Certified joint head $-$ Sign-constrained joint head & -0.002\,{\tiny[-0.008, +0.004]}\,$\approx$ & +0.002\,{\tiny[-0.012, +0.017]} & +0.001\,{\tiny[-0.001, +0.002]}\,$\approx$ & -0.000\,{\tiny[-0.002, +0.001]}\,$\approx$ \\
+H & Newcomer-only head $-$ SNI-CIDS as published & +0.118\,{\tiny[+0.036, +0.200]} & +0.136\,{\tiny[+0.020, +0.252]} & +0.163\,{\tiny[+0.000, +0.326]} & +0.226\,{\tiny[+0.069, +0.382]} \\
+H & Newcomer-only head $-$ SNI-CIDS + local channels & +0.048\,{\tiny[-0.063, +0.160]} & +0.035\,{\tiny[-0.068, +0.139]} & +0.015\,{\tiny[+0.001, +0.029]} & +0.012\,{\tiny[-0.008, +0.032]} \\
+H & Newcomer-only head $-$ FedAvg + personal head & +0.033\,{\tiny[-0.120, +0.187]} & +0.004\,{\tiny[-0.192, +0.200]} & +0.017\,{\tiny[-0.005, +0.038]} & +0.052\,{\tiny[+0.009, +0.095]} \\
+H & Newcomer-only head $-$ HTL, all channels & +0.080\,{\tiny[-0.092, +0.253]} & +0.051\,{\tiny[-0.119, +0.222]} & +0.022\,{\tiny[-0.012, +0.056]} & +0.017\,{\tiny[-0.015, +0.049]} \\
+H & Newcomer-only head $-$ Pooled fine-tuning & +0.079\,{\tiny[-0.067, +0.224]} & +0.035\,{\tiny[-0.181, +0.250]} & +0.016\,{\tiny[-0.024, +0.055]} & +0.015\,{\tiny[+0.003, +0.027]} \\
+\bottomrule
+\end{tabular}
+\end{table*}

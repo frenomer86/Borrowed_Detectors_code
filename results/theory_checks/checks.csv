@@ -1,0 +1,43 @@
+check,quantity,value,threshold,passed
+"a1 rank identity, exact discrete laws (ties)","max |gap - u|, |E r - 1/2|",2.220446049250313e-16,1e-12,True
+a2 Var F_mid(Z) <= 1/12 with ties (exact),max variance,0.08215638657189434,0.08333333333333333,True
+"a3 counterexample: AUC 0.9, z-mean gap -9, rank gap 0.4",rank gap,0.3999999999999999,0.4,True
+a4 empirical rank identity and mean 1/2 (four designs incl. ties),max abs error,1.1102230246251565e-16,1e-10,True
+"b1 Cov(r_i,r_j) = kappa u_i u_j on independent pairs",max abs error,8.281555396878228e-05,0.001,True
+b2 dependent pair departs from the identity,abs gap,0.055567369791656315,0.01,True
+b3 third cross-moment = kappa(1-2pi)u_i u_j u_k (mutual CI),abs error,6.64284748587993e-06,0.0002,True
+b4 kappa and pi (up to swap) from third moments,|pi_hat - pi|,0.0011650649951207293,0.02,True
+c1 K22 population cross covariances identical,max |C - C'|,0.0,1e-15,True
+c2 K22 simulated cross covariances agree,max |C1 - C2|,0.0004035135548378123,0.003,True
+"c3 three members recover |uA1|/|uB1| (1.20 vs 1.875), core.synchronize",max rel error,0.015766079925533322,0.05,True
+"d1 coverage of distribution-free bound, all pairs (bug fixed)",min coverage,1.0,0.95,True
+"d2 coverage of variance-sensitive bound, edges",min coverage,1.0,0.95,True
+d3 signs exact w.p. >= 1-delta wherever the variance-sensitive condition holds,min exact rate,1.0,0.95,True
+d4 deterministic step: edge errors < |C_e| => exact signs,violations,0.0,0.0,True
+d5 deterministic step: rho <= 1/4 => magnitude error <= 13 rho/3,violations,0.0,0.0,True
+"d6 distribution-free bound uninformative at n=20,000 (eps > 1/16 > any c_min)",eps_n,0.09172571892124125,0.0625,True
+e1 AUC = Phi(Delta/sqrt2),max abs error,0.0023391400388337313,0.004,True
+e2 signed optimum,|numeric - formula|,6.245892691936206e-12,1e-05,True
+e3 non-negative optimum with oriented scorers,|numeric - formula|,2.7688962234151404e-13,0.0001,True
+"e4 non-negative optimum, all inverted",|numeric - formula|,0.0,0.0001,True
+e5 equal weights negative iff inverted mass larger,Delta(1),-0.4311306135592267,0.0,True
+e6 Delta^2 is maximised by -w* too,Delta(-w*),-1.876886805759115,0.0,True
+"f1 sign error <= E exp(-2 min(n0,n1) u^2)",violations (3 s.e.),0.0,0.0,True
+f2 error <= 0.05 once b >= 2 log(4/eps)/(p u^2),max error,0.0,0.05,True
+f3 two-point construction has utility +-u,max |u_f - u|,5.551115123125783e-17,1e-12,True
+f4 KL per labeled flow <= (128/3) p(1-p) u^2,max KL / bound,0.8214923549130067,1.0,True
+f5 likelihood-ratio test: P+(err)+P-(err) >= exp(-b KL)/2,violations (3 s.e.),0.0,0.0,True
+f6 all K signs: P(any wrong) <= sum_i exp(-2 k u_i^2),violations (3 s.e.),0.0,0.0,True
+g1 covariate-shift identity for any scorer (4 scorers x 2 targets),max abs error,0.0013812147034711897,0.004,True
+g2 monotone transforms of eta_S keep AUC >= 1/2,min AUC - 1/2,0.029483152814780977,0.0,True
+g3 extrapolation inverts a scorer under pure covariate shift,AUC - 1/2,-0.16985980790768207,0.0,True
+g4 concept shift on a region inverts eta_S there,AUC on region,0.3212391907162554,0.5,True
+g5 label shift leaves AUC unchanged,|AUC(.5) - AUC(.05)|,0.0010894261366677371,0.005,True
+g6 zero-label detector: label reversal maps its AUC to 1-AUC,max |AUC + AUC_rev - 1|,0.0,1e-12,True
+"g7 one anomaly detector type: oriented on one newcomer, inverted on another",AUC (dense attacks),0.017272323552749113,0.5,True
+"h1 fit index lies in [0,1] (random matrices, core.synchronize)",min,0.013535532980304814,0.0,True
+h2 fit index = 1 at the population level,phi,1.0000000000000002,1.0,True
+"h3 balanced K_{m1,m2}: phi = sigma1^2/sum sigma^2 (core.synchronize)",max abs error,8.881784197001252e-16,1e-10,True
+"h4 phi >= 1/min(m1,m2) on balanced blocks (>= 1/2 on K22)",min phi on K22,0.5604708645475597,0.5,True
+"h5 K22 (src/diagnostics): certified <=> balanced 4-cycle and diagonal-product ratio in [7/9,9/7]",agreement rate,1.0,1.0,True
+h6 no frustrated triangle under the model,count,0.0,0.0,True

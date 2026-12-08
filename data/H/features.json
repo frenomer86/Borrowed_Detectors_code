@@ -1,0 +1,8 @@
+[
+ "log_dur",
+ "log_fwd_bytes",
+ "log_bwd_bytes",
+ "log_tot_bytes",
+ "fwd_share",
+ "log_bytes_per_s"
+]

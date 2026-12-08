@@ -1,0 +1,34 @@
+% source: cells (tab_supp_variants.cells.json)
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Mean AUC on the data variants with conflicting vectors kept (Rc, Hc) and with temporal newcomer roles (Rt), splits 1--4. Each entry is the mean of the four newcomer cluster means (a newcomer's mean over its coalitions and splits 1--4); brackets give the 95\% $t$ interval on the four cluster means (3 degrees of freedom), truncated to the range of the metric. ``n.e.'' marks cells with fewer than three clusters, where no interval is estimable. Local tree only returns the probe's attack rate as a constant score when the probe holds fewer than three flows of either class.}
+\label{tab:supp_variants}
+\begin{tabular}{lcccccc}
+\toprule
+System & $b=0$ & $b=10$ & $b=20$ & $b=50$ & $b=200$ & $b=500$ \\
+\midrule
+\multicolumn{7}{l}{\textbf{Tier Rc (tier R, conflicting vectors kept)}} \\
+Newcomer-only head & 0.440\,{\tiny[0.000, 1.000]} & 0.805\,{\tiny[0.535, 1.000]} & 0.879\,{\tiny[0.691, 1.000]} & 0.934\,{\tiny[0.808, 1.000]} & 0.965\,{\tiny[0.890, 1.000]} & 0.977\,{\tiny[0.930, 1.000]} \\
+Certified joint head & 0.478\,{\tiny[0.270, 0.686]} & 0.772\,{\tiny[0.550, 0.995]} & 0.872\,{\tiny[0.688, 1.000]} & 0.925\,{\tiny[0.784, 1.000]} & 0.963\,{\tiny[0.887, 1.000]} & 0.975\,{\tiny[0.926, 1.000]} \\
+Matched control & 0.474\,{\tiny[0.253, 0.695]} & 0.790\,{\tiny[0.550, 1.000]} & 0.881\,{\tiny[0.686, 1.000]} & 0.924\,{\tiny[0.772, 1.000]} & 0.963\,{\tiny[0.888, 1.000]} & 0.973\,{\tiny[0.921, 1.000]} \\
+Local tree only & -- & 0.681\,{\tiny[0.475, 0.886]} & 0.769\,{\tiny[0.536, 1.000]} & 0.877\,{\tiny[0.699, 1.000]} & 0.964\,{\tiny[0.884, 1.000]} & 0.975\,{\tiny[0.925, 1.000]} \\
+SNI-CIDS as published & 0.506\,{\tiny[0.283, 0.729]} & 0.670\,{\tiny[0.558, 0.783]} & 0.737\,{\tiny[0.668, 0.806]} & 0.751\,{\tiny[0.682, 0.819]} & 0.796\,{\tiny[0.717, 0.874]} & 0.793\,{\tiny[0.707, 0.880]} \\
+\midrule
+\multicolumn{7}{l}{\textbf{Tier Hc (tier H, conflicting vectors kept)}} \\
+Newcomer-only head & 0.538\,{\tiny[0.040, 1.000]} & 0.678\,{\tiny[0.628, 0.728]} & 0.712\,{\tiny[0.638, 0.787]} & 0.839\,{\tiny[0.694, 0.984]} & 0.901\,{\tiny[0.801, 1.000]} & 0.933\,{\tiny[0.852, 1.000]} \\
+Certified joint head & 0.548\,{\tiny[0.486, 0.609]} & 0.633\,{\tiny[0.594, 0.673]} & 0.692\,{\tiny[0.594, 0.790]} & 0.814\,{\tiny[0.666, 0.963]} & 0.896\,{\tiny[0.798, 0.995]} & 0.928\,{\tiny[0.854, 1.000]} \\
+Matched control & 0.559\,{\tiny[0.446, 0.671]} & 0.663\,{\tiny[0.639, 0.688]} & 0.687\,{\tiny[0.625, 0.749]} & 0.811\,{\tiny[0.661, 0.962]} & 0.890\,{\tiny[0.788, 0.991]} & 0.927\,{\tiny[0.851, 1.000]} \\
+Local tree only & -- & 0.568\,{\tiny[0.431, 0.706]} & 0.653\,{\tiny[0.456, 0.850]} & 0.804\,{\tiny[0.646, 0.962]} & 0.898\,{\tiny[0.799, 0.997]} & 0.931\,{\tiny[0.853, 1.000]} \\
+SNI-CIDS as published & 0.565\,{\tiny[0.418, 0.713]} & 0.615\,{\tiny[0.455, 0.774]} & 0.634\,{\tiny[0.484, 0.784]} & 0.651\,{\tiny[0.510, 0.793]} & 0.683\,{\tiny[0.531, 0.836]} & 0.692\,{\tiny[0.538, 0.845]} \\
+\midrule
+\multicolumn{7}{l}{\textbf{Tier Rt (tier R, temporal newcomer roles)}} \\
+Newcomer-only head & 0.649\,{\tiny[0.157, 1.000]} & 0.685\,{\tiny[0.308, 1.000]} & 0.759\,{\tiny[0.440, 1.000]} & 0.813\,{\tiny[0.501, 1.000]} & 0.810\,{\tiny[0.445, 1.000]} & 0.802\,{\tiny[0.474, 1.000]} \\
+Certified joint head & 0.466\,{\tiny[0.259, 0.672]} & 0.610\,{\tiny[0.470, 0.750]} & 0.680\,{\tiny[0.436, 0.923]} & 0.780\,{\tiny[0.425, 1.000]} & 0.777\,{\tiny[0.409, 1.000]} & 0.783\,{\tiny[0.423, 1.000]} \\
+Matched control & 0.449\,{\tiny[0.208, 0.690]} & 0.631\,{\tiny[0.437, 0.824]} & 0.692\,{\tiny[0.415, 0.968]} & 0.776\,{\tiny[0.415, 1.000]} & 0.779\,{\tiny[0.408, 1.000]} & 0.787\,{\tiny[0.413, 1.000]} \\
+Local tree only & -- & 0.496\,{\tiny[0.484, 0.508]} & 0.632\,{\tiny[0.564, 0.699]} & 0.728\,{\tiny[0.436, 1.000]} & 0.819\,{\tiny[0.465, 1.000]} & 0.808\,{\tiny[0.510, 1.000]} \\
+SNI-CIDS as published & 0.485\,{\tiny[0.271, 0.699]} & 0.609\,{\tiny[0.504, 0.714]} & 0.618\,{\tiny[0.496, 0.740]} & 0.627\,{\tiny[0.440, 0.815]} & 0.657\,{\tiny[0.456, 0.859]} & 0.652\,{\tiny[0.463, 0.841]} \\
+\bottomrule
+\end{tabular}
+\end{table*}

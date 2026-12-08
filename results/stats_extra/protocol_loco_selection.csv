@@ -1,0 +1,3 @@
+train,test,head,tau,criterion
+UNSW,TON,SNI-CIDS as published,0.6,0.9986248330593371
+TON,UNSW,SNI-CIDS as published,0.6,0.9719559101238223

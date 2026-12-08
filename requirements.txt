@@ -1,0 +1,11 @@
+# Exact versions used for every reported result (Python 3.13.18, CPU only).
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+pyarrow==26.0.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+statsmodels==0.15.0
+# CPU wheel: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0

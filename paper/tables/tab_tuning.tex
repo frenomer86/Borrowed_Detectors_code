@@ -1,0 +1,23 @@
+% source: script experiments/tune_split0.py select
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Equal tuning protocol. Each head-learning system received the settings listed (nine; three for the Isolation Forest), and the setting with the highest mean AUC over $b\in\{10,20,50,100,200\}$ on split 0 of tiers R and H pooled was frozen for every data variant and reporting split. The last two columns give the selected mean AUC on split 0 and its range over the grid; $^\dagger$ marks a selected value at the edge of its grid. $^\ddagger$ marks a system whose frozen setting is the choice on its extended grid (Table~\ref{tab:tuning_extended}).}\label{tab:tuning}
+\begin{tabular}{p{3.3cm}p{5.6cm}p{3.6cm}cc}
+\toprule
+System & Settings & Selected & AUC & Range \\
+\midrule
+Newcomer-only head$^\ddagger$ & $\lambda_x$ $\in\{1, 5, 20\}$ $\times$ $\lambda_{\mathrm{loc}}$ $\in\{0.25, 1, 5\}$ & $\lambda_x$ $= 20$$^\dagger$, $\lambda_{\mathrm{loc}}$ $= 0.25$$^\dagger$ & 0.851 & 0.840--0.851 \\
+Certified joint head & $\lambda_x$ $\in\{1, 5, 20\}$ $\times$ $\lambda_{\mathrm{dir}}$ $\in\{1, 5, 20\}$ & $\lambda_x$ $= 5$, $\lambda_{\mathrm{dir}}$ $= 20$$^\dagger$ & 0.823 & 0.811--0.823 \\
+Sign-constrained joint head & $\lambda_x$ $\in\{1, 5, 20\}$ $\times$ $\lambda_{\mathrm{dir}}$ $\in\{1, 5, 20\}$ & $\lambda_x$ $= 5$, $\lambda_{\mathrm{dir}}$ $= 20$$^\dagger$ & 0.823 & 0.819--0.823 \\
+Matched control (all channels, no polarity)$^\ddagger$ & $\lambda$ $\in\{0.25, 1, 4\}$ $\times$ feature multiplier $\in\{0.5, 1, 4\}$ & $\lambda$ $= 4$$^\dagger$, feature multiplier $= 4$$^\dagger$ & 0.820 & 0.807--0.820 \\
+HTL, all channels & $\lambda_x$ $\in\{0.25, 1, 4\}$ $\times$ $\lambda_s$ $\in\{0.25, 1, 4\}$ & $\lambda_x$ $= 1$, $\lambda_s$ $= 0.25$$^\dagger$ & 0.809 & 0.772--0.809 \\
+SNI-CIDS as published & ridge $\in\{0.1, 1, 10\}$ $\times$ hold-out weight $\in\{0, 0.25, 1\}$ & ridge $= 0.1$$^\dagger$, hold-out weight $= 0$$^\dagger$ & 0.688 & 0.547--0.688 \\
+SNI-CIDS + local channels & ridge $\in\{0.1, 1, 10\}$ $\times$ hold-out weight $\in\{0, 0.25, 1\}$ & ridge $= 1$, hold-out weight $= 0$$^\dagger$ & 0.818 & 0.782--0.818 \\
+Pooled fine-tuning$^\ddagger$ & added trees $\in\{25, 50, 100\}$ $\times$ learning rate $\in\{0.02, 0.05, 0.1\}$ & added trees $= 100$$^\dagger$, learning rate $= 0.1$$^\dagger$ & 0.808 & 0.673--0.808 \\
+Local tree only$^\ddagger$ & depth $\in\{3, 4, 6\}$ $\times$ trees $\in\{100, 150, 300\}$ & depth $= 4$, trees $= 300$$^\dagger$ & 0.778 & 0.772--0.778 \\
+Isolation Forest$^\ddagger$ & max. samples $\in\{256, 1024, 4096\}$ & max. samples $= 256$$^\dagger$ & 0.732 & 0.712--0.732 \\
+DANN fine-tuned$^\ddagger$ & probe-loss weight $\in\{0.5, 1, 4\}$ $\times$ epochs $\in\{10, 20, 40\}$ & probe-loss weight $= 4$$^\dagger$, epochs $= 40$$^\dagger$ & 0.752 & 0.598--0.752 \\
+FedAvg + personal head & $\lambda$ $\in\{0.1, 1, 10\}$ $\times$ shrinkage $\in\{0, 0.5, 1\}$ & $\lambda$ $= 0.1$$^\dagger$, shrinkage $= 0.5$ & 0.795 & 0.643--0.795 \\
+\bottomrule
+\end{tabular}
+\end{table*}
