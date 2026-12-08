@@ -214,7 +214,7 @@ def tuning_grid_edges():
 
 def q3_bound_comparison():
     """Measured sign costs against the lower bounds, inverted member detectors, splits 1-4, both rates pooled.
-    line: 3 log(1/(4 eps)) / (128 p u^2), the dashed line of fig_sign_cost (below Proposition 6 everywhere);
+    line: 3 log(1/(4 eps)) / (128 p u^2), the dashed line of fig_sign_cost (below Proposition 4 everywhere);
     b_lower: the per-detector two-point bound stored by exp_sign_cost.py (chi-square bound on the divergence)."""
     d = rd("results/q3_signcost/sign_cost.csv")
     d = d[(d.kind == "inverted detector") & d.split.isin([1, 2, 3, 4])]

@@ -72,8 +72,12 @@ for st in $STAGES; do
               py experiments/exp_operating_point.py --summary ;;
     stats)    opt experiments/exp_stats.py                                # t intervals over clusters, primary family (Holm)
               opt experiments/coverage_sim.py
+              opt experiments/exp_stats_extra.py                          # sensitivity analyses (results/stats_extra)
+              py experiments/exp_identification_power.py                  # Proposition 2 shares, sample size of P1-P6
               opt experiments/exp_synth_main.py ;;                        # synthetic coalitions (tab_synthetic)
-    figures)  for f in experiments/fig_*.py experiments/make_figures*.py; do if [ -f "$f" ]; then py "$f"; fi; done
+    figures)  py experiments/exp_q1_figures.py                            # colour figures (src/palette.py)
+              py experiments/exp_q2_figures.py
+              py experiments/exp_q4_figures.py
               py scripts/make_figure_index.py ;;                          # results/figures/INDEX.md
     numbers)  py experiments/derive_summaries.py                          # results/derived/ (summaries read by make_numbers)
               py experiments/make_numbers.py                              # paper/numbers.tex (+ numbers.json)

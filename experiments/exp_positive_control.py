@@ -45,6 +45,7 @@ import stats as st  # noqa: E402
 from scorers import CORPORA, capture_groups, peers  # noqa: E402
 from store import load_store  # noqa: E402
 from release import missing_inputs, write_csv  # noqa: E402
+import palette as pal  # noqa: E402
 
 OUT = os.path.join(ROOT, "results", "positive_control")
 FIG = os.path.join(ROOT, "results", "figures")
@@ -71,16 +72,16 @@ FIG_SYSTEMS = ["Newcomer-only head", "Certified joint head", "Matched control", 
 # tier-R reference rows of summary_auc.csv in their original order; SNI-CIDS as published is appended after them
 R_SYSTEMS = ["Newcomer-only head", "Certified joint head", "Matched control", "SNI-CIDS + local channels"]
 R_SYSTEMS_APPENDED = ["SNI-CIDS as published"]
-# grayscale encoding shared with experiments/exp_stats.py and experiments/exp_q4_figures.py:
-# (gray level, line style, line width, marker, filled marker)
+# encoding shared with experiments/exp_stats.py and experiments/exp_q4_figures.py:
+# (colour, line style, line width, marker, filled marker)
 STYLE = {
-    "Newcomer-only head": ("0.0", "-", 1.5, "o", True),
-    "Certified joint head": ("0.35", (0, (4, 1.6)), 1.2, "s", False),
-    "Matched control": ("0.1", (0, (1, 1.2)), 1.3, "D", False),
-    "SNI-CIDS + local channels": ("0.5", (0, (5, 1.5, 1, 1.5)), 1.1, "v", True),
-    "SNI-CIDS as published": ("0.55", "-", 0.9, "^", False),
+    "Newcomer-only head": (pal.SYSTEM["Newcomer-only head"], "-", 1.5, "o", True),
+    "Certified joint head": (pal.SYSTEM["Certified joint head"], (0, (4, 1.6)), 1.2, "s", False),
+    "Matched control": (pal.SYSTEM["Matched control"], (0, (1, 1.2)), 1.3, "D", False),
+    "SNI-CIDS + local channels": (pal.SYSTEM["SNI-CIDS + local channels"], (0, (5, 1.5, 1, 1.5)), 1.1, "v", True),
+    "SNI-CIDS as published": (pal.SYSTEM["SNI-CIDS as published"], "-", 0.9, "^", False),
 }
-CEILING_STYLE = ("0.45", "*")   # coalition ceiling (whole probe pool), drawn in a separate column "pool"
+CEILING_STYLE = (pal.ORANGE, "*")   # coalition ceiling (whole probe pool), drawn in a separate column "pool"
 UNIT_RS = "newcomer part (mean over its coalitions and splits 1-4)"
 UNIT_R = "newcomer cluster (mean over its coalitions and splits 1-4)"
 
@@ -241,7 +242,7 @@ def figure(A, path_pdf):
                          "mathtext.fontset": "dejavusans", "axes.titlesize": 8, "axes.labelsize": 8,
                          "legend.fontsize": 7, "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.spines.top": False,
                          "axes.spines.right": False, "lines.linewidth": 1.0, "lines.markersize": 4, "pdf.fonttype": 42})
-    fig, axes = plt.subplots(1, 3, figsize=(7.0, 2.95))
+    fig, axes = plt.subplots(1, 3, figsize=(7.0, 2.6))
     off = {n: (i - (len(FIG_SYSTEMS) - 1) / 2) * 0.1 for i, n in enumerate(FIG_SYSTEMS)}
     xpool = len(BUDGETS) + 0.5
     panels = [("Rs", "TON", "(a) Rs: ToN-IoT parts"), ("Rs", "UNSW", "(b) Rs: UNSW-NB15 parts"),
@@ -280,8 +281,8 @@ def figure(A, path_pdf):
             ax.errorbar([xpool], [r["mean"]], yerr=[[r["mean"] - r["lo"]], [r["hi"] - r["mean"]]], fmt=CEILING_STYLE[1],
                         color=CEILING_STYLE[0], ms=6.5, elinewidth=0.6, capsize=1.6, capthick=0.6, zorder=3,
                         label="coalition ceiling (whole probe pool)")
-        ax.axvline(len(BUDGETS) - 0.25, color="0.8", lw=0.6, zorder=0)
-        ax.axhline(0.5, color="0.6", lw=0.7, ls=":", zorder=0)
+        ax.axvline(len(BUDGETS) - 0.25, color=pal.LIGHTGREY, lw=0.6, zorder=0)
+        ax.axhline(0.5, color=pal.GREY, lw=0.7, ls=":", zorder=0)
         ax.set_xticks(list(range(len(BUDGETS))) + [xpool])
         ax.set_xticklabels([str(b) for b in BUDGETS] + ["pool"])
         ax.set_xlim(-0.5, xpool + 0.5)
@@ -289,15 +290,15 @@ def figure(A, path_pdf):
         major = step if step == 0.01 else 0.1 if y1 - y0 > 0.45 else 0.05
         ax.yaxis.set_major_locator(MultipleLocator(major))
         ax.yaxis.set_minor_locator(MultipleLocator(major / 2 if step == 0.05 else step))
-        ax.grid(axis="y", which="major", color="0.88", lw=0.6)
-        ax.grid(axis="y", which="minor", color="0.95", lw=0.5)
+        ax.grid(axis="y", which="major", color=pal.GRID, lw=0.6)
+        ax.grid(axis="y", which="minor", color=pal.GRID, lw=0.5)
         ax.set_axisbelow(True)
         ax.set_xlabel("labeled newcomer flows $b$")
         ax.set_title(title, loc="left")
-    axes[0].set_ylabel("AUC on the newcomer's evaluation flows")
+    axes[0].set_ylabel("AUC on evaluation flows")
     h, l = axes[0].get_legend_handles_labels()
     fig.legend(h, l, loc="lower center", ncol=3, frameon=False, handlelength=3.2, columnspacing=1.4)
-    fig.tight_layout(rect=(0, 0.15, 1, 1), w_pad=0.9)
+    fig.tight_layout(rect=(0, 0.17, 1, 1), w_pad=0.9)
     fig.savefig(path_pdf)
     plt.close(fig)
 

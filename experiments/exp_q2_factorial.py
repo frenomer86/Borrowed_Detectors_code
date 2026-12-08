@@ -14,7 +14,8 @@ when the probe has one class), 'oracle' uses the labels of the unlabelled sample
 replaces the direction's signs by the scorers' true polarities on U and keeps its magnitudes.
 Output: results/q2/factorial_rows.csv, factorial_summary.csv, results/figures/fig_factorial.pdf
 
-usage: python3 experiments/exp_q2_factorial.py
+usage: python3 experiments/exp_q2_factorial.py            (needs the scorer cache)
+       python3 experiments/exp_q2_factorial.py --figure   (redraws fig_factorial.pdf from factorial_summary.csv)
 """
 import os
 import sys
@@ -28,6 +29,7 @@ from baselines import sml_direction, summa_direction  # noqa: E402
 from context import Ctx, _data, _scores, configs  # noqa: E402
 from core import SQ12, RankTransform, auc_fast, edges_from_groups, rank_cov, synchronize  # noqa: E402
 from vane import coalition_prior  # noqa: E402
+import palette as pal  # noqa: E402
 
 OUT = os.path.join(HERE, "results", "q2")
 FIG = os.path.join(HERE, "results", "figures")
@@ -134,8 +136,9 @@ def figure(sm):
                          "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
     os.makedirs(FIG, exist_ok=True)
     fig, axes = plt.subplots(1, 3, figsize=(7.0, 3.0), sharey=True)
-    shades = {"anchor": "0.92", "probe10": "0.75", "probe20": "0.55", "probe50": "0.35", "oracle": "0.1"}
-    # hatching separates the mid-gray bars in grayscale; the hatch on the dark b=50 bar is drawn in white
+    shades = {"anchor": pal.ORANGE, "probe10": pal.light(pal.BLUE, 0.6), "probe20": pal.SKY, "probe50": pal.BLUE,
+              "oracle": pal.GREEN}
+    # hatching keeps the bars apart in grey print as well
     hatches = {"anchor": "///", "probe10": "", "probe20": "\\\\\\\\", "probe50": "----", "oracle": ""}
     hcolor = {"anchor": "0.2", "probe10": "0.2", "probe20": "0.0", "probe50": "white", "oracle": "0.2"}
     labels = {"anchor": "unlabeled anchor", "probe10": "probe sign, b = 10", "probe20": "probe sign, b = 20",
@@ -151,10 +154,10 @@ def figure(sm):
             r = t[t.sign == s].set_index("direction").reindex(DIRECTIONS)
             ax.bar(x + (i - 2) * w, r.auc, w, yerr=[r.auc - r.lo, r.hi - r.auc], color=shades[s], hatch=hatches[s],
                    hatchcolor=hcolor[s], edgecolor="0.2", lw=0.4, label=labels[s],
-                   error_kw=dict(lw=0.5, capsize=1.2, ecolor="0.3"))
+                   error_kw=dict(lw=0.5, capsize=1.2, ecolor=pal.GREY))
         o = sm[(sm.tier == tier) & (sm.perscorer == "oracle_signs") & (sm.sign == "oracle")].set_index("direction").reindex(DIRECTIONS)
         ax.plot(x, o.auc, "k_", ms=10, mew=1.4, label="oracle per-detector signs")
-        ax.axhline(0.5, color="k", lw=0.5, ls=":")
+        ax.axhline(0.5, color=pal.GREY, lw=0.5, ls=":")
         ax.set_xticks(x)
         ax.set_xticklabels(ticklab)
         for k, tk in enumerate(ax.xaxis.get_major_ticks()):
@@ -177,6 +180,9 @@ def figure(sm):
 
 
 if __name__ == "__main__":
+    if "--figure" in sys.argv:
+        figure(pd.read_csv(os.path.join(OUT, "factorial_summary.csv")))
+        sys.exit(0)
     df = run()
     sm = summarise(df)
     figure(sm)

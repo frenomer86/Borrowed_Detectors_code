@@ -23,8 +23,8 @@ PDF_GLOBS = ["results/**/*.pdf"]
 TEX_GLOBS = ["paper/*.tex", "paper/sections/*.tex", "paper/tables/*.tex"]
 EXCLUDE = ()
 # figures printed in the article, in order (Figures 1-8); the article's LaTeX source is distributed with the article
-ARTICLE = ["fig_inversion_heatmap", "fig_zero_label_orientation", "fig_ci_violation", "fig_budget_curves",
-           "fig_value_of_borrowing", "fig_temporal", "fig_positive_control", "fig_sign_cost"]
+ARTICLE = ["fig_inversion_heatmap", "fig_ci_violation", "fig_budget_curves", "fig_value_of_borrowing",
+           "fig_temporal", "fig_positive_control", "fig_sign_cost"]
 
 
 def _scripts():

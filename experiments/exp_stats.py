@@ -33,6 +33,7 @@ import pandas as pd
 ROOT = os.environ.get("VANE_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 import stats as st  # noqa: E402
+import palette as pal  # noqa: E402
 from store import CellLog, recompute  # noqa: E402
 
 OUT = os.path.join(ROOT, "results", "stats")
@@ -644,38 +645,39 @@ def borrowing_rs(C, mcol):
 
 # --------------------------------------------------------------------------- figures
 # Main-text figures draw only the systems that the text compares, with the newcomer-only head as the black solid
-# reference; the extended _full versions draw every system of the earlier figures.  Grayscale encoding
-# (gray level, line style, line width, marker, filled marker) shared with experiments/exp_q4_figures.py.
+# reference; the extended _full versions draw every system of the earlier figures.  Encoding (colour from
+# src/palette.py, line style, line width, marker, filled marker) shared with experiments/exp_q4_figures.py; line
+# styles and markers keep the systems apart in grey print as well.
 FIG_CURVES_MAIN = ["Newcomer-only head", "Certified joint head", "Matched control", "SNI-CIDS + local channels",
                    "SNI-CIDS as published"]
 FIG_CURVES_FULL = ["Newcomer-only head", "Certified joint head", "Matched control", "SNI-CIDS + local channels",
                    "SNI-CIDS as published", "Local tree only", "Pooled fine-tuning", "Probe flip", "Native fusion"]
 FIG_BORROW_MAIN = ["Certified joint head", "Matched control", "SNI-CIDS + local channels", "SNI-CIDS as published"]
 FIG_STYLE = {
-    "Newcomer-only head": ("0.0", "-", 1.5, "o", True),
-    "Certified joint head": ("0.35", (0, (4, 1.6)), 1.2, "s", False),
-    "Matched control": ("0.1", (0, (1, 1.2)), 1.3, "D", False),
-    "SNI-CIDS + local channels": ("0.5", (0, (5, 1.5, 1, 1.5)), 1.1, "v", True),
-    "SNI-CIDS as published": ("0.55", "-", 0.9, "^", False),
-    "Native fusion": ("0.6", (0, (5, 1, 1, 1, 1, 1)), 0.9, "x", True),
-    "Sign-constrained joint head": ("0.45", (0, (2, 1)), 1.0, "P", True),
-    "Local tree only": ("0.3", (0, (7, 2)), 1.0, "*", True),
-    "Pooled fine-tuning": ("0.7", (0, (3, 1.5)), 0.9, "<", False),
-    "Probe flip": ("0.4", (0, (3, 1, 1, 1)), 0.9, "X", True),
-    "HTL, all channels": ("0.7", (0, (1, 2)), 1.0, ">", True),
-    "DANN fine-tuned": ("0.25", (0, (8, 1.5, 1, 1.5)), 0.9, "h", False),
-    "FedAvg + personal head": ("0.6", (0, (2, 2)), 0.9, "p", True),
+    "Newcomer-only head": (pal.SYSTEM["Newcomer-only head"], "-", 1.5, "o", True),
+    "Certified joint head": (pal.SYSTEM["Certified joint head"], (0, (4, 1.6)), 1.2, "s", False),
+    "Matched control": (pal.SYSTEM["Matched control"], (0, (1, 1.2)), 1.3, "D", False),
+    "SNI-CIDS + local channels": (pal.SYSTEM["SNI-CIDS + local channels"], (0, (5, 1.5, 1, 1.5)), 1.1, "v", True),
+    "SNI-CIDS as published": (pal.SYSTEM["SNI-CIDS as published"], "-", 0.9, "^", False),
+    "Native fusion": (pal.SYSTEM["Native fusion"], (0, (5, 1, 1, 1, 1, 1)), 0.9, "x", True),
+    "Sign-constrained joint head": (pal.SYSTEM["Sign-constrained joint head"], (0, (2, 1)), 1.0, "P", True),
+    "Local tree only": (pal.SYSTEM["Local tree only"], (0, (7, 2)), 1.0, "*", True),
+    "Pooled fine-tuning": (pal.SYSTEM["Pooled fine-tuning"], (0, (3, 1.5)), 0.9, "<", False),
+    "Probe flip": (pal.SYSTEM["Probe flip"], (0, (3, 1, 1, 1)), 0.9, "X", True),
+    "HTL, all channels": (pal.SYSTEM["HTL, all channels"], (0, (1, 2)), 1.0, ">", True),
+    "DANN fine-tuned": (pal.SYSTEM["DANN fine-tuned"], (0, (8, 1.5, 1, 1.5)), 0.9, "h", False),
+    "FedAvg + personal head": (pal.SYSTEM["FedAvg + personal head"], (0, (2, 2)), 0.9, "p", True),
 }
 
 
 def _sys_line(ax, x, y, disp, ms=3.8, **kw):
-    c, ls, lw, m, filled = FIG_STYLE.get(disp, ("0.3", "-", 1.0, "o", True))
+    c, ls, lw, m, filled = FIG_STYLE.get(disp, (pal.GREY, "-", 1.0, "o", True))
     return ax.plot(x, y, color=c, ls=ls, lw=lw, marker=m, ms=ms, mfc=c if filled else "white", mec=c, mew=0.8,
                    label=disp, **kw)
 
 
 def _sys_errorbar(ax, x, y, lo, hi, disp):
-    c = FIG_STYLE.get(disp, ("0.3",))[0]
+    c = FIG_STYLE.get(disp, (pal.GREY,))[0]
     ok = np.isfinite(lo) & np.isfinite(hi)
     ax.errorbar(np.asarray(x)[ok], np.asarray(y)[ok], yerr=[np.asarray(y)[ok] - lo[ok], hi[ok] - np.asarray(y)[ok]],
                 fmt="none", ecolor=c, elinewidth=0.6, capsize=1.3, capthick=0.6, zorder=1)
@@ -691,7 +693,7 @@ def _budget_figure(plt, M, tiers, systems, path, full):
     from matplotlib.patches import Patch
     ref = "Newcomer-only head"
     off = _offsets(systems, 0.075 if full else 0.06)
-    fig, axes = plt.subplots(1, len(tiers), figsize=(7.0, 3.35 if full else 2.85), sharey=True)
+    fig, axes = plt.subplots(1, len(tiers), figsize=(7.0, 3.35 if full else 2.55), sharey=True)
     axes = np.atleast_1d(axes)
     lows = []
     for ax, tier in zip(axes, tiers):
@@ -705,15 +707,15 @@ def _budget_figure(plt, M, tiers, systems, path, full):
                 _sys_errorbar(ax, x, q["mean"].values, q.lo.values, q.hi.values, disp)
             elif disp == ref:
                 ok = np.isfinite(q.lo.values)
-                ax.fill_between((x - off[disp])[ok], q.lo.values[ok], q.hi.values[ok], color="0.9", lw=0, zorder=0)
+                ax.fill_between((x - off[disp])[ok], q.lo.values[ok], q.hi.values[ok], color=pal.LIGHTGREY, lw=0, zorder=0)
             _sys_line(ax, x, q["mean"].values, disp, ms=3.4 if full else 3.8, zorder=3 if disp == ref else 2)
         ax.set_xticks(range(len(MAIN_B)))
         ax.set_xticklabels([str(b) for b in MAIN_B])
         ax.set_xlim(-0.45, len(MAIN_B) - 0.55)
-        ax.axhline(0.5, color="0.55", lw=0.7, ls=":", zorder=0)
+        ax.axhline(0.5, color=pal.GREY, lw=0.7, ls=":", zorder=0)
         ax.set_title(TIER_TITLE.get(tier, tier).split(" (")[0])
         ax.set_xlabel("labeled newcomer flows $b$")
-        ax.grid(axis="y", color="0.9", lw=0.6, zorder=-1)
+        ax.grid(axis="y", color=pal.GRID, lw=0.6, zorder=-1)
         ax.set_axisbelow(True)
     if full:
         axes[0].set_ylim(0.0, 1.02)
@@ -724,14 +726,14 @@ def _budget_figure(plt, M, tiers, systems, path, full):
         axes[0].set_yticks(np.arange(np.ceil(y0 * 10) / 10, 1.001, 0.1))
         axes[0].set_yticks(np.arange(y0, 1.001, 0.05), minor=True)
         for ax in axes:
-            ax.grid(axis="y", which="minor", color="0.95", lw=0.5)
-    axes[0].set_ylabel("AUC (mean of newcomer cluster means)")
+            ax.grid(axis="y", which="minor", color=pal.GRID, lw=0.5)
+    axes[0].set_ylabel("AUC")
     h, l = axes[0].get_legend_handles_labels()
     if not full:
-        h.append(Patch(facecolor="0.9", edgecolor="none"))
+        h.append(Patch(facecolor=pal.LIGHTGREY, edgecolor="none"))
         l.append("95% $t$ interval, newcomer-only head")
     fig.legend(h, l, loc="lower center", ncol=3, frameon=False, columnspacing=1.4, handlelength=3.2)
-    fig.tight_layout(rect=(0, 0.2 if full else 0.16, 1, 1), w_pad=0.8)
+    fig.tight_layout(rect=(0, 0.2 if full else 0.175, 1, 1), w_pad=0.8)
     fig.savefig(path)
     return fig
 
@@ -748,14 +750,14 @@ def _borrow_figure(plt, B, tiers, systems, path, full):
     off = _offsets(systems, 0.07 if full else 0.08)
     ncol = min(3, len(tiers))
     nrow = int(np.ceil(len(tiers) / ncol))
-    hrow, hleg = (2.25, 0.85) if full else (2.5, 0.6)
+    hrow, hleg = (2.25, 0.85) if full else (2.0, 0.6)
     fig, axes = plt.subplots(nrow, ncol, figsize=(7.0, hrow * nrow + hleg), squeeze=False)
     vals = {k: [0.0] for k in range(len(tiers))}
     means, bands = [0.0], []          # main version: plotted means; (panel, x, lo, hi) of the band
     for k, (ax, tier) in enumerate(zip(axes.ravel(), tiers)):
-        ax.axhline(0.0, color="0.0", lw=1.5, zorder=2)
+        ax.axhline(0.0, color=pal.BLACK, lw=1.5, zorder=2)
         for s in (-st.SESOI, st.SESOI):
-            ax.axhline(s, color="0.5", lw=0.5, zorder=1)
+            ax.axhline(s, color=pal.GREY, lw=0.5, zorder=1)
         for disp in systems:
             q = B[(B.tier == tier) & (B.system == disp) & B.b.isin(BORROW_B)].sort_values("b")
             if q.empty:
@@ -768,7 +770,7 @@ def _borrow_figure(plt, B, tiers, systems, path, full):
                 vals[k] += [v for v in np.r_[q.lo.values, q.hi.values] if np.isfinite(v)]
             elif not full and disp == band:
                 ok = np.isfinite(q.lo.values)
-                ax.fill_between((x - off[disp])[ok], q.lo.values[ok], q.hi.values[ok], color="0.86", lw=0, zorder=0)
+                ax.fill_between((x - off[disp])[ok], q.lo.values[ok], q.hi.values[ok], color=pal.light(pal.SYSTEM[band], 0.8), lw=0, zorder=0)
                 vals[k] += [v for v in np.r_[q.lo.values, q.hi.values] if np.isfinite(v)]
                 bands += [(k, xx, a, b_) for xx, a, b_ in zip((x - off[disp])[ok], q.lo.values[ok], q.hi.values[ok])]
             _sys_line(ax, x, q["mean"].values, disp, ms=3.4 if full else 3.8, zorder=3)
@@ -777,7 +779,7 @@ def _borrow_figure(plt, B, tiers, systems, path, full):
         ax.set_xlim(-0.45, len(BORROW_B) - 0.55)
         ax.set_title(TIER_TITLE.get(tier, tier).split(" (")[0])
         ax.set_xlabel("labeled newcomer flows $b$")
-        ax.grid(axis="y", color="0.9", lw=0.6)
+        ax.grid(axis="y", color=pal.GRID, lw=0.6)
         ax.set_axisbelow(True)
     for ax in axes.ravel()[len(tiers):]:
         ax.axis("off")
@@ -794,15 +796,15 @@ def _borrow_figure(plt, B, tiers, systems, path, full):
             for v, edge, sgn in ((a, y0, -1), (b_, y1, 1)):
                 if (v < y0 and sgn < 0) or (v > y1 and sgn > 0):
                     axl[k].annotate("", xy=(xx, edge), xytext=(xx, edge - sgn * 0.09 * (y1 - y0)),
-                                    arrowprops=dict(arrowstyle="-|>", color="0.45", lw=0.8, mutation_scale=7,
+                                    arrowprops=dict(arrowstyle="-|>", color=pal.SYSTEM[band], lw=0.8, mutation_scale=7,
                                                     shrinkA=0, shrinkB=0), zorder=4)
                     axl[k].text(xx + 0.12, edge - sgn * 0.025 * (y1 - y0), fmt(v, signed=True), fontsize=7,
-                                ha="left", va="top" if sgn > 0 else "bottom", color="0.25", zorder=4)
+                                ha="left", va="top" if sgn > 0 else "bottom", color=pal.SYSTEM[band], zorder=4)
         for k, ax in enumerate(axes.ravel()[:len(tiers)]):
             ax.set_ylim(y0, y1)
             ax.yaxis.set_major_locator(plt.MultipleLocator(0.1))
             ax.yaxis.set_minor_locator(plt.MultipleLocator(0.05))
-            ax.grid(axis="y", which="minor", color="0.9", lw=0.6)
+            ax.grid(axis="y", which="minor", color=pal.GRID, lw=0.6)
             if k % ncol:
                 ax.tick_params(axis="y", labelleft=False)
     # _full: each panel is scaled to its own range (gridlines every 0.05 AUC)
@@ -811,15 +813,15 @@ def _borrow_figure(plt, B, tiers, systems, path, full):
         ax.set_ylim(np.floor(lo_ / 0.05) * 0.05, np.ceil(hi_ / 0.05) * 0.05)
         ax.yaxis.set_major_locator(plt.MultipleLocator(0.05 if hi_ - lo_ <= 0.32 else 0.1))
         ax.yaxis.set_minor_locator(plt.MultipleLocator(0.05))
-        ax.grid(axis="y", which="minor", color="0.9", lw=0.6)
+        ax.grid(axis="y", which="minor", color=pal.GRID, lw=0.6)
     for row in axes:
         row[0].set_ylabel("AUC minus newcomer-only head")
     first = axes.ravel()[0]
     h, l = first.get_legend_handles_labels()
-    h = [Line2D([], [], color="0.0", lw=1.5)] + h + [Line2D([], [], color="0.5", lw=0.5)]
+    h = [Line2D([], [], color=pal.BLACK, lw=1.5)] + h + [Line2D([], [], color=pal.GREY, lw=0.5)]
     l = ["Newcomer-only head (reference, zero line)"] + l + ["equivalence margin $\\pm$0.01"]
     if not full:
-        h.append(Patch(facecolor="0.86", edgecolor="none"))
+        h.append(Patch(facecolor=pal.light(pal.SYSTEM[band], 0.8), edgecolor="none"))
         l.append("95% $t$ interval, certified joint head")
     fig.legend(h, l, loc="lower center", ncol=3, frameon=False, columnspacing=1.4, handlelength=3.2)
     fig.tight_layout(rect=(0, hleg / (hrow * nrow + hleg), 1, 1), w_pad=0.8, h_pad=0.8)

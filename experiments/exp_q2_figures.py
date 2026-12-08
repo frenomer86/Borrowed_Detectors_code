@@ -1,8 +1,9 @@
-"""Figures for Q2 (grayscale-readable, 8 pt): fig_ci_violation.pdf and fig_zero_label_orientation.pdf in
+"""Figures for Q2 (colour, src/palette.py; 8 pt): fig_ci_violation.pdf and fig_zero_label_orientation.pdf in
 results/figures/ (fig_factorial.pdf is written by exp_q2_factorial.py).  Reads results/q2/*.csv.
 usage: python3 experiments/exp_q2_figures.py
 """
 import os
+import sys
 
 import matplotlib
 import numpy as np
@@ -14,6 +15,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 ROOT = os.environ.get("VANE_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 Q2 = os.path.join(ROOT, "results", "q2")
 FIG = os.path.join(ROOT, "results", "figures")
+sys.path.insert(0, os.path.join(ROOT, "src"))
+import palette as pal  # noqa: E402
 plt.rcParams.update({"font.size": 8, "font.family": "sans-serif",
                      "font.sans-serif": ["Inter", "DejaVu Sans", "Arial", "Helvetica"], "mathtext.fontset": "dejavusans",
                      "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 8, "ytick.labelsize": 8,
@@ -29,7 +32,7 @@ def ci_violation():
     pv = pv[pv.split.isin(REPORT)]
     fig, ax = plt.subplots(1, 2, figsize=(7.0, 3.0), gridspec_kw={"width_ratios": [1.0, 1.25]})
     cats = ["cross-member", "within-member", "pooled-member"]
-    shades = {"cross-member": "0.85", "within-member": "0.5", "pooled-member": "0.2"}
+    shades = {"cross-member": pal.VERMILLION, "within-member": pal.SKY, "pooled-member": pal.BLUE}
     hatch = {"cross-member": "///", "within-member": "", "pooled-member": ""}
     tiers = ["R", "Rnf", "H"]
     x = np.arange(len(tiers))
@@ -47,21 +50,21 @@ def ci_violation():
                          columnspacing=1.2, handlelength=1.6, handletextpad=0.5)
     ax[0].set_title("(a) pairs by dependence category", loc="left")
     rates = sorted(pv.rate.unique())
-    styles = {"R": ("-", "o", "black"), "Rnf": ("--", "s", "white")}
+    styles = {"R": ("-", "o", pal.BLUE), "Rnf": ("--", "s", pal.VERMILLION)}
     for tier, (ls, m, fc) in styles.items():
         t = pv[pv.tier == tier]
         if t.empty:
             continue
         cl = t.groupby(["newcomer", "rate"]).class_share.mean().unstack("rate")
         mean = cl.mean(axis=0).loc[rates]
-        ax[1].plot(rates, mean, ls=ls, marker=m, mfc=fc, mec="black", color="black", ms=4, label=f"{tier}: class share")
-        ax[1].fill_between(rates, cl.min(axis=0).loc[rates], cl.max(axis=0).loc[rates], color="0.85" if tier == "R" else "0.7",
+        ax[1].plot(rates, mean, ls=ls, marker=m, mfc=fc, mec=fc, color=fc, ms=4, label=f"{tier}: class share")
+        ax[1].fill_between(rates, cl.min(axis=0).loc[rates], cl.max(axis=0).loc[rates], color=pal.light(fc, 0.75),
                            alpha=0.6, lw=0)
         cos = t.groupby(["newcomer", "rate"]).cos.mean().unstack("rate").mean(axis=0).loc[rates]
-        ax[1].plot(rates, cos, ls=ls, marker=m, mfc=fc, mec="0.45", color="0.45", ms=3, lw=0.8,
+        ax[1].plot(rates, cos, ls=ls, marker=m, mfc="white", mec=fc, color=fc, ms=3, lw=0.8, alpha=0.75,
                    label=f"{tier}: cosine with oracle")
     k = np.array(rates)
-    ax[1].plot(rates, k * (1 - k) / 0.25 * 0.31, ":", color="black", lw=0.8, label="$\\propto\\pi(1-\\pi)$")
+    ax[1].plot(rates, k * (1 - k) / 0.25 * 0.31, ":", color=pal.GREY, lw=0.9, label="$\\propto\\pi(1-\\pi)$")
     ax[1].set_xscale("log")
     ax[1].set_xticks(rates)
     ax[1].set_xticklabels([f"{r:g}" for r in rates])
@@ -72,7 +75,7 @@ def ci_violation():
     ax[1].set_title("(b) cross-member pairs, prevalence sweep", loc="left")
     from matplotlib.patches import Patch
     h, l = ax[1].get_legend_handles_labels()
-    h.append(Patch(facecolor="0.78", edgecolor="none"))
+    h.append(Patch(facecolor=pal.LIGHTGREY, edgecolor="none"))
     l.append("range over newcomers")
     # legend fills by column: R entries and the reference curve on the left, Rnf entries and the band on the right
     pick = [0, 1, 4, 2, 3, 5] if len(h) == 6 else list(range(len(h)))
@@ -89,8 +92,8 @@ def zero_label():
     z = pd.read_csv(os.path.join(Q2, "zero_label_rows.csv"))
     z = z[z.split.isin(REPORT) & ((z.k == 3) | (z.score == "Isolation forest"))]
     scores = ["Native fusion", "SUMMA", "Pooled", "Isolation forest"]
-    marks = {"Native fusion": ("o", "black"), "SUMMA": ("s", "white"), "Pooled": ("^", "0.55"),
-             "Isolation forest": ("D", "white")}
+    marks = {"Native fusion": ("o", pal.SYSTEM["Native fusion"]), "SUMMA": ("s", pal.SYSTEM["SUMMA"]),
+             "Pooled": ("^", pal.SYSTEM["Pooled"]), "Isolation forest": ("D", pal.PURPLE)}
     fig, axes = plt.subplots(1, 3, figsize=(7.0, 2.4), sharey=True)
     for ax, tier in zip(axes, ("R", "Rnf", "H")):
         t = z[z.tier == tier]
@@ -101,10 +104,10 @@ def zero_label():
                     continue
                 xx = j + (i - 1.5) * 0.18
                 m, fc = marks[s]
-                ax.plot([xx, xx], [v.min(), v.max()], color="0.4", lw=0.8)
-                ax.scatter(xx, v.mean(), marker=m, s=18, facecolor=fc, edgecolor="black", lw=0.6, zorder=3,
+                ax.plot([xx, xx], [v.min(), v.max()], color=fc, lw=0.9)
+                ax.scatter(xx, v.mean(), marker=m, s=18, facecolor=fc, edgecolor="black", lw=0.4, zorder=3,
                            label=s if j == 0 else None)
-        ax.axhline(0.5, color="black", ls=":", lw=0.7)
+        ax.axhline(0.5, color=pal.GREY, ls=":", lw=0.7)
         ax.set_xticks(range(4))
         ax.set_xticklabels(ORDER[tier])
         ax.set_xlabel("newcomer")

@@ -219,7 +219,8 @@ means, df = 3; across captures the mean of the two capture means and their range
 | operating point | `python3 experiments/exp_operating_point.py TIER ...` (R, Rnf, H, Rs; resumable; the six heads of the primary comparisons and the two newcomer-fallback joint heads score U and the evaluation flows with one fitted model; evaluation AUC checked against the store; label-free thresholds at the 99th and 99.9th percentile of the U scores and at the (1 - probe prevalence) quantile); `python3 experiments/exp_operating_point.py --summary` | `results/operating_point/rows_<tier>.csv`, `rows.csv`, `summary.csv` |
 | stats | `exp_stats.py`, `coverage_sim.py`, `exp_sensitivity.py`, `exp_synth_main.py` (each also has a `--tables` mode that rewrites its table from the saved CSV) | `results/stats/`, `paper/tables/tab_*.tex` |
 | stats, sensitivity analyses | `python3 experiments/exp_stats_extra.py` (after `exp_stats.py` and `coverage_sim.py`; reads results only: fallback versions of P1-P6 and of every joint-head contrast, minimum detectable differences, calibrated upper bounds, the secondary Holm family, post hoc published methods, F1 and, when `results/primary_metrics/rows.csv` exists, its operating-point metrics, the normal approximation to the label cost, upper bounds calibrated at the estimated variance components, the cells in which a joint head leads, contrasts by coalition size, sign correction without the newcomer's channels, the positive control by capture, the resemblance statistic from the scorer cache and probe labels with the onboarding protocols, and, when `results/operating_point/rows.csv` exists, operating-point contrasts; rerun after the store, the tuning record or either rows file changes); macros by `experiments/make_numbers_stats.py`, called from `make_numbers.py` | `results/stats_extra/`, `paper/tables/tab_{fallback,mde,secondary,published,f1,calibration,leads,coalition_size,protocol,operating}.tex`, `paper/macro_notes/new_macros_stats.md` |
-| figures | figure scripts; `python3 scripts/make_figure_index.py` | `results/figures/`, `results/figures/INDEX.md` |
+| partial identification, sample size | `python3 experiments/exp_identification_power.py` (reads results only: share of cross-member pairs whose within-class share of the rank covariance is below one half, the condition of Proposition 4, and the newcomers that P1-P6 would need for power 0.8) | `results/q2/partial_id.csv`, `results/stats_extra/sample_size.csv` |
+| figures | `python3 experiments/exp_q1_figures.py`, `exp_q2_figures.py`, `exp_q4_figures.py` (`exp_stats.py`, `exp_positive_control.py` and `exp_q2_factorial.py --figure` draw the others); every figure is in colour from the palette of `src/palette.py`, with line styles and markers that also separate the systems in grey print; `python3 scripts/make_figure_index.py` | `results/figures/`, `results/figures/INDEX.md` |
 | numbers | `python3 experiments/derive_summaries.py`; `python3 experiments/make_numbers.py`; `python3 scripts/make_compact_tables.py`; `python3 scripts/update_readme.py` | `results/derived/` (summaries behind some macros, described in `results/derived/README.md`), `paper/numbers.tex` (+ `numbers.json`), README defaults |
 | check | `python3 experiments/check_consistency.py --no-rebuild --final` (from a fresh clone: `--final --out PATH`, read-only, see "Reproducing from this repository") | `results/repro/consistency_report.txt` |
 
@@ -251,7 +252,7 @@ mirrors and checks each file against `data/MANIFEST.json`, and `scripts/export_r
 rebuilt pools match the stored role indices, which index the seeded, deduplicated pools that `src/vane_data.py`
 forms from the mirrored files (not rows of the files themselves).
 
-The commands below rebuild the tables, the macros and the statistical figures from the stored results without the
+The commands below rebuild the tables, the macros and the figures from the stored results without the
 data. Scripts that need the data arrays or the scorer cache fall back to the stored intermediate files
 (`results/stats_extra/probe_member_auc.csv`, `results/positive_control/zero_shot.csv`, the cache macros recorded in
 `paper/numbers.json`) or stop with exit code 3 before writing anything; every results file is written to a temporary
@@ -264,7 +265,9 @@ export OMP_NUM_THREADS=1 SOURCE_DATE_EPOCH=1796169600      # fixed PDF creation 
 python3 -m pytest -q tests/                                  # 8 passed
 python3 experiments/check_consistency.py --final --out /tmp/report.txt   # read-only
 for s in experiments/exp_stats.py src/store.py experiments/derive_summaries.py experiments/exp_stats_extra.py \
-         experiments/exp_positive_control.py experiments/make_numbers.py scripts/make_compact_tables.py \
+         experiments/exp_identification_power.py \
+         experiments/exp_positive_control.py experiments/exp_q1_figures.py experiments/exp_q2_figures.py \
+         experiments/exp_q4_figures.py experiments/make_numbers.py scripts/make_compact_tables.py \
          scripts/update_readme.py scripts/make_figure_index.py; do python3 $s; done
 ```
 

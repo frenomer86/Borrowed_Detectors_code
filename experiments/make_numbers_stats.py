@@ -630,7 +630,7 @@ def m_protocol(M):
                    digits=0 if col == "pct_defined" else 2)
 
 
-def m_round4(M):
+def m_protocol_checks(M):
     S = "15. Protocol checks: tau curve, leave-one-capture-out, per-member gate under threats"
     cv = f"{SX}/protocol_tau_curve.csv"
     for proto, pw in (("P-switchN", "SwitchN"), ("P-member", "Member")):
@@ -844,6 +844,38 @@ def write_doc():
     with open(DOC, "w") as f:
         f.write("\n".join(lines) + "\n")
 
+def m_identification(M):
+    """Proposition 2 (results/q2/partial_id.csv) and the sample size of the primary family
+    (results/stats_extra/sample_size.csv), both written by experiments/exp_identification_power.py."""
+    S = "16. Partial identification of relative orientations; sample size of the primary comparisons"
+    pid = "results/q2/partial_id.csv"
+    for t in TIERS:
+        fm(M, S, f"PidIdentPct{t}", f"percentage of cross-member pairs of tier {t} (splits 1-4) whose within-class "
+           f"share is below one half (Proposition 2: covariance sign = product of orientations)", pid, {"tier": t},
+           "share_identified", digits=0, scale=100.0)
+        fm(M, S, f"PidAgreeIdent{t}", f"sign agreement of covariance and class part, pairs with share below one half, "
+           f"tier {t}", pid, {"tier": t}, "sign_agree_identified", digits=2)
+        fm(M, S, f"PidAgreeUnident{t}", f"sign agreement of covariance and class part, pairs with share at least one "
+           f"half, tier {t}", pid, {"tier": t}, "sign_agree_unidentified", digits=2)
+        fm(M, S, f"PidMedianRho{t}", f"median within-class share of the cross-member pairs, tier {t}", pid,
+           {"tier": t}, "median_rho", digits=2)
+        fm(M, S, f"PidConnPct{t}", f"percentage of coalition configurations of tier {t} whose scorers are all joined "
+           f"by cross-member pairs with share below one half", pid, {"tier": t}, "share_configs_connected", digits=0,
+           scale=100.0)
+    fm(M, S, "PidConfigsR", "coalition configurations per tier (splits 1-4)", pid, {"tier": "R"}, "n_configs",
+       digits=0)
+    ss = f"{SX}/sample_size.csv"
+    for agg, w in (("min", "Min"), ("max", "Max")):
+        fm(M, S, f"SsPowerEighty{w}", f"{agg} over P1-P6 of the true benefit detected with power 0.8 at the first "
+           f"Holm step with four newcomers", ss, {}, "power80_holm", agg=agg, digits=3)
+        for key, kw in (("02", "Two"), ("05", "Five"), ("01", "One")):
+            fm(M, S, f"SsPlain{kw}{w}", f"{agg} over P1-P6 of the newcomers needed to detect 0.{key} AUC with power 0.8 "
+               f"at the first Holm step, newcomer variability alone", ss, {}, f"n_plain_{key}", agg=agg, digits=0)
+            fm(M, S, f"SsCrossed{kw}{w}", f"{agg} over P1-P6 of the newcomers needed to detect 0.{key} AUC with power "
+               f"0.8 at the first Holm step, standard deviation times the crossed-layout factor", ss, {},
+               f"n_crossed_{key}", agg=agg, digits=0)
+
+
 
 def stats_macros(M):
     """All macros of experiments/exp_stats_extra.py and the coverage calibration; writes the documentation."""
@@ -852,7 +884,8 @@ def stats_macros(M):
         print("results/stats_extra missing: run python3 experiments/exp_stats_extra.py; stats macros skipped")
         return
     for f in (m_fallback, m_mde, m_calibration, m_secondary, m_published, m_f1, m_normal, m_calibration_est, m_leads,
-              m_coalsize, m_signfix, m_pc, m_protocol, m_operating, m_round4, m_calibration_ul):
+              m_coalsize, m_signfix, m_pc, m_protocol, m_operating, m_protocol_checks, m_calibration_ul,
+              m_identification):
         f(M)
     write_doc()
     print(f"stats macros: {len(NEW)} (documented in {os.path.relpath(DOC, ROOT)})")

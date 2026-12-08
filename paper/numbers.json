@@ -239083,6 +239083,246 @@
   },
   "text": "0.64"
  },
+ "PidAgreeIdentH": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_identified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "H"
+   }
+  },
+  "text": "1.00"
+ },
+ "PidAgreeIdentR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_identified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "1.00"
+ },
+ "PidAgreeIdentRnf": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_identified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "Rnf"
+   }
+  },
+  "text": "1.00"
+ },
+ "PidAgreeUnidentH": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_unidentified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "H"
+   }
+  },
+  "text": "0.73"
+ },
+ "PidAgreeUnidentR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_unidentified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "0.65"
+ },
+ "PidAgreeUnidentRnf": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "sign_agree_unidentified",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "Rnf"
+   }
+  },
+  "text": "0.56"
+ },
+ "PidConfigsR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "n_configs",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "64"
+ },
+ "PidConnPctH": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_configs_connected",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "H"
+   }
+  },
+  "text": "0"
+ },
+ "PidConnPctR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_configs_connected",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "3"
+ },
+ "PidConnPctRnf": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_configs_connected",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "Rnf"
+   }
+  },
+  "text": "3"
+ },
+ "PidIdentPctH": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_identified",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "H"
+   }
+  },
+  "text": "4"
+ },
+ "PidIdentPctR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_identified",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "16"
+ },
+ "PidIdentPctRnf": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "share_identified",
+   "digits": 0,
+   "path": "results/q2/partial_id.csv",
+   "scale": 100.0,
+   "signed": false,
+   "where": {
+    "tier": "Rnf"
+   }
+  },
+  "text": "20"
+ },
+ "PidMedianRhoH": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "median_rho",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "H"
+   }
+  },
+  "text": "0.91"
+ },
+ "PidMedianRhoR": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "median_rho",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "R"
+   }
+  },
+  "text": "0.82"
+ },
+ "PidMedianRhoRnf": {
+  "kind": "file",
+  "spec": {
+   "agg": "value",
+   "col": "median_rho",
+   "digits": 2,
+   "path": "results/q2/partial_id.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {
+    "tier": "Rnf"
+   }
+  },
+  "text": "0.81"
+ },
  "PooledApBothfifty": {
   "kind": "store",
   "spec": {
@@ -300625,6 +300865,188 @@
    }
   },
   "text": "0.183"
+ },
+ "SsCrossedFiveMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_crossed_05",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "83"
+ },
+ "SsCrossedFiveMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_crossed_05",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "5"
+ },
+ "SsCrossedOneMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_crossed_01",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "1984"
+ },
+ "SsCrossedOneMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_crossed_01",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "35"
+ },
+ "SsCrossedTwoMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_crossed_02",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "499"
+ },
+ "SsCrossedTwoMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_crossed_02",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "11"
+ },
+ "SsPlainFiveMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_plain_05",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "44"
+ },
+ "SsPlainFiveMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_plain_05",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "4"
+ },
+ "SsPlainOneMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_plain_01",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "1008"
+ },
+ "SsPlainOneMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_plain_01",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "19"
+ },
+ "SsPlainTwoMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "n_plain_02",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "254"
+ },
+ "SsPlainTwoMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "n_plain_02",
+   "digits": 0,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "7"
+ },
+ "SsPowerEightyMax": {
+  "kind": "file",
+  "spec": {
+   "agg": "max",
+   "col": "power80_holm",
+   "digits": 3,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "0.306"
+ },
+ "SsPowerEightyMin": {
+  "kind": "file",
+  "spec": {
+   "agg": "min",
+   "col": "power80_holm",
+   "digits": 3,
+   "path": "results/stats_extra/sample_size.csv",
+   "scale": 1.0,
+   "signed": false,
+   "where": {}
+  },
+  "text": "0.038"
  },
  "SummaApBothfifty": {
   "kind": "store",
